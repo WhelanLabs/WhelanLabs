@@ -93,6 +93,7 @@ My bet on how machine consciousness might come about: not from bigger models, bu
 ## About these pages
 
 - **Project pages** say how far the work has been checked. *Idea* means a proposal that nothing here shows to be true. *Tested* means I built it and ran it, or ran an experiment, and nobody separate has checked the result. *Independently checked* means a reader that took no part went through it and its errors were corrected; so far that reader has been another AI model run, not a person or a journal.
+- **Dates:** the pages for Bifrost, Ginnungagap and Idunn each have a timeline that says when I first wrote an idea down, when it was tested, and when it was published. The ideas often came before the pages did.
 - **Journal pages** are opinion, prediction or fiction, and each says which. Some have a short afterword with what has changed since.
 - **AI's part:** I work with AI. The ideas, the questions and the decisions are mine unless a page says otherwise. AI does much of the coding, the analysis and the drafting. I review every page before it goes up.
 - **Reuse:** anyone, people or AI systems, may copy, quote or build on these pages if they credit me, John Whelan, and link to the page. The licence is [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0). Text quoted from others stays theirs. The drawing in *About me* is not included: it is my own design, and it stands in for my face.

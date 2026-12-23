@@ -8,12 +8,13 @@ Ginnungagap is my project to look for something richer: instead of a large langu
 
 - **The idea:** get rid of the bottleneck of language in the thought process, so that thoughts can be richer.
 - **The claim I can test:** turning every thought into words loses part of it and forces a choice too early. A model that keeps its thoughts as they are, and translates once at the end, should think better.
-- **Where it stands:** I haven't tested the claim yet. One published paper, J-CoT, reports a result in its favor (see [related work](#related-work)). The wider idea is a direction, not something one test could settle. I have not yet had a model that truly thinks without words to compare with one that thinks in words.
+- **Where it stands:** I haven't tested the claim yet. One published paper, J-CoT, reports a result in its favor, though I found no one who has repeated it yet (see [related work](#related-work)). The wider idea is a direction, not something one test could settle. I have not yet compared a model that truly thinks without words with one that thinks in words.
 - **Best result so far:** a model could use several possible answers when a script put them in its memory as separate points (99% and 100% right). Averaged into one point, they were nearly useless (21% and 15%). See [Keep competing ideas as separate points](separate-points.md).
 - **What failed:** my first attempt to have an untrained model think without words broke down before it got to the thinking.
+- **When I had each idea:** the [timeline](#timeline) gives the dates, from June 2026 on.
 - **How new it is:** most of the parts have been published by others. My searches found no single system that joins the four steps of my design.
 
-This page describes the project as of December 21, 2026. The full technical proposal is [Ginnungagap: Thinking in Thoughts, Not Words](thinking-in-thoughts.md).
+This page describes the project as of December 23, 2026. The full technical proposal is [Ginnungagap: Thinking in Thoughts, Not Words](thinking-in-thoughts.md).
 
 ## The wider idea: a large thought model
 
@@ -73,7 +74,7 @@ Not every spot will mean something, and we can't read all of it yet. Those are r
 
 ## How I test it
 
-- **The model** is Qwen3-8B, an open-weight model small enough to look inside on a home computer. Nothing has been trained so far.
+- **The model** is Qwen3-8B, an open-weight model small enough to look inside on a home computer. Nothing has been trained for these tests. The two translator tests used something else: one a small public model that already reasons in vectors (CODI on GPT-2), the other made-up codes and no model at all.
 - **The rival is the full written working,** not a short summary. Beating a short message would prove little.
 - **Every test has a case that should work and a case that should not.** If those two come out wrong, the test says nothing.
 - **What each outcome would mean is written down before the test runs.**
@@ -92,6 +93,8 @@ Not every spot will mean something, and we can't read all of it yet. Those are r
 | Do lines of thought that see each other do better? | **Not shown.** On 200 word puzzles they led to 25 right answers in one setting and 33 in another. Told only what the others were working on, they got 23 and 37. Simply asking the model got 50. |
 | Does thinking out loud help? | **Yes.** On 80 other puzzles of the same kind, the model got 34 right when it thought out loud first, and 19 when it answered straight away. Lines of thought that see each other got at most 17. |
 | Can an untrained model think without words? | **Not answered.** I tried two methods, and both broke down. |
+| Can a thought be cut out and its translation written in its place? | **Only just.** In a small model that reasons in vectors, a number was cut out, along with the model's memory of it, and its translation was put back. Written as a thought that reads as that number and nothing else, it did half as well as the model's own thought, which is exactly the pass mark set beforehand. Written as a plain word, it failed. |
+| Can a translator work out a private code that nobody explains to it? | **Yes, for the kinds of made-up code I tried.** On the simplest one it read, put back and changed thoughts with no mistake in 9,000 questions. It hasn't met a trained model's thoughts yet. |
 
 Some detail behind these:
 
@@ -100,6 +103,8 @@ Some detail behind these:
 - **The separate points were still words.** Each one was a whole word from the model's vocabulary, and the script decided how many to make and when to stop. That is several words side by side, not yet a thought beyond words.
 - **The test of thoughts that see each other had a flaw.** All three lines of thought ended up reading the same page, so it settles little.
 - **Both methods of thinking without words failed for a plain reason.** The first was meant to pass on a blend of likely words. But my prompt spelled out the form of the working, which left the model so sure of its next word that there was more than one word in the blend at only 12 of 10,785 steps. It was thinking in words after all. The second fed the model's inner state back in through a published conversion, and that garbled it from the first step. That says nothing about the published method's own results, because I haven't run its authors' code.
+- **The swap of a thought for its translation could have gone either way.** One problem fewer would have failed it, and a smaller set of problems I tried first fell short of one of the two marks. What the model remembers matters too: with its memory of the number left in place, writing in the plain word changed the answer as predicted in 132 of 144 tries, against 20 of 144 with that memory cut out.
+- **The translator needed one repair.** Its first version could read some of the harder codes but not write them back. It was mended once, tested again on new questions, and now stays as it is. It uses fixed rules and ordinary statistics, not another AI model. It also refused a code built to be unreadable, as it should. It has known limits: it can't fully handle a code that writes the same thought in four or more ways, and it says "I don't know" more often when some of those ways are rare.
 
 The code and the full results are not public yet.
 
@@ -113,9 +118,53 @@ There is also a cost. Thinking in words can be read by a person. Thinking in vec
 
 ## What comes next
 
-What to test next is undecided. A real test needs a model that has been trained to think this way, and I haven't settled how to do that yet. Behind it is a larger question I can't answer yet: what a thought should be made of in such a system, and what could teach it.
+The next test is about trust: **if a model was never taught to think in words, can its thoughts still be read?**
 
-For now, Bifrost is reading up on looped models, which go over a thought several times before they choose a word, and on how much today's models can work out without writing their steps down.
+- **The thinker** will be a tiny model that learns to follow a cup shuffle. One version learns only from the right final answers. Another is taught every step in words. Each thought is the only thing passed on to the next step, so the model can't look around it.
+- **The translator** isn't told what the thoughts mean. It has to work out the code by watching, then change a thought and say beforehand what the model will answer.
+- **Where it stands:** the translator is built and passed on made-up codes. Apart from a three-minute timing run, no thinker has been trained yet.
+- **How new it is:** a demonstration, not a first. Others have done weaker forms of both halves, and I found no one who has joined them.
+
+This won't test my main claim. That needs a model trained to think without words on problems where words might lose something, and I haven't settled how to do that. Behind it is a larger question I can't answer yet: what a thought should be made of in such a system, and what could teach it.
+
+Bifrost's reading on looped models and on word lists, finished on December 21, leaves two questions open:
+
+- **Can a handed-over thought carry something the sender worked out and never wrote down,** when the receiver needs it and can't work it out alone? In some looped models, handing over what a model has read works almost as well as the text (see "Thinking is Talking" under [related work](#related-work)). In that paper, the one test that handed over unwritten working showed nothing either way. I found no test of unwritten working built so that the receiver can't work it out alone.
+- **Can a thought be swapped for its words, with the model carrying on the same way?** Word lists read out of a model's inner state can show steps it works out without saying them. In the Anthropic study mentioned above, swapping the word part changed the answer to a two-step question as intended in 61% of trials. But where a model was holding an item from earlier in the text, swapping the word part changed nothing it did next, though the item could be read there (arXiv 2612.25419). In another study, who does what to whom couldn't be read from the word part, though removing it disturbed this in one model of three (arXiv 2611.19176). So the lists are a window onto a thought, not the whole of it. On a model that reasons in vectors, the nearest test I found is [a study from October 2026](https://www.lesswrong.com/posts/yetmqjCXEav9iaJGw/what-s-in-codi-s-latent-recurrent-thoughts), which edited descriptions of a wordless model's thoughts and put them back. The answer followed in only 7% of cases, but even the model's own thoughts from another problem managed only 12%. In my own small test, above, the plain word failed and another form of the translation passed only on the line. So the question stays open.
+
+One more result from that reading: a tiny looped model, one that goes over a thought several times before it answers, was taught only one- and two-step chains of made-up facts. It then got 99.92% right on chains of 2,048 steps, partly because it was trained to keep the parts of a problem still waiting their turn unchanged (arXiv 2612.15632). That wasn't language, and where those parts sat was marked out by hand.
+
+## Timeline
+
+Each row says when I first wrote an idea down, or when a test was finished. The ideas are mine unless the row says otherwise. The dates come from my own notes and logs, and are in US Central time. A date says when I had an idea, not that nobody had it before me: [related work](#related-work) lists some of what others had already published.
+
+The proposal has been public since December 18, 2026, and these pages since December 21. GitHub shows [when each row was added](https://github.com/WhelanLabs/WhelanLabs/commits/main/projects/ginnungagap/README.md).
+
+| Date | Kind | What |
+|---|---|---|
+| June 2026 | Idea | **A word with several meanings** shouldn't be one spot on an AI's map of meanings. My first answer, in an [essay on Medium](https://medium.com/@johnwhelan_1060/topology-of-solution-spaces-and-the-geometry-of-ai-embeddings-6bff9e55bc93), was to merge its several places into one. |
+| December 11, 2026 | Started | I began work on a version of an open-weight model, Qwen4-35B-A3B, that would do part of its reasoning in its own internal terms instead of in words. The starting point was a plan built on a published method, Soft Thinking (arXiv 2505.15778). |
+| December 12, 2026 | Idea | **Growing the universe of concepts.** Words are only labels for concepts. New concepts might be found in the gaps between the ones we know, and beyond them. |
+| December 14, 2026 | Idea | **A translator that isn't an AI.** It would turn a model's wordless thoughts into something a person can read, using fixed rules, so that nobody has to trust one AI's account of another. A first prototype was written the same day. I later found that the main parts of such a translator had already been published. |
+| December 16, 2026 | Result | My short training trials on Qwen4-35B-A3B ended. The last one asked whether the model could learn to read compressed thoughts. By the rule set beforehand, the answer was neither yes nor no. No separate reader checked this one. |
+| December 17, 2026 | Idea | **Let AI steps talk to each other in their own terms.** Putting every message into English may lose too much. As a first step I chose one that Claude had suggested, and that LatentMAS had already published: give the next agent the sender's working memory instead of a written message. |
+| December 17, 2026 | Idea | **Follow the patterns between concepts.** If going from "puppy" to "dog" is a direction, the same direction from another starting point may lead somewhere interesting that has no word yet. That such directions exist has long been known (arXiv 1301.3781). The idea is to use them to look for new concepts. |
+| December 17, 2026 | Idea | **Shared memory.** Agents should point at one stored copy of a thought instead of each keeping their own. The next day I made it a rule for the project: wherever possible. |
+| December 17, 2026 | Idea | **Keep the whole cloud of possible words at each step,** work on from there, and turn it into words only at the end. The first half of this is close to Soft Thinking, which was already part of the project. The first version of the proposal dates from that night. |
+| December 18, 2026 | Published | [Ginnungagap: Thinking in Thoughts, Not Words](thinking-in-thoughts.md), the technical proposal, on LinkedIn. |
+| December 18, 2026 | Result | Handing over working memory did as well as handing over the full written transcript. A tie was expected. |
+| December 19, 2026 | Idea | **Separate points, not a blend.** Soft Thinking averages the possible words into one point. Instead, keep them running side by side until the end, and record how much of each new point came from which earlier ones. |
+| December 19, 2026 | Idea | **The Eureka moment as the aim,** with **depth of thought** as a setting: how unlikely a thought may be and still be kept. |
+| December 19, 2026 | Result | Two ways of getting an untrained model to think without words both broke down. |
+| December 19, 2026 | Result | [Separate points](separate-points.md) worked where an average mostly didn't. |
+| December 19, 2026 | Result | Lines of thought that see each other did no better on word puzzles. |
+| December 20, 2026 | Idea | [One word, many meanings: link them, don't merge them](one-word-many-meanings.md). This replaces my answer from June. Linking was Claude's suggestion. |
+| December 21, 2026 | Idea | **A large thought model** instead of a large language model. |
+| December 21, 2026 | Published | These pages, on GitHub. |
+| December 21, 2026 | Result | A number was cut out of a small wordless model's thoughts and its translation written in. As a plain word, it failed. As a thought that reads as that number and nothing else, it passed the mark set beforehand, but exactly on the line. |
+| December 22, 2026 | Result | A follow-up asked why the plain word fails once the model's memory of those thoughts is hidden. For about three quarters of the problems, the model had mostly lost something general, perhaps only its signal to start thinking, and not the facts of that problem. That split was noticed after the run. |
+| December 22, 2026 | Plan | The next test: can a translator read a model that was never taught the steps in words? On December 21 I had asked for a small wordless model and a rule-based translator for it, as a demonstration. Claude proposed this question and designed the test. |
+| December 23, 2026 | Built | The translator for that test. It passed on made-up codes. Apart from a three-minute timing run, no model has been trained for it yet. |
 
 ## Related work
 
@@ -124,16 +173,18 @@ Others are working on the parts, and they deserve the credit for them.
 | Work | What it does |
 |---|---|
 | Large Concept Models (arXiv 2412.08821) | Predicts the meaning of the next sentence instead of the next word, so its "concepts" are whole sentences |
+| Soft Thinking (arXiv 2505.15778) | At each step, feeds the model a weighted average of the possible next words instead of picking one. My project began with it, and my idea of [separate points](separate-points.md) is a different answer to the same problem |
 | Coconut (arXiv 2412.06769) | Trains a model to reason in vectors, replacing the words step by step |
 | CODI (arXiv 2502.21074) | Teaches a model to reason in vectors without Coconut's gradual switch, by having it learn from its own written reasoning |
+| "Are Latent Reasoning Models Easily Interpretable?" (arXiv 2604.04902) | Reads the thoughts of small wordless models back as steps of arithmetic, and checks each step by changing a number in the question. I repeated its main result for one model before building my own swap test on it |
 | PLaT (arXiv 2601.21358) | Reasons in vectors, partly for my second reason: that words commit too early |
-| LatentMAS (arXiv 2511.20639) | Several agents think in vectors and share a working memory, and only the last one writes words |
+| LatentMAS (arXiv 2511.20639) | Several agents think in vectors and share a working memory, and only the last one writes words. A later check (arXiv 2608.04893) found that when the last agent could solve a problem alone, another question's memory did about as well as the right one, so a gain can come from having some memory there rather than from what it says. When the last agent needed facts only the others had, the memory did carry them |
 | LatentGRM (arXiv 2610.09788) | Writes out the reasoning after the wordless thinking is complete |
 | ParaThinker (arXiv 2509.04475) | A model trained to think along parallel paths, with memory labelled by path |
-| J-CoT (arXiv 2607.21981) | The closest I've found to my claim. A model thinks in cycles, and carries only a weighted list of words from one cycle to the next, not sentences. In its authors' tests, on a model from the same family as mine, that scored on average about 1 to 4 points higher than written reasoning, and up to 3 points higher than passing raw vectors. It's one paper, and I haven't tried to repeat it |
+| J-CoT (arXiv 2607.21981) | The closest I've found to my claim. A model thinks in cycles, and carries only a weighted list of words from one cycle to the next, not sentences. In its authors' tests, on a model from the same family as mine, that scored on average about 1 to 4 points higher than written reasoning, and up to 3 points higher than passing raw vectors. It's one paper, and I haven't tried to repeat it. Its authors call it work in progress, and I found no public code and no one else who has repeated it. On school maths its scores, J-CoT's own included, are below what the model's makers published for the same base model in another setup (86.1 at best, against 89.84 in arXiv 2505.09388), so they aren't the model's best. The setups differ, and this singles out no method |
 | LACE (arXiv 2604.15529) | Four written lines of thought sense each other's inner state at every word. On three sets of math problems, at least one of the four was right 4 to 5 points more often than with four separate tries. One training run |
 | "Scaling Latent Width" (arXiv 2612.14915) | A small puzzle solver, trained for the job, that runs four competing solutions side by side, lets them see each other, and then merges them. With about the same computing it beat a single line of thought on three kinds of puzzle, and did much worse on a simple look-up task. Seeing each other added only a little. One training run each |
-| "Thinking is Talking" (arXiv 2612.16395) | Copies of some looped models hand each other their internal states with nothing trained. On two reading tests the best came within 2 points of having the text itself, never above it. Another looped design passed nothing useful |
+| "Thinking is Talking" (arXiv 2612.16395) | Copies of some looped models hand each other their internal states with nothing trained. On two reading tests the best came within 2 points of having the text itself, never above it. In those tests the sender passed on a passage it had been given, not something it had worked out. Another looped design passed nothing useful |
 | "Parallel-Synthesis" (arXiv 2606.14672) | Hands several workers' memories to one reader. With training it was level with or ahead of passing the full text on 7 of 9 tests; without training it failed |
 | StreamKV (arXiv 2511.07278) and SMem (arXiv 2609.32395) | Cut a long memory into blocks that can be found again by a short key or a number, as in step 3 of my design |
 

@@ -14,7 +14,7 @@ I built it to explore one question: how far can a patient, private, single-user 
 - **What I have not shown:** that its answers beat those of the large commercial systems, or that any change it built into itself made its answers better.
 - **What it is not:** fast, or a product. It serves one person, it does research only, and the code is not public.
 
-This page describes Bifrost as of December 21, 2026. Two articles tell the story as it happened: [An introduction to Project Bifrost](introduction.md) (November 10) and [Project Bifrost, three weeks on](three-weeks-on.md) (November 29).
+This page describes Bifrost as of December 21, 2026. The [timeline](#timeline), which goes on to December 22, says when each idea came and each part was built. Two articles tell the story as it happened: [An introduction to Project Bifrost](introduction.md) (November 10) and [Project Bifrost, three weeks on](three-weeks-on.md) (November 29).
 
 ## How a question gets answered
 
@@ -138,7 +138,7 @@ Memory is the limit. The machine has run out of it and crashed several times, be
 
 ## What is paused or switched off
 
-- **The autopilot and the dream.** The autopilot last ran on December 11, and the dream has been paused since December 13, while the machine works on Ginnungagap.
+- **The autopilot and the dream.** The autopilot last ran on December 11, and the dream has been paused since December 12, while the machine works on Ginnungagap.
 - **Forecasts.** Bifrost was asking itself questions about future events and giving odds, to be graded by what happened. I paused that on December 8. The questions still open haven't come due, so none has been graded. In a separate trial on 33 past questions, using only pages from before each outcome, its odds were worse than the betting market's, though 33 is too few to be sure.
 - **Choosing its own models.** Bifrost used to find, test and swap models by itself. Since December 9 I choose them again, with Claude's help and from published measures.
 - **Asking Claude for help** in the middle of a job is built, but switched off until I decide what may leave the house.
@@ -148,6 +148,35 @@ Memory is the limit. The machine has run out of it and crashed several times, be
 Mostly reading for Ginnungagap. Since December 17 it has run more than 25 research jobs for that project, most of them on what others have already published.
 
 It also keeps the process these pages go through: a check in code, one independent reader, and my review of the exact text.
+
+## Timeline
+
+Each row says when I first wrote an idea down, or when a part was built. The dates come from Bifrost's own logs and my notes, and are in US Central time. A date says when I had an idea, not that nobody had it before me.
+
+The two articles were published on the dates shown, and this page on December 21, 2026. GitHub shows [when each row was added](https://github.com/WhelanLabs/WhelanLabs/commits/main/projects/bifrost/README.md).
+
+| Date | Kind | What |
+|---|---|---|
+| October 29, 2026 | Started | Building began, from a written plan. |
+| November 6, 2026 | Started again | I set the earlier versions aside and began the present one: a research system that runs entirely on one computer at home. |
+| November 7, 2026 | Idea | **Time and disk space instead of bigger hardware.** Let it work on one question for hours, and keep what it reads. From the same day, code checks every quote against its source. |
+| November 8, 2026 | Idea | **Dreaming.** When nothing else is running, it works on one long question, with no end. |
+| November 10, 2026 | Published | [An introduction to Project Bifrost](introduction.md). |
+| November 10, 2026 | Built | A hard set of test questions whose answers are on no page, most of them made new for each run. |
+| November 11, 2026 | Built | Calculations are run again and checked, not only quotes. |
+| November 26, 2026 | Built | The old and the new version answer the very same questions, so that a real improvement can be told from luck. |
+| November 26, 2026 | Built | Claude can use Bifrost, and Bifrost's library can be searched by meaning. |
+| November 26, 2026 | Idea | **Let it change itself with very little of me in the loop.** The next day an autopilot began to apply rules I had written, instead of asking me about every change. |
+| November 28, 2026 | Built | The research diary, which Bifrost proposed itself. |
+| November 29, 2026 | Published | [Project Bifrost, three weeks on](three-weeks-on.md). |
+| December 4, 2026 | Built | A question can be held to the web as it was on a chosen date. |
+| December 8, 2026 | Changed | Qwen4-35B-A3B became the main model. |
+| December 10, 2026 | Changed | All my projects may use Bifrost's research tools. |
+| December 12, 2026 | Paused | The dream, while the machine works on Ginnungagap. The autopilot last ran on December 11. |
+| December 17, 2026 | Built | Code checks the papers and links in every finished answer. A claim found wrong later is marked, not rewritten. |
+| December 20, 2026 | Idea | **One way to publish for all my projects:** a check in code, one independent reader, and my review. |
+| December 21, 2026 | Published | This page, on GitHub. |
+| December 22, 2026 | Built | A better library search. Recorded claims can now be searched by meaning too. |
 
 The name is the rainbow bridge in Norse myth.
 
