@@ -1,0 +1,33 @@
+# Makes whelanlabs.com from the pages in this repository whenever they change, then tells the search engines that listen.
+name: site
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: site
+jobs:
+  site:
+    if: github.repository == 'WhelanLabs/WhelanLabs'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    container: ubuntu:26.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - run: apt-get update -q && apt-get install -yq --no-install-recommends ca-certificates curl git pandoc python3 tar
+      - uses: actions/checkout@v7
+      - run: python3 .github/site/build.py out indexnow.json
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: out
+      - id: deploy
+        uses: actions/deploy-pages@v5
+      - name: Tell IndexNow
+        run: |
+          curl -sS -m 30 -o /dev/null -w "%{http_code}\n" -H "Content-Type: application/json" --data @indexnow.json https://api.indexnow.org/indexnow || true
