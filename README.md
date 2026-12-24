@@ -54,9 +54,9 @@ Puzzles, mathematics and other technical odds and ends.
 
 Essays and stories about economics, philosophy and the future. Each is the full text under its original date, and any later correction is named on its page. The [journal's own page](journal/README.md) says more about how they are made.
 
-**[The Token Tax: Taxing Machine Labor at the Point of Inference](journal/token-tax.md)**, December 6, 2026
+**[The Token Tax: Taxing Machine Labor at the Point of Inference](journal/token-tax.md)**, December 6, 2026 (version 2: December 23, 2026)
 
-My proposal to tax the work AI does in data centers where it is done, by what that work sells for, starting with a small local share for the towns that host them. I work through what each side wants, how such a tax could start small, and where it could go wrong.
+My proposal to tax the work AI does in data centers where it is done, by what that work sells for. It starts with a small local share for the towns that host them, part of it for the nearest homes, and later adds a federal credit so that states don't undercut one another on the tax. I work through what each side wants and where it could go wrong.
 
 **[The Crossover: A History Written in 2046](journal/the-crossover.md)**, December 3, 2026 (fiction)
 

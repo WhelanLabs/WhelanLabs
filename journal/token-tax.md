@@ -1,21 +1,31 @@
 # The Token Tax: Taxing Machine Labor at the Point of Inference
 
-*A study in speculative economics: a roadmap from a local host fee to a full token tax.*
+*A study in speculative economics: how to tax AI work so that hosts, neighbors, states and the country all want it built.*
 
-- **Main point:** The work AI does in data centers should be taxed where it is done, by what that work sells for, starting with a small local share for the towns that host them.
+- **Main point:** The work AI does in data centers should be taxed where it is done, by what that work sells for. A federal credit for state and local token taxes would keep places from undercutting one another on that tax, and part of the local share should go straight to the people next door.
 - **Status:** Speculation
 - **Date:** 2026-12-06
-- **Who did what:** An AI collaboration with me, John Whelan. The idea, the direction and the decisions are mine. Claude (Anthropic's AI model) wrote the text with me, found the sources, and updated the facts on December 21, 2026. No economist or tax lawyer has reviewed it. I reviewed the page.
+- **Version:** 2, dated 2026-12-23. [Version 1](https://github.com/WhelanLabs/WhelanLabs/blob/2109e95f05d250f517ff3c7a6e6958d8a46c65cb/journal/token-tax.md) is still available.
+- **Who did what:** An AI collaboration with me, John Whelan. The idea, the direction and the decisions are mine. Claude (Anthropic's AI model) wrote the text with me and found the sources. No economist or tax lawyer has reviewed it. I reviewed this version.
 
 The facts below carry their sources. The proposal and the predictions are opinion, and nothing here has been tested. Section 14 is a short invented story.
 
+## What changed in version 2
+
+- **A federal offset (Section 4).** In version 1 the federal, state and local layers simply added up, so a state could still win facilities by charging less. Now state and local token taxes are credited against the federal one, up to a cap. A tax that a state hands back to the operator earns no credit.
+- **The people next door (Section 5).** Version 1 paid the county and left the residents' share open. This version proposes a yearly payment that follows the property, a one-time payment to existing owners, and a path to a buffer.
+- **States that lose wages (Section 6).** Part of the federal revenue goes to places where paychecks shrink, whether or not they host data centers.
+- **A federal floor before the full federal layer (Section 3).** The offset can start early, at a low rate, without waiting for proof of job losses.
+- **A shorter paper.** The option to pay in tokens, the resource formulas and the West Texas case are now summaries.
+
 ## In brief
 
-- **What it is.** A tax on the work AI models do in data centers, measured by what that work sells for. Its rates would be similar to the taxes on a human worker doing the same work in the same place: a federal share like the employer's payroll tax, plus state and local shares like state and local taxes on wages.
-- **Why.** Most tax revenue comes from human work, and AI is starting to do some of it. Meanwhile the towns that host data centers carry the noise, water and power costs, and many give up tax revenue to win the projects.
-- **How it starts.** Small and local: a county share that pays host communities for those costs. State and federal shares follow only if and when they are needed.
-- **What it changes.** Communities gain a reason to welcome data centers, companies get one published rule per county instead of deal-by-deal haggling, and building in the US is meant to stay the cheaper way to serve US customers.
-- **What is left open.** The exact rates are left to legislation and negotiation. The paper offers a framework that lines up what each party wants; the numbers are for the people who will live with them.
+- **What it is.** A tax on the work AI models do in data centers, measured by what that work sells for. In its final form, the federal rate would be similar to the employer's payroll tax on a human worker, with state and local shares credited against it.
+- **Why.** Most tax revenue comes from human work, and AI is starting to do some of it. Meanwhile the towns that host data centers carry the noise, water and power costs, and most Americans do not want one nearby.
+- **How it starts.** Small and local: a county share that pays the host community and its nearest residents.
+- **What keeps it from unraveling.** Once the federal credit exists, a state that gives up its token tax does not make itself cheaper. It only sends the money to Washington.
+- **What it changes.** Hosting pays, living near a site pays, and states that lose wages to machines elsewhere get a share. Companies get one predictable total rate and communities more willing to say yes.
+- **What is left open.** Every rate in this paper is an illustration. The real ones belong to legislation and negotiation.
 
 ## A note from the author
 
@@ -23,19 +33,27 @@ The current disputes over where data centers are built look to me like, at root,
 
 ## Abstract
 
-We propose a roadmap to a token tax: a levy on the work AI models do in data centers when they answer requests (inference), assessed on the value of the tokens they process. In the end state, the token tax reaches machine labor at the moment the work is done, as payroll taxes reach human labor, while the property, sales, energy and income taxes a facility already pays stay in place, so a data center is taxed as capital and labor like any other business. The path there starts with a local layer and adds state and federal layers only as the problems they answer appear.
+We propose a roadmap to a token tax: a levy on the work AI models do in data centers when they answer requests (inference), assessed on the value of the tokens they process. It reaches machine labor where and when the work is done, as payroll taxes reach human labor. The property, sales, energy and income taxes a facility already pays stay in place.
 
-We treat this as speculative economics: a policy for a plausible near future, specified closely enough to argue about. What the debate lacks is a framework for aligning incentives, and that is what this paper offers. Host communities want noise, power and water problems solved, and revenue. States want industry. The federal government wants AI built in the US rather than in rival countries. AI companies want profitable sites, built fast. The token tax gives each a lever. Communities share in the work done on their land, at lower rates as a site grows. Federal credits reward building in the US and spreading across regions. Charges on heavy users of power and water fund credits for light users, so each facility pays what those resources are worth. Each phase stands on its own: if the later phases prove unnecessary, the first still pays host communities and builds the meters a later layer would need. The exact rates are left to legislation and the other parameters are illustrations, but the rates must stay low enough that the US remains the best place to build AI.
+The design has to solve three problems at once. The first is competition: any state that taxes AI work can be undercut by one that does not. A federal token tax with a capped credit for state and local token taxes removes the reason to undercut on the tax, as federal credits did for estate taxes in the 1920s and unemployment insurance in the 1930s. The second is consent: revenue for a county does little for the household beside the site. We direct part of the local share to the nearest properties, sized against published estimates of what a data center does to home values. The third is geography: the places that lose wages to AI may not be the places that host it. We set aside part of the federal revenue for states whose payrolls fall behind.
 
-We set out the roadmap and how a state law would start it, the basic formula with a worked example, the jurisdiction and incidence questions, an illustrative revenue range, a comparison with other approaches that names where the roadmap is weaker, and the failure modes a working tax would have to survive.
+The tax arrives in four phases: a county layer, a state layer, a low federal floor that is fully creditable, and a full federal layer that waits for evidence of displacement. Each phase is useful if the next never comes. We give the formula, worked examples, an illustrative revenue range, a comparison with other proposals, and the ways the design could fail.
 
 ## 1. Introduction
 
-Modern tax systems collect most of their revenue at the moment people work. In 2024, 84 percent of US federal revenue came from individual income and payroll taxes, both levied mainly on labor income ([RAND, 2026](https://www.rand.org/pubs/research_reports/RRA4980-1.html)). If AI performs a growing share of that work, the base shrinks just as demand for public support rises.
+Modern tax systems collect most of their revenue when people work. In 2024, 84 percent of US federal revenue came from individual income and payroll taxes, both levied mainly on labor income ([RAND, 2026](https://www.rand.org/pubs/research_reports/RRA4980-1.html)). If AI performs a growing share of that work, the base shrinks just as demand for public support rises.
 
 The tax code also tilts the choice between a worker and a model. An employer pays 7.65 percent payroll tax on wages, and the model that replaces the worker pays nothing comparable. Its data center often pays less than an ordinary business: at least 38 states have offered data centers sales tax exemptions, though several began repealing, limiting or pausing them in 2026 ([Vanderbilt Policy Accelerator, 2026](https://cdn.vanderbilt.edu/vu-URL/wp-content/uploads/sites/412/2026/10/21184136/34-Ways-to-Tax-AI.pdf)).
 
-This paper lays out a roadmap to a **token tax**: a levy on machine labor at the place and moment it is performed, structured like the taxes on a human worker at the same site. A token is the unit of text a model reads or writes, about three quarters of an English word ([TechTimes, 2026](https://www.techtimes.com/articles/324177/20260812/casars-ai-token-tax-would-end-payroll-subsidy-automation-fund-new-wpa.htm)). In the end state, a data center owes the federal government a share of the value of its work similar to the employer's payroll tax, plus state and county shares similar to state and local taxes on wages. Every other tax the facility already pays stays in place. The path there starts with the local layer alone and adds state and federal layers as their problems appear (Section 3). We treat a data center the way tax systems treat any business: as capital and labor. Its land, buildings and chips are capital, already reached by property and income taxes. Its work is labor, reached by payroll tax for its few human staff and by the token tax for its machine work.
+This paper lays out a roadmap to a **token tax**: a levy on machine labor at the place and moment it is performed. A token is the unit of text a model reads or writes, about three quarters of an English word ([OpenAI](https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them)). We treat a data center as capital and labor, like any other business. Its land, buildings and chips are capital, already reached by property and income taxes. Its work is labor, and today almost none of that labor is taxed.
+
+### Why the terms should be set early
+
+Every party in this story has bargaining power that fades. A county has the most before a site is approved. Workers have the most while their work is still needed. An operator has the most before it pours concrete, and is exposed to a tax increase afterward.
+
+States face the same clock. If AI replaces a large share of labor, a state full of data centers could prosper while a neighbor loses its wage base. Nobody yet knows for certain which states those will be, and that is what makes a fair bargain possible now. Once the winners know who they are, they have little reason to share.
+
+We do not claim to know how much work AI will replace, or how fast. The roadmap is built to be useful if the answer is "not much," and ready if the answer is "a great deal."
 
 ### Speculative economics
 
@@ -43,470 +61,376 @@ We call the method speculative economics. Like speculative design, it builds an 
 
 1.  Every mechanism is specified down to a formula or an administrative step.
 2.  Every mechanism is tested against the ways it would fail or be gamed.
-3.  Every novel feature is anchored to a historical precedent that worked, or failed, in a known way.
+3.  Every novel feature is anchored to a precedent that worked, or failed, in a known way.
 
 The test is not whether the tax will be enacted. It is whether it would work if it were.
 
 ### What is new here
 
-Token taxes are no longer hypothetical. A 2026 House bill, H.R. 10044, would levy an excise on foundation-model companies equal to 2 percent of the value of tokens they process, rising with unemployment ([Congress.gov](https://www.congress.gov/119/bills/hr10044/BILLS-119hr10044ih.pdf)). Bridgewater has proposed a 35 percent token tax to buy AI equity for citizens ([ASMN, 2026](https://asset-management-news.com/markets/bridgewater-35-percent-ai-token-tax-citizen-equity/)). H.R. 10044 taxes the **developer or seller**. Other proposals tax data center operators or their electricity, and one would share existing property tax with residents (Sections 6 and 12), but none we found gives the place where the work is done a share of that work's value. Some researchers argue for the opposite design, a token tax at the point of sale, because it would "capture value where AI is used rather than where models are hosted" ([Irwin, Wu and Barez, 2026](https://arxiv.org/abs/2603.04555)).
+Token taxes are no longer hypothetical. A 2026 House bill, H.R. 10044, would levy an excise on foundation-model companies equal to 2 percent of the value of tokens they process, rising with unemployment ([Congress.gov](https://www.congress.gov/119/bills/hr10044/BILLS-119hr10044ih.pdf)). Bridgewater has proposed a 35 percent token tax to buy AI equity for citizens ([ASMN, 2026](https://asset-management-news.com/markets/bridgewater-35-percent-ai-token-tax-citizen-equity/)). Others would tax data center electricity or receipts, or share existing property tax with residents (Section 12). This design differs in five ways:
 
-Our design differs in four ways:
-
-- **Base.** We tax the value of the work: metered tokens, each at its posted price, so a half-price token carries half the tax. "Token tax" names the idea (Section 7).
-- **Point of assessment.** We tax the data center where inference runs, giving states and counties a local base, much as severance taxes do for oil and coal.
-- **The labor side of location.** We treat a facility's tokens as a workforce taxed where it works, as human workers are, so host communities share in the work done on their grid and their land (Section 5).
-- **Sequence.** We start with the local layer, which answers costs host communities bear now, and add state and federal layers as their problems appear (Section 3).
-
-Beyond these four, the incentive framework matters most, and it is what this paper offers; Section 12 compares it with other approaches, including where it is weaker. The exact rates are left to legislation and the other parameters to negotiation (Section 15); the argument is about which party holds which lever and what each lever rewards (Sections 2 to 4).
-
-One tax, four levers. Each party gains when the others' goals are met:
-
-| Party | Wants from a data center | What the token tax gives it |
-|---|---|---|
-| Local government | Noise, power and water problems solved; revenue | A share of every token made on its land, at lower rates as a site grows |
-| State government | Industry, revenue, power and water | A state layer, regional resource pools, and a fair shot at hosting |
-| Federal government | AI capacity in the US, not China | A uniform layer, and domestic credits allotted region by region |
-| AI companies | Profitable facilities, built fast | One predictable rule, willing hosts, efficiency credits, and tax only on output |
-
-Each lever pays off only when the others' goals are also met: hosts gain as sites grow, companies gain by spreading across regions, and the federal layer gains when capacity is built at home.
+- **Place.** The data center where the work runs is the point of assessment, which gives counties and states a base of their own.
+- **Base.** We tax the value of the work: metered tokens, each at its posted price, so a half-price token carries half the tax.
+- **Offset.** State and local token taxes are credited against the federal one, so no place gains by cutting its token tax.
+- **Neighbors.** Part of the local share belongs, by rule, to the properties closest to the site.
+- **Sequence.** The tax starts with costs that exist today and adds layers as their problems appear.
 
 ### How to read this paper
 
-The paper serves two kinds of reader: anyone weighing whether the idea makes sense, and the economists, legislators and AI company leaders who would have to make it work. The table suggests where each should start.
-
 | Reader | Start with | Then |
 |---|---|---|
-| General reader | Section 2 on what each party wants, and Section 3, the roadmap | Section 14, a short scenario set in 2035 |
-| Legislator or staff | Section 3: the roadmap, its first steps, and how a state law would work | Section 10 on where the tax is owed and its legal limits; Section 15 on what is left to negotiate |
-| Economist | Section 7 on the tax base and Section 8 on the formula and rates | Section 11 on incidence, cascading and revenue; Section 12 on how the roadmap compares |
-| AI company leader | Section 2's "Why each party signs" and Section 4's "The US wins in AI" | Section 3's "Rate stability"; Section 8's worked example; Section 10 on who pays |
+| General reader | Section 2 on who wants what, and Section 5 on the people next door | Section 14, a short scenario set in 2037 |
+| Legislator or staff | Section 3, the roadmap, and Section 4, the offset | Section 10 on legal limits; Section 15 on what is left to negotiate |
+| Economist | Section 7 on the base and Section 8 on the formula | Section 11 on incidence and revenue; Section 13 on weaknesses |
+| AI company leader | Section 2's "Why each party signs" and Section 3's "Rate stability" | Section 4's total rate; Section 8's worked example |
 
-## 2. The framework: who wants what
+## 2. Who wants what
 
-The token tax is an incentive system first and a revenue source second: a well-written tax law raises money and shapes behavior at once, on purpose. Four parties want different things from a data center, and today their wants collide: communities block projects, states give revenue away to win them, and builders work through a patchwork of one-off deals. The token tax gives each party a lever that pays off when the others' goals are met. This section sets out what each party wants and why each would sign; Section 3 lays out the path from a local layer to the full stack, and Section 4 the levers that do the aligning.
+The token tax is an incentive system first and a revenue source second. Today the parties' wants collide: communities block projects, states give revenue away to win them, and builders work through a patchwork of one-off deals. The tax gives each party a lever that pays off when the others' goals are met.
 
-### What each party wants
-
-| Party | What it wants | What the token tax gives it | Behavior it rewards |
+| Party | What it wants | What it gets | What it gives up |
 |---|---|---|---|
-| Local government | Noise, power and water problems solved; local tax revenue | A local share of the value of the work done on its land, in place of open-ended tax breaks; noise standards it enforces | Hosting data centers, and saying yes early |
-| State government | Industry and tax revenue; reliable power and water | A state layer, the regional water and grid pools it runs, and a fair shot at hosting, because each economic zone has its own allotment of federal credits | Siting in the state while sparing its water and grid |
-| Federal government | Data centers built in the US, not in China; a stable base for people support | A uniform federal layer that domestic facilities can offset with credits, while imported inference pays in full | Building in the US, efficiently |
-| AI companies | Profitable data centers, built quickly | One predictable rule in place of negotiated deals; communities that want facilities; lower local rates as a site grows; credits for efficiency and for spreading across regions; a tax due only when a facility produces | Efficient, growing sites in several willing regions |
+| Nearest residents | Quiet, safe water, affordable power, a house that holds its value | A yearly payment that follows the property, a one-time payment to existing owners, a standing buyout offer, enforceable limits | Some of the power that comes from opposing every project |
+| Host county | Revenue, and its costs covered | A share of the value of every token made on its land | Open-ended incentive deals |
+| State government | Industry, revenue, reliable power and water | A state layer that a neighbor cannot undercut once the offset exists | Using the token tax as a bargaining chip |
+| States with few data centers | A replacement for lost wage taxes | A share of federal revenue when their payrolls fall behind | Nothing they hold today |
+| Federal government | AI built in the US, and a stable base for people support | A uniform layer and a matching charge on imported inference | Part of its revenue, through the offset |
+| AI companies | Profitable sites, built fast | One total rate, faster decisions where published limits are met, a tax that follows output | A share of output, and negotiated breaks |
+| Workers | Income security | Transition support and local training | Nothing they hold today |
+| Schools and other local bodies | The revenue that abatements often take first | Part of the county's share, which property tax abatements do not touch | Reliance on abated property tax |
 
-One instrument can serve all four because AI differs from other industries in four ways. Its work can be metered exactly, token by token. It employs few people for its size, so wage-based local taxes miss it. It draws power and water at utility scale in one place. And its work can be routed anywhere in milliseconds while its buildings cannot move. A tax on metered work, owed where the work is done, fits those facts in a way that property, payroll and sales taxes do not.
+Utilities, tribal nations, energy producers, security agencies and US allies also have a stake. Utilities want new load that pays for its own upgrades. Tribal nations should be able to levy their own layer, creditable on the same terms as a state's. Allies are taken up in Section 4.
 
-The layers follow a long-standing rule of fiscal federalism, traced to Musgrave and Oates ([Breuillé and Duran-Vigneron, 2021](https://conference.nber.org/conf_papers/f178380/f178380.pdf)). Standard guidance assigns mobile tax bases to the highest level of government and leaves bases that stay put, such as real property and natural resources, to local governments, because competition for a mobile base can undermine the base itself ([Forum of Federations](https://www.forumfed.org/wp-content/uploads/2016/02/FiscalFederalismChapter3.pdf)). AI work can be routed anywhere in milliseconds, so its federal layer is uniform. The facility, its land and its draw on local power, water and roads cannot move, so the local layer is tied to the site. The work can still be routed away from a high local rate, which Section 10 takes up. The same literature also warns against several tiers taxing one base, because each ignores its effect on the others' revenue. The layers here do share one base, which is a cost of the design.
+### Why a share of the work
 
-### Other parties at the table
+One instrument can serve all of these because AI differs from other industries in four ways. Its work can be metered token by token. It employs few people for its size, so wage-based local taxes miss it. It draws power and water at utility scale in one place. And its work can be routed anywhere in milliseconds, while its buildings cannot move.
 
-The four parties above hold the main levers, but others decide whether a facility gets built and whether the politics hold. Each entry below is a starting point for negotiation, not a settled design. The principle behind every entry is the same: a payment should come in a form the party values and grow with the behavior the system needs, or it buys no alignment.
+Local governments have long taxed labor at the workplace. In 2006, 566 Ohio municipalities taxed the wages of people working within their limits, residents or not, at rates from 0.30 to 3 percent ([Ohio Department of Taxation](https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/communications/publications/brief_summaries/2009_brief_summary/municipal_income_tax.pdf)). A data center escapes that logic. Large projects often promise only dozens to a few hundred permanent workers ([Brookings, 2026](https://www.brookings.edu/articles/new-evidence-on-data-center-employment-effects/)), while the machine workforce inside is enormous.
 
-| Party | What it wants | Starting point for discussion |
+The comparison below is illustrative. The office park has 2,000 workers averaging \$80,000 a year. The data center is the facility from Section 8's worked example, with 50 staff at the same average pay. Both pay the same 2 percent local rate.
+
+| | Office park | Data center |
 |---|---|---|
-| Residents and ratepayers | Affordable power, quiet, safe water | A share of local token revenue, in the form residents value most, that grows when the facility meets its noise, water and power commitments; the grid pool charges each facility for the upgrades it causes |
-| Utilities and grid operators | Reliability, and new load that pays its way | A credit for facilities that cut load during grid emergencies, since much AI work can pause or shift |
-| Workers, displaced and local | Income security, retraining, construction and technician jobs | Federal and state revenue for transition support; local credits tied to training and apprenticeships |
-| School districts and other local taxing bodies | The revenue that property-tax breaks often take first | A defined share of the local layer |
-| Energy producers | Long-term buyers for gas, renewable and nuclear power | The carbon pool steers demand toward cleaner supply; facilities near stranded gas, as in the West Texas case |
-| Tribal nations | Sovereign tax authority and water rights | A tribal layer alongside the state and local layers |
-| National security agencies | Guaranteed compute in a crisis | AI capacity kept on US soil by the federal carrot; if Congress takes part of the federal layer in tokens, a strategic compute reserve (Section 9) |
-| US allies | Access to the US market without being treated as rivals | Mutual recognition: credit for facilities in countries that run a comparable token tax |
-| Buyers of AI | Low, predictable prices | A rate that is small next to how fast AI prices fall, and one uniform federal layer |
-
-For residents the form is open: cash, utility-bill credits, home efficiency upgrades or local services. What matters is the link. If the residents' share rises when the facility stays quiet, spares water and keeps the grid stable, neighbors gain when the facility behaves well and have a stake in holding it to account. Home efficiency upgrades do double duty, lowering household bills while freeing grid capacity. If energy is cheap relative to what a token sells for, a small slice of local token revenue can fund all of this, which goes to the heart of today's backlash.
-
-"AI companies" also splits on closer look. Operators run the chips and pay the tax, model labs rent compute and see it passed through, and landlords lease the buildings; each would bargain differently.
-
-Two commitments make the whole framework credible. Each facility's token, energy, water and credit figures are published, which lets residents and environmental groups see that the pools are fair. And the framework is reviewed on a fixed schedule, because AI changes faster than tax law; the largest long-run risk is inference moving onto phones and laptops, beyond the reach of a facility tax.
-
-### Why each party signs
-
-A framework aligns incentives only if every party does better inside it than outside. Mechanism design calls this the participation constraint, and the table runs it party by party. Where a party gives something up, the framework replaces it with a larger or steadier gain.
-
-| Party | Gives up | Gets in return |
-|---|---|---|
-| Local government | Open-ended incentive deals and abatements | A share of the value of the work done on its land, growing as sites grow; resource problems priced and paid for |
-| State government | Bidding wars fought with sales-tax exemptions | A state layer, regional water and grid pools, and a fair share of hosting through zone allotments |
-| Federal government | Some federal revenue, through domestic credits | AI capacity built at home and a revenue base for people support |
-| AI companies | A share of their output, and negotiated breaks | One predictable rule, communities that want them instead of blocking them, lower rates as sites grow, efficiency credits, and a tax due only when a facility produces |
-| Residents and ratepayers | The leverage of opposing every project | A share of local revenue that grows when the facility behaves well, and power bills shielded from grid costs |
-| Utilities and grid operators | Nothing they hold today | New load that pays for its upgrades and can step back in emergencies |
-| Workers | Nothing they hold today | Transition support from the federal and state layers, and local training |
-| School districts | Revenue lost to abatements today | A defined, published share of the local layer |
-| Energy producers | Nothing they hold today | Steady local buyers, including for gas they would otherwise flare |
-| Tribal nations | Nothing they hold today | Their own layer, on equal footing with states and localities |
-| National security agencies | Nothing they hold today | More AI capacity on US soil |
-| US allies | The effort of running a comparable token tax | Recognition and access to the US market |
-| Buyers of AI | A small price increase | More domestic capacity, built faster and with fewer blocked projects |
-
-Two parties pass the test only on conditions. AI companies sign if the tax stays small next to what they gain in speed and certainty, which is why the rates are tied to existing taxes on wages. Residents sign only if their share is visibly tied to how the facility behaves, which is why the published figures matter.
-
-### Not a partisan idea
-
-Token taxes have so far come mostly from Democrats, and H.R. 10044 went to Republican-led committees that, as of August 2026, had not indicated support ([TechTimes, 2026](https://www.techtimes.com/articles/324177/20260812/casars-ai-token-tax-would-end-payroll-subsidy-automation-fund-new-wpa.htm)). Democrats won both chambers in November 2026 ([Ballotpedia](https://ballotpedia.org/Election_results,_2026:_U.S._Congress)), so that may change; a bill that has not passed when this Congress ends in January 2027 has to be introduced again. But ending data center giveaways is not a one-party cause: in October 2026 Republican Senator Bernie Moreno introduced legislation to impose a 100 percent tax on any state or local incentive received by AI data centers of 100 megawatts or more ([Vanderbilt Policy Accelerator, 2026](https://cdn.vanderbilt.edu/vu-URL/wp-content/uploads/sites/412/2026/10/21184136/34-Ways-to-Tax-AI.pdf)). And the framework's balance of incentives gives conservatives much of what they want.
-
-| Conservative goal | Where the framework delivers |
-|---|---|
-| Beat China and keep AI built in America | The federal carrot, a matching charge on imported inference, and an allied compute bloc |
-| Produce more American energy, including gas | Gas burned at home under fair efficiency rules instead of flared or exported, as in the West Texas case |
-| State and local control | The tax can start as a county option under state law, with no new federal tax; states and localities set their own layers and negotiate their zones |
-| Lower taxes on work | Revenue that can fund cuts in taxes on workers, as Bridgewater suggests for AI tax revenue ([ASMN, 2026](https://asset-management-news.com/markets/bridgewater-35-percent-ai-token-tax-citizen-equity/)) |
-| Market prices, not bureaucratic formulas | The base is each token's posted price |
-| Light-touch environmental rules | Charges and credits that balance to zero, in place of prohibitions |
-| Rural growth | Data centers in rural counties that pay their way locally |
-
-Progressives get support for displaced workers, community benefits and resource pricing from the same framework. A design that each side can read as its own is what gives it a chance to pass.
-
-## 3. The roadmap
-
-The framework does not have to arrive whole. This section explains why the local incentive comes first, how the tax grows from a county layer to the full stack, how a state law would set it up, and how its rates stay stable.
-
-### Fix the local incentive first
-
-In most places the local incentive still runs backwards. Communities attract data centers by giving up revenue, then carry the costs with few jobs to show for it, and backlash follows. In November 2026 voters in Defiance, Ohio, banned data centers over 25 megawatts, with 65 percent in favor ([Statehouse News Bureau, 2026](https://www.statenews.org/section/the-ohio-newsroom/2026-11-10/heres-how-every-data-center-related-ballot-measure-fared-in-ohio)), and a statewide group has been seeking a constitutional amendment to do the same across Ohio ([Reuters via US News, 2026](https://www.usnews.com/news/politics/articles/2026-09-19/democrats-try-to-ride-data-center-backlash-to-election-victory-in-rural-us-midwest)).
-
-The pattern is national: \$64 billion of US data center projects were blocked or delayed by local opposition between May 2024 and March 2025 ([Data Center Watch](https://www.datacenterwatch.org/report)), and at least 75 projects worth \$130 billion in the first three months of 2026 alone ([TechTimes, July 2026](https://www.techtimes.com/articles/320963/20260719/palm-beach-rejects-600-mw-ai-campus-forcing-investors-rethink-sunbelt-bet.htm)).
-
-The bargain has started to shift. In 2026 several states repealed, limited or paused data center tax breaks, including executive pauses in Ohio and Illinois ([Leddy, 2026](https://tax.thomsonreuters.com/news/multistate-monitor-states-diverge-on-data-center-tax-incentives/)), and the largest companies began offering hosts more: Google, for one, said it will pay full real property taxes on the land and buildings at its new campuses ([Levy and Huamani, 2026](https://www.clickorlando.com/news/politics/2026/10/21/facing-pushback-on-data-centers-tech-giants-are-promising-hosts-more-money-and-fewer-secrets/)). These steps recover costs or end giveaways; none gives a community a share that grows with the work done on its land.
-
-The local share of the token tax turns this around. The community is paid for the work done on its land, so hosting becomes something to compete for rather than resist. Communities that say yes early gain the most: they build a local ecosystem of trained technicians, suppliers, power and fiber.
-
-Among communities, the aim is not to favor one town over another but to make every willing community a good place to build. Changing the local incentive is the easiest reform and the one the rest depends on: once localities want facilities, the state and federal layers work as designed.
-
-### Grow as you go
-
-The tax begins as a local layer that pays host communities for costs they bear now. The table shows what each later phase adds, who enacts it and what might trigger it.
-
-| Phase | Problem it answers | What is added | Enacted by | Next phase when |
-|---|---|---|---|---|
-| 1\. Local | Noise, water and grid strain at the site, and a property-tax base that shrinks as servers depreciate | A county layer on the value of work done at the site, with the scale schedule; counties opt in and set rates under a state cap | A state enabling law, then county or city councils | Resource strain crosses county lines, and many counties use the layer |
-| 2\. State | Water and grid strain across a watershed or grid region | A state layer, the water and peak-demand pools, and state collection of the local layers | State legislatures | Several states run layers, and AI's effect on jobs and the payroll base shows in national data |
-| 3\. Federal | Lost payroll revenue, displaced workers, competition with China, and concentration in a few places | The federal layer, the electricity and carbon pools, zone allotments of credits, and the import charge | Congress | No further phase; rates are reviewed every few years against the labor share of income |
-
-The triggers are examples; when each phase begins is for legislatures to settle (Section 15).
-
-The first phase needs no forecast about jobs. It answers costs a data center puts on its neighbors today.
-
-A local share that grows with the work turns neighbors into hosts, and it makes a token tax familiar before anyone proposes a federal one. The first-phase rate is set by what the host community needs, not by payroll; the payroll-tax anchor belongs to the federal layer, which comes last. The reference rates in Section 8 describe the full stack, once all three phases are in place.
-
-Each later phase is easier to administer than the first, because the meters, posted-price reports and tax returns already exist.
-
-Stopping early is a feature, not a failure. If the federal layer proves unnecessary, the first phase still pays host communities and builds the meters, prices and returns a later layer would need. The real risk is the reverse: displacement arrives and the later phases do not, or Congress preempts local token taxes first (Section 10).
-
-### First steps
-
-A state that wanted to start could do so in five steps:
-
-1.  A uniform-law body or a group of states drafts a model enabling act, so every state's law shares one base (metered tokens at posted prices), one set of definitions, one quarterly return, a cap on local rates and dates for review.
-2.  A state enacts it, and host counties opt in and set their rates under the cap.
-3.  Operators file a quarterly return for each facility, and the state collects the local layers and passes them to the counties, as many states already do for local sales taxes.
-4.  Once a watershed or grid region has enough facilities to balance, the state opens its water and peak-demand pools.
-5.  At each review date, the legislature decides from the published figures whether the next phase is needed.
-
-### How a state law would work
-
-A state law sets the rules, each county its rate, and each site its conditions.
-
-| Decided by | What it fixes | Why there |
-|---|---|---|
-| State enabling law | The base (metered tokens at posted prices), definitions, the quarterly return, state collection, the maximum local rate, the shape of the scale schedule, and review dates | One set of rules across the state, with the worst case known in advance |
-| County ordinance | Whether to opt in, and its rate up to the cap | Local choice, public and the same for every facility in the county |
-| Host agreement, site by site | Noise limits, water commitments, the form of the residents' share, local training, and any time-limited development break | The local issues, negotiated in the open and published |
-
-The rate is set by public ordinance, not bargained deal by deal. Deal-by-deal rates would bring back the one-off bargains the framework is meant to end, with towns bidding against each other in private. A public schedule lets a company know the tax before it picks a site; counties still compete, but openly and only up to the cap, which limits that competition until the federal phase rebalances the country.
-
-### Rate stability
-
-A data center is a long-lived investment, so its tax must be predictable for years. Five rules provide that:
-
-1.  **A rate locked at the start of operations.** A facility's local rate is fixed for a set term, such as 10 to 15 years. A county can change its rate for new facilities but cannot raise it on existing ones during the term, much as property-tax abatement agreements run for fixed terms today.
-2.  **A cap in state law.** Only the legislature can move it, so even an unlocked rate has a known ceiling.
-3.  **Changes on fixed dates, with long notice.** Sales taxes already work this way: West Virginia lets local rate changes take effect only on the first day of a calendar quarter after at least 60 days' notice to sellers ([W. Va. Code § 11-15B-35](https://code.wvlegislature.gov/11-15B-35/)). A token tax needs a longer notice period, closer to a year or two.
-4.  **A base that adjusts itself.** Because the tax is a share of what the work sells for, the tax per token falls as prices fall, with no rate change. An operator can model it as a fixed percentage of the value of its work at a site.
-5.  **The end state published up front.** The larger uncertainty is whether state and federal layers arrive later. Publishing the full stack now, with new layers applying only going forward and with long lead times, lets companies plan to a known ceiling. A local lock does not protect against a later federal layer. A standby federal layer, enacted at zero and switched on by preset triggers, would let Congress act quickly without surprising anyone.
-
-Locks trade flexibility for predictability. They protect investors and give both sides a known rate, but they freeze mistakes for the length of the term. The resource charges stay flexible: they adjust each period while netting to zero across the pool, so a facility can estimate them from its own efficiency.
-
-## 4. The levers
-
-A few levers do the aligning: a lower local rate as a site grows, federal credits that spread capacity across regions and keep it in the US, and charges and credits that price power, water and carbon. This section describes each, uses West Texas gas as a worked case, and ends with the rule for development breaks.
-
-### Rewarding scale at each site
-
-Data centers get cheaper to run as they grow, because power, cooling, fiber and staff are shared across more capacity. The local layer should reward that. Each added block of capacity at a site pays a lower local rate than the block before, so a company that expands where it already operates pays less per token on the expansion. Where tax credits for low earners phase out as income rises, this one phases in as a site grows. The community still gains from every block, since a lower rate on more work is still more revenue.
-
-### Balancing across the country
-
-Rewarding scale at each site, on its own, would pull capacity into a few places with the cheapest power and the friendliest rules. The federal layer pushes back with regional allotments. The country is divided into economic zones, and each zone receives a fixed allotment of federal credits: the discounts on the federal layer that reward domestic building. Localities keep pushing for more capacity, and within a zone the scale incentive keeps working. Once a zone has awarded its allotment, further growth there pays the full federal layer, and the next facility looks to a zone that still has credits to give.
-
-Federal housing tax credits already work this way: each state receives an annual allocation of credit authority based on its population, and developers compete for awards through state housing finance agencies ([Low-Income Housing Tax Credit overview](https://en.wikipedia.org/wiki/Low-Income_Housing_Tax_Credit)). How the zones are drawn and how large each allotment is are for federal, state and local governments to negotiate.
-
-The result is several concentrated hubs, each with the tax revenue that concentration brings, rather than one place winning at the expense of the rest. A company that builds everything in Texas soon exhausts Texas's allotment; one that builds in Texas, Ohio, Arizona and Pennsylvania draws on four. The hubs are big enough to capture economies of scale, and spread widely enough that one regional grid failure or drought cannot take out the country's capacity.
-
-### A federal carrot for building in the US
-
-The federal government wants AI capacity built at home rather than in rival countries such as China, and the federal layer can pull it home without a ban. The layer applies to all AI work done in the US, whoever buys it, and a matching charge applies to inference sold to US users from facilities abroad. A domestic facility can draw on its zone's allotment of federal credits and earn credits in the national resource pools below. A foreign facility pays the full federal layer, collected from the provider that sells to US customers, and earns no credits, unless its home country runs a comparable token tax.
-
-The aim is that serving the US market from US soil is the cheaper option. A foreign facility pays no state or local layer, so that holds only while the federal credits are worth more than those layers cost. Treating foreign and domestic services differently raises trade-law questions, which we leave for legal review (Section 15).
-
-### The US wins in AI, and AI wins in the US
-
-The framework has to keep the US the best place to build AI. A technology lead fades if it is overtaxed, so the rates must stay low enough that building at home beats building abroad. They must also sit alongside export rules that keep frontier capacity out of rivals' hands, and the two have to be balanced. Four design choices push in that direction without weakening the other incentives.
-
-- **Exported work pays like labor; imported work matches.** Tokens worked in the US pay the federal layer whoever buys them, just as wages for work sold abroad still pay payroll tax. The layer helps fund the courts, grid and security that make the US a good place to run AI. The matching charge on imported inference, described above, means that, for US customers, building at home never carries the heavier federal tax.
-- **Front-loaded zone allotments.** Each zone's federal credits are largest in the early build-out years and taper as capacity matures, so the incentive is strongest while the lead matters most.
-- **A small-company allowance.** The first block of each company's work each year, by value, goes untaxed, like a standard deduction, so startups can compete with incumbents and the US ecosystem stays broad.
-- **One return for every government.** Once the federal layer exists, each operator files a single national return that reports each facility, and the revenue is split by site among the federal, state, local and tribal layers, so compliance stays cheap and no company faces a patchwork of filings.
-
-### Pricing power, water and carbon
-
-Each facility pays for the electricity, water and other resources it uses at their full value to the public, through charges and credits that balance to zero. A facility that uses more of a resource per dollar of work than the average pays a charge; one that uses less receives an equal credit. The adjustments raise no net revenue for any government. They exist only to give each resource its true price.
-
-EPA's ENERGY STAR program already ranks data centers on a 1-to-100 scale built on power usage effectiveness: total facility energy divided by IT energy ([EPA, 2018](https://www.energystar.gov/sites/default/files/tools/Data_Center_August_2018_EN_508.pdf)). The industry measures water the same way, as liters per kilowatt-hour of IT energy ([Wikipedia](https://en.wikipedia.org/wiki/Water_usage_effectiveness)). Both ratios measure overhead, not work: a facility with excellent cooling and outdated chips can score well. We measure use per dollar of work instead.
-
-Readers can skip the formula: the water example below shows how it works. For each resource r, u is a facility's use per thousand dollars of work and v is the resource's value: what one more unit costs the public, minus what the facility already pays for it. With V counted in thousands of dollars of work, the adjustment and the pool average are:
-
-```math
-A_{f,t} = V_{f,t} \sum_{r} v_r \left( u_{r,f} - \bar{u}_r \right), \qquad \bar{u}_r = \frac{\sum_{g} V_{g,t} \, u_{r,g}}{\sum_{g} V_{g,t}}
-```
-
-Because the average is weighted by the value of work across the pool, charges and credits sum to exactly zero each period. France's bonus-malus for new cars, a fee-and-rebate system begun in 2008, shows why both features matter ([ICCT](https://theicct.org/practical-lessons-in-vehicle-efficiency-policy-the-10-year-evolution-of-frances-co2-based-bonus-malus-feebate-system/)). At first it paid out far more in rebates than the government had projected, and its steps led carmakers to design vehicles that tested just below each one. A pivot recomputed every period keeps the pool balanced, and a continuous price leaves no step to game.
-
-| Resource | Measured as | Pool that balances | Value set by |
-|---|---|---|---|
-| Electricity | Kilowatt-hours per \$1,000 of work | National | EPA, including grid costs shifted to other ratepayers |
-| Water | Liters per \$1,000 of work | Each watershed or state | The water authority: affordable on average, high enough at the margin that saving water pays |
-| Peak grid demand | Power drawn during grid peak hours, per \$1,000 of work | Each grid region | The grid operator's capacity value |
-| Carbon | Emissions from the facility's power supply, per \$1,000 of work | National | EPA; gas that would otherwise be flared counts as carbon-free during a development period that phases out |
-| Waste heat reused | Heat delivered to nearby buildings or industry | Credit within the electricity pool | The fuel it displaces |
-
-Noise is handled differently. It is a nuisance at one site rather than a use per unit of work, so it belongs in permit standards and fines that the county sets and enforces. A pool also needs enough facilities to balance, since a county with one data center would always net to zero. That is why water pools cover a watershed or state, and the electricity and carbon pools are national.
-
-In the illustrative water pool below, water is valued at \$2 per cubic meter above its tariff:
-
-| Facility | Work a month (millions of dollars) | Water use (liters per \$1,000 of work) | Difference from pool average | Adjustment a month |
-|---|---|---|---|---|
-| A | 10 | 100 | −425 | \$8,500 credit |
-| B | 20 | 400 | −125 | \$5,000 credit |
-| C | 10 | 1,200 | +675 | \$13,500 charge |
-| **Pool** | **40** | **525 average** |  | **\$0** |
-
-The adjustments are small next to the tax when resources cost little relative to what a token sells for. That is intended: each resource carries its value and no more, and the price acts where operators choose cooling systems, power contracts and sites.
-
-Measuring the work, not the power, also fixes the flaw in an electricity tax. If a facility's power use falls while its work rises, an electricity tax falls with it, and the public collects less for more work. Here the token tax tracks the work, and the efficiency gain arrives as a credit. Energy and water figures come from utility and water meters, the same meters auditors use to check token returns (Section 8).
-
-### Pricing water: affordable, but worth saving
-
-Water should stay affordable, yet cost enough that saving it pays. The balanced design delivers both. A facility at the pool average pays no net charge, so the average facility's water bill stays at its ordinary tariff. The value v sets only the spread around that average, so it can be high enough that a wasteful facility's charge exceeds the cost of better cooling.
-
-A practical rule is to set v at the price per cubic meter at which the cheapest available water-saving upgrade in the watershed pays for itself. Any facility above the average then finds the upgrade cheaper than the charge, while households and other water users see no change, because the charges and credits stay inside the data center pool.
-
-### The case of West Texas gas
-
-West Texas shows why resource rules should work as a game with fair scoring rather than as a prohibition. The Permian Basin has often produced more gas than its pipelines could carry away, and producers flare what they cannot move or sell. When the pipelines fill, gas at the Waha hub, the region's trading point, sells for less than nothing. Prices there were below zero on 42 percent of trading days in 2024, by Natural Gas Intelligence data reported by EIA ([EIA, 2025](https://www.eia.gov/todayinenergy/detail.php?id=64445)), and for a record 78 days in a row in spring 2026 ([Pipeline & Gas Journal, 2026](https://pgjonline.com/news/2026/may/waha-gas-prices-hit-16-week-high-as-permian-pipeline-constraints-ease)). Texas taxes gas production at 7.5 percent of market value but taxes gas lawfully vented or flared at zero ([Texas Comptroller](https://comptroller.texas.gov/taxes/natural-gas/)). A flare raises no revenue, does no work and answers to no efficiency rule. Texas already points the other way in one respect: it also zero-rates gas that would otherwise be flared when it is consumed within 1,000 feet of the well, with the Railroad Commission certifying the claim.
-
-Prohibitive federal rules on gas-fired data centers would not keep that gas in the ground. Texas would flare it or sell it to be burned elsewhere, and the infrastructure, the local revenue and the environmental control would leave with it; if the gas is exported, so is the say over how efficiently it is burned. Turning the gas into tokens near the wellhead keeps all three. The county collects its local layer, the state collects its layer on top of any severance tax, and the facility's power and carbon use are scored against the national pools.
-
-Developers are already moving. In December 2026, Diamondback Energy, Vistra and Helix announced plans for a West Texas AI data center on about 2,000 acres, fueled by gas from Diamondback's own Permian wells ([World Oil, 2026](https://worldoil.com/news/2026/12/2/diamondback-vistra-helix-to-power-west-texas-ai-data-center-with-permian-gas/)). Under the token tax, a facility like this pays into the carbon pool if it emits more per dollar of work than the national average, and earns credits for efficient turbines, for reused waste heat, and for gas certified as otherwise flared, as Texas already certifies for its own exemption.
-
-Starting now matters. The first facilities build the pipelines, transmission, water systems and workforce that make a region a lasting AI hub, and the rules they grow up under become the region's norms. A token tax in place before that build-out sets fair rules on energy efficiency from the start, instead of trying to retrofit them later or ceding them to whoever burns the exported gas.
-
-### Capital, labor and development breaks
-
-The token tax completes the tax picture of a data center rather than replacing it. As Section 1 set out, property and income taxes already reach its capital, and payroll and token taxes reach its labor. Tax breaks have a place on both bases as development policy, provided each one is visible, tied to one base and set to expire.
-
-The flared-gas treatment above is such a break. It makes sense while Permian gas is stranded and makes none once pipelines and local demand catch up, so it should shrink as those conditions pass. Its length and pace are for negotiation; what matters is that the law labels it as a break and gives it an end.
-
-The same rule applies to the breaks communities negotiate today. A sales-tax exemption or property abatement on the capital side can stay if it is published, time-limited and weighed against the local token revenue it helps attract. What the token tax ends is the open-ended, deal-by-deal giveaway that leaves the labor side of the facility untaxed.
-
-## 5. The labor side of location
-
-Data center policy counts the people a facility employs and ignores the work it does. We treat a facility's tokens as a workforce that works in the host community and, like any workforce, pays for the place where it works.
-
-### Places tax workers where they work
-
-Local governments have long taxed labor at the workplace. In 2006, 566 Ohio municipalities taxed the wages of residents and of nonresidents working within their limits, at rates from 0.30 to 3 percent, with employers withholding the tax and remitting it monthly ([Ohio Department of Taxation](https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/communications/publications/brief_summaries/2009_brief_summary/municipal_income_tax.pdf)). The logic is the benefit principle: people who work in a place use its roads, water, police and fire service, and help pay for them.
-
-### Data centers escape the labor side
-
-A data center's human workforce is small. Large projects often promise only dozens to a few hundred permanent workers, and their construction jobs are temporary ([Brookings, 2026](https://www.brookings.edu/articles/new-evidence-on-data-center-employment-effects/)). Its machine workforce is enormous, and it pays no wage tax anywhere.
-
-Incentive deals are judged on those few human jobs, and states have given revenue away to win them. Ohio forwent more than \$2 billion in sales tax through data center incentives in 2024 and 2025, and by September 2026, 71 percent of Ohioans supported a temporary ban on new construction ([Reuters via US News, 2026](https://www.usnews.com/news/politics/articles/2026-09-19/democrats-try-to-ride-data-center-backlash-to-election-victory-in-rural-us-midwest)). Ohio's governor has paused the state's sales tax exemption for new data center projects ([Leddy, 2026](https://tax.thomsonreuters.com/news/multistate-monitor-states-diverge-on-data-center-tax-incentives/)).
-
-### Two workplaces in one county
-
-The comparison below is illustrative. The office park has 2,000 workers averaging \$80,000 a year. The data center is the facility from Section 8's worked example, with 50 staff on the same average pay. Both pay the same local rate, 2 percent here only for illustration, on wages and on the value of the data center's work.
-
-|                        | Office park          | Data center                  |
-|------------------------|----------------------|------------------------------|
-| People employed        | 2,000                | 50                           |
-| Local wage tax at 2%   | \$3.2 million a year | \$80,000 a year              |
-| Machine work performed | None                 | \$48 million of work a month |
-| Local token tax at 2%  | None                 | \$11.5 million a year        |
+| People employed | 2,000 | 50 |
+| Local wage tax at 2% | \$3.2 million a year | \$80,000 a year |
+| Machine work performed | None | \$48 million a month |
+| Local token tax at 2% | None | \$11.5 million a year |
 
 Leaving property tax aside on both sides, a data center taxed only on its people contributes 2.5 percent of what the office park does. Taxed on its work as well, it contributes more than three times as much.
 
-### Taxed for their environment
+### Consent is the bottleneck
 
-Token workers draw on their surroundings as human workers do. They use the grid, water for cooling, land and roads, and they pass noise and grid costs to their neighbors. The local layer of the token tax is a charge for that environment, and its revenue goes to local development: roads, schools, the grid and the water system. Section 4's charges and credits price the power and water each facility uses at their full value.
+In an October 2026 poll, 72 percent of Americans opposed a new data center in their own community, including 58 percent of Republicans and 81 percent of Democrats ([ABC News/Washington Post/Ipsos](https://abc7news.com/story/most-americans-say-ai-is-bad-society-oppose-more-data-centers-abcpostipsos-poll/19964027/)). Opinion has been moving against them. The share of adults who say data centers are mostly bad for nearby quality of life rose from 30 percent in January 2026 to 49 percent in August ([Pew Research Center, 2026](https://www.pewresearch.org/short-reads/2026/09/22/americans-views-of-data-centers-have-turned-more-negative/)).
 
-Rep. Andrea Salinas's H.R. 10102 moves in this direction with a 1-cent-per-kilowatt-hour excise on electricity used by data centers over 1 megawatt, split evenly among federal funds for public lands, housing, highways, hazardous-waste cleanup and energy loan guarantees ([Congress.gov](https://www.congress.gov/119/bills/hr10102/BILLS-119hr10102ih.pdf)). A token tax charges the work rather than the electricity, so the community's revenue tracks what is done there and does not shrink as chips become more efficient.
+The money at stake is large. At least 75 projects worth \$130 billion were blocked or delayed in the first three months of 2026 ([TechTimes, July 2026](https://www.techtimes.com/articles/320963/20260719/palm-beach-rejects-600-mw-ai-campus-forcing-investors-rethink-sunbelt-bet.htm)). In November, voters in Defiance, Ohio, banned data centers over 25 megawatts with 65 percent in favor ([Statehouse News Bureau, 2026](https://www.statenews.org/section/the-ohio-newsroom/2026-11-10/heres-how-every-data-center-related-ballot-measure-fared-in-ohio)).
 
-A community that collects tax from its machine workforce has a reason to host one. Facilities would then compete for sites the way employers do: by what they bring, not by what they are excused from paying.
+**County revenue alone does not settle it.** Loudoun County, Virginia, is the hardest test. Data centers brought it \$1.2 billion in fiscal 2026, about 39 percent of its budget ([Loudoun County](https://www.loudoun.gov/6439/Data-Center-Dashboard)). In 2025 the county still ended "by right" approval for new ones, amid concerns about noise, water, air quality, land values and energy ([Loudoun County](https://www.loudoun.gov/6408/Data-Centers-The-Loudoun-Story)). A rich county budget and an unhappy neighborhood can exist at the same time. That is why Section 5 deals with households rather than budgets.
 
-## 6. Background
+### Why each party signs
 
-The token tax draws on three literatures: the case that tax codes favor automation, the 2026 wave of AI tax proposals, and older taxes paid in labor, in kind or where a resource leaves the ground.
+A framework holds only if every party does better inside it than outside. Two parties sign only on conditions. AI companies sign if the tax stays small next to what they gain in speed and certainty, which is why the local rate is capped in state law and the federal rate is published in advance. Residents sign only if they are protected first and paid second, which is why limits on noise and water come before any payment.
 
-### The automation bias in the tax code
+### Not a partisan idea
 
-Acemoglu, Manera and Restrepo find that the US tax system favors capital over labor and has done so more in recent years, which has pushed automation past its efficient level ([NBER, 2020](https://www.nber.org/papers/w27052)). Firms therefore automate some tasks that workers would do at lower social cost. Rep. Greg Casar puts the same point plainly: replacing a worker saves payroll tax, which is "functionally a tax break" ([TechTimes, 2026](https://www.techtimes.com/articles/324177/20260812/casars-ai-token-tax-would-end-payroll-subsidy-automation-fund-new-wpa.htm)).
+Token taxes have so far come mostly from Democrats, and H.R. 10044 went to Republican-led committees that, as of August 2026, had not indicated support ([TechTimes, 2026](https://www.techtimes.com/articles/324177/20260812/casars-ai-token-tax-would-end-payroll-subsidy-automation-fund-new-wpa.htm)). Democrats won both chambers in November 2026 ([Ballotpedia](https://ballotpedia.org/Election_results,_2026:_U.S._Congress)), so that may change, though a bill that has not passed when this Congress ends in January 2027 has to be introduced again. Ending giveaways already crosses party lines: in October 2026 Republican Senator Bernie Moreno introduced a 100 percent tax on state or local incentives received by AI data centers of 100 megawatts or more ([Vanderbilt Policy Accelerator, 2026](https://cdn.vanderbilt.edu/vu-URL/wp-content/uploads/sites/412/2026/10/21184136/34-Ways-to-Tax-AI.pdf)).
 
-The fiscal stakes are large. Korinek and Lockwood, citing congressional data, note that about three quarters of federal tax revenue comes from labor ([Korinek and Lockwood, 2026](https://www.brookings.edu/articles/future-tax-policy-a-public-finance-framework-for-the-age-of-ai/)). RAND finds that corporate rates would need to roughly double to match labor tax rates, and that cheap AI could shrink corporate profits through deflation ([RAND, 2026](https://www.rand.org/pubs/research_reports/RRA4980-1.html)).
+Conservatives can find state and local control here, market prices as the base, protection for homeowners, revenue that could fund lower taxes on work, and a reason to build in America. Progressives can find support for displaced workers, community benefits and resource pricing. A design that each side can read as its own has a better chance of passing.
 
-Korinek and Lockwood also set the main objection this paper must answer. They support token taxes on final consumers but warn that taxing compute or business-to-business tokens would cascade through production and discourage data center investment. Section 11 takes this up directly.
+## 3. The roadmap
 
-### Token and AI tax proposals in 2026
+The framework does not have to arrive whole. It starts where the costs are felt today and grows only as later problems appear.
 
-| Proposal | Base | Rate | Who pays | Paid in |
+| Phase | Problem it answers | What is added | Enacted by | Next phase when |
 |---|---|---|---|---|
-| [H.R. 10044](https://www.congress.gov/119/bills/hr10044/BILLS-119hr10044ih.pdf), AI Tax and Work Protection Act (Aug 2026) | Fair market value of tokens processed, or AI revenue if higher | 2% of token value or 3% of revenue, rising when U-4 unemployment tops 5% | Foundation-model developers and sellers | Cash, to a federal trust fund |
-| [Wyden draft](https://www.finance.senate.gov/wp-content/uploads/2026/10/102326_data_center_tax_package_one-pager__technical_summary.pdf), Senate Finance Democratic staff (Aug 2026; discussion draft Oct 2026) | Gross receipts from services provided by US data centers, with an imputed amount for the largest companies | A "low single-digit rate" in August ([Vanderbilt](https://cdn.vanderbilt.edu/vu-URL/wp-content/uploads/sites/412/2026/10/21184136/34-Ways-to-Tax-AI.pdf)); left open in the draft | Data center operators | Cash, with displaced workers a stated priority |
-| [H.R. 10102](https://tax.thomsonreuters.com/news/experts-unpack-proliferating-ai-tax-proposals/), Data Center Community Reinvestment Act (Aug 2026) | Electricity used by data centers over 1 MW | 1 cent per kWh | Data center operators | Cash, for five federal funds |
-| [Tax AI Data Centers Act](https://www.warren.senate.gov/newsroom/press-releases/warren-blunt-rochester-schneider-introduce-bill-to-tax-ai-data-centers/), Warren, Blunt Rochester and Schneider (Dec 2026) | Electricity used by AI data centers of 20 MW or more | 10 cents per kWh; 20 cents above 500 MW | Large AI data centers | Cash; its sponsors name workers and families |
-| [Bridgewater](https://asset-management-news.com/markets/bridgewater-35-percent-ai-token-tax-citizen-equity/) policy paper (Oct 2026) | AI usage | 35% | Not specified in coverage | Cash, used to buy AI equity for citizens |
-| [Korinek and Lockwood](https://www.brookings.edu/articles/future-tax-policy-a-public-finance-framework-for-the-age-of-ai/) (Jan 2026) | Tokens sold to final users; business purchases exempt | Not set | Final consumers | Cash |
-| [Tax Policy Center](https://taxpolicycenter.org/briefs/taxing-artificial-intelligence) usage tax | Tokens a model processes or produces | Not set | Consumers | Cash |
-| [Bores AI Dividend](https://www.alexbores.nyc/files/Bores-Dividend_Policy.pdf) | AI usage measured in tokens, one of three funding options | "Modest" | Not specified | Cash, funding a contingent dividend |
-| Capital and profit tax reform, Brookings, ITEP and Tax Foundation authors (Aug 2026) | Capital gains, corporate profits and depreciation rules, not AI alone | Not set | Owners and corporations | Cash |
-| **This paper** | Tokens processed, each at its posted price | Similar to taxes on wages, in federal, state and local layers | The inference operator at the data center | Cash, with an option to take part in tokens |
+| 1\. Local | Noise, water and grid strain; neighbors who carry costs and see no gain | A county layer on work done at the site, with the neighbor share; counties opt in and set rates under a state cap | A state enabling law, then county or city councils | Many counties use the layer, and strain crosses county lines |
+| 2\. State | Water and grid strain across a watershed or grid region | A state layer, resource pools, and state collection of local layers | State legislatures | Several states run layers, and others begin to undercut them |
+| 3\. Federal floor | States undercutting one another | A low federal token tax, fully creditable for state and local token taxes, and a matching charge on imported inference | Congress | The displacement trigger in Section 6 is met |
+| 4\. Full federal layer | Lost payroll revenue and displaced workers | A federal rate similar to the employer's payroll tax, a capped credit, the displacement share, and zone credits | Congress, ideally in advance, on standby | No further phase; rates are reviewed every few years |
 
-Wyden's draft taxes what data centers earn; H.R. 10102 and the Tax AI Data Centers Act tax the electricity they use. H.R. 10044 taxes tokens, reaches a developer's internal use when that use cuts its workforce, and exempts research by governments, universities, federal research centers and charities. The table is not complete: Senator Mark Kelly has a bill to tax AI-generated content by the gigabyte, and Senator Ruben Gallego has proposed a 10 percent tax on data center receipts ([Vanderbilt Policy Accelerator, 2026](https://cdn.vanderbilt.edu/vu-URL/wp-content/uploads/sites/412/2026/10/21184136/34-Ways-to-Tax-AI.pdf)). Every proposal collects cash; this paper adds an option to take part in tokens. Section 12 compares these approaches with this paper's roadmap.
+The triggers are examples for legislatures to settle.
 
-### Older precedents
+The first phase needs no forecast about jobs. The third needs none either: it exists to stop undercutting, and in a state that already taxes at the floor rate it adds nothing to an operator's bill. Only the fourth depends on displacement, and it waits for displacement to show up.
 
-Nineteenth-century American road taxes are the closest precedent for paying a tax in tokens. Oregon assessed most men aged 21 to 50 two days of road work a year, and "any one may pay two dollars to the supervisor in lieu of any such day's work" ([The Chinese Tax Cases, 14 F. 338, C.C.D. Or. 1882](https://law.resource.org/pub/us/case/reporter/F/0014/0014.f.0338.pdf)). That is a labor tax payable in labor or in cash at a fixed conversion rate, which is the structure of the token option in Section 9.
+Stopping early is a feature. If the full federal layer proves unnecessary, the earlier phases still pay hosts and neighbors, and they build the meters, price reports and tax returns that a later layer would need. The real risk is the reverse: displacement arrives and the later phases do not, or Congress preempts local token taxes first (Section 10).
 
-The federal oil and gas Royalty-in-Kind program is the cautionary precedent. Interior accepted "oil and natural gas from producers in lieu of cash royalties" until it announced the program's end in 2009 ([US Department of the Interior, 2009](https://www.doi.gov/news/pressreleases/Salazar-Ends-Controversial-Royalty-in-Kind-Program)). The stated reasons were that it involved government too deeply in commodity markets and, per GAO, might not ensure a fair return. Any in-kind token tax must solve valuation and disposal better than that program did.
+### First steps for a state
 
-Severance taxes supply the geography. States tax oil, gas and coal where they leave the ground, some by volume, per barrel or per ton, and others by value, as Texas does. We treat a data center as a site where machine labor is extracted, and tax it there.
+1.  A uniform-law body or a group of states drafts a model enabling act, with one base, one set of definitions, one quarterly return, a cap on local rates, a minimum neighbor share, and review dates.
+2.  A state enacts it, and host counties opt in and set their rates under the cap.
+3.  Operators file one return for each facility. The state collects the local layers and passes them on, as many states already do for local sales taxes.
+4.  Once a watershed or grid region has enough facilities, the state opens its resource pools.
+5.  At each review date, the legislature decides from published figures whether the next phase is needed.
+
+### Who decides what
+
+| Decided by | What it fixes | Why there |
+|---|---|---|
+| State enabling law | The base, definitions, the return, collection, the maximum local rate, the minimum neighbor share, and review dates | One set of rules, with the worst case known in advance |
+| County ordinance | Whether to opt in, its rate up to the cap, and the neighbor zone | Local choice, public and the same for every facility |
+| Host agreement, site by site | Noise limits, water commitments, setbacks, buyout terms, the minimum neighbor payment, local training, and any time-limited development break | Local issues, negotiated in the open and published |
+
+The rate is set by public ordinance, not bargained deal by deal. A public schedule lets a company know the tax before it picks a site, and it lets residents know their share before they decide how they feel about one.
+
+Better still, communities could **volunteer**. A state could publish the terms, invite places to apply, and require a local vote. A town that applied for a data center stands in a different position from a town that had one announced to it.
+
+### Rate stability
+
+A data center is a long-lived investment, and trust can fail in both directions. Before construction, the operator can walk away. Afterward, the building is stuck, and a government is tempted to raise the tax. Five rules protect both sides:
+
+1.  **A locked local rate.** A facility's local rate is fixed for a set term, such as 10 to 15 years from the start of operations. It moves during that term only to fit under a later federal credit cap, as the enabling law provides. The neighbor share is locked for the same term.
+2.  **A cap in state law.** Only the legislature can move it.
+3.  **Changes on fixed dates, with long notice.** West Virginia lets local sales tax changes take effect only on the first day of a calendar quarter, after at least 60 days' notice to sellers ([W. Va. Code § 11-15B-35](https://code.wvlegislature.gov/11-15B-35/)). A token tax needs closer to a year or two.
+4.  **A base that adjusts itself.** Because the tax is a share of what the work sells for, the tax per token falls as prices fall, with no rate change.
+5.  **The end state published up front.** Congress can enact the full layer at zero and let a preset trigger switch it on. Companies then plan to a known ceiling.
+
+Locks have a cost: they freeze mistakes for the length of the term.
+
+## 4. The offset: why no state gains by cutting the tax
+
+A state that taxes AI work alone invites its neighbor to charge less. The neighbor has the same worry about the next state, so each does better by cutting, and all of them end up with little. The sales tax exemptions of the past decade show where that leads. A federal credit changes the choice.
+
+### How it works
+
+The federal government levies a token tax. An operator subtracts the state and local token taxes it has paid on the same work, up to a cap. The illustration below uses a federal rate equal to today's employer payroll share, 7.65 percent, and a credit capped at 3 percentage points, on \$100 of AI work.
+
+| What the state and county charge | Operator pays in total | State and county keep | Washington keeps |
+|---|---|---|---|
+| Nothing | \$7.65 | \$0 | \$7.65 |
+| 2% combined | \$7.65 | \$2.00 | \$5.65 |
+| 3% combined, the credit cap | \$7.65 | \$3.00 | \$4.65 |
+| 4% combined, above the cap | \$8.65 | \$4.00 | \$4.65 |
+
+**Up to the cap, the operator's total never changes.** A state that charges nothing is no cheaper. It has only handed its share to Washington. A state that goes above the cap does raise its price, so the cap also discourages overreach.
+
+States and counties still compete, on power, land, speed and a trained workforce. They stop competing on giving the tax away, as long as the credit cannot be claimed on tax that is handed back.
+
+### No credit for tax handed back
+
+Without that condition, the offset has a hole. A state could charge 3 percent, let the operator claim the credit, and return the money as a grant or a tax break. The operator would pay 4.65 percent instead of 7.65, the state would be no worse off than if it had charged nothing, and Washington would pay for the discount.
+
+The law that creates the credit should therefore deny it for any tax handed back. The foreign tax credit already works this way. A foreign income tax does not count to the extent that the country uses it to subsidize the taxpayer, when the size of the subsidy depends on the tax or its base ([26 U.S.C. § 901(i)](https://www.law.cornell.edu/uscode/text/26/901)). The estate tax credit of 1926 also covered only state taxes "actually paid" ([*Florida v. Mellon*](https://www.law.cornell.edu/supremecourt/text/273/12)). Ordinary public spending, such as grid or water work that serves the area, would not count as handing the tax back. Neither would the resource credits of Section 9, which other facilities pay for.
+
+The rule will not catch everything. A state can still offer cheap land or a sales tax exemption that has no formal link to the token tax, and some of the bidding may move there. Requiring states to publish every incentive they give a facility would at least make those visible.
+
+### The floor comes first
+
+The offset does not have to wait for the full federal layer. In phase 3 Congress could set a federal rate of, say, 2 percent and credit all of it. In a state that already collects 2 percent, the operator owes nothing more and Washington receives nothing. In a state that collects none, the operator pays Washington 2 percent. The floor raises little federal money by design. Its purpose is to make state and local token taxes safe to have.
+
+### It has been done twice
+
+**Estate taxes.** Florida voters barred a state death tax in 1924, while other states worried about losing wealthy residents to it. Congress had just allowed a credit for state death taxes of up to 25 percent of the federal estate tax, and in 1926 it raised the limit to 80 percent. Florida sued. The Supreme Court turned it away in January 1927, saying that federal taxes need only apply the same rule everywhere, not produce the same result in states whose own laws differ ([*Florida v. Mellon*](https://www.law.cornell.edu/supremecourt/text/273/12)). Florida adopted a tax matched to the credit in 1931 ([Cooper](https://core.ac.uk/download/71932542.pdf)).
+
+**Unemployment insurance.** In the 1930s states held back from unemployment laws for fear of putting their own industries at a disadvantage. The Social Security Act taxed employers and credited contributions to a state fund, up to 90 percent of the federal tax. The Supreme Court upheld the design in 1937, treating the credit as an inducement rather than coercion ([*Steward Machine Co. v. Davis*](https://www.law.cornell.edu/supremecourt/text/301/548)). This is the closer model for a token tax, because it too was a tax tied to labor.
+
+Both histories carry warnings:
+
+- **It can be slow.** Florida held out for about five years after the credit reached 80 percent.
+- **It can leak.** When a state lowers an employer's unemployment tax rate for a good layoff record, the employer can still claim much of the federal credit as if it had paid the higher rate ([26 U.S.C. § 3302(b)](https://www.law.cornell.edu/uscode/text/26/3302)). A token tax credit should count only tax actually paid.
+- **It lasts only as long as the credit.** By 2001 every state and DC had an estate tax tied to the federal credit, and 38 states and DC had no other. After Congress repealed the credit, 32 of those 51 taxes were gone by 2006 ([Minnesota House Research](https://www.house.mn.gov/hrd/issinfo/stn_estate.pdf)). State token taxes should therefore set their own rates in their own statutes, not adopt "whatever the federal credit allows."
+
+### What it costs
+
+Every dollar credited to a state is a dollar Washington does not collect for worker support. The cap is where that trade is made. A low cap leaves more for national needs. A high one leaves more for hosts and gives states a stronger reason to take part. We use 3 points only as an illustration.
+
+The state and its counties must also share the room under the cap. If both fill it separately, the total runs over and the operator pays more. The enabling law should fix the split, and say how rates locked before the credit exists adjust to its cap.
+
+### Imports and allies
+
+The same rule solves a problem that version 1 left open. An overseas data center pays no US state or local tax, so a domestic site could have ended up paying more to serve the same American customer. With the offset, the domestic total is the federal rate, as long as state and local taxes stay within the cap. A matching charge on inference sold to US users from abroad is also the federal rate. Neither has the advantage.
+
+Allies fit the same formula. If the host country runs a comparable token tax, that tax is credited against the import charge, up to the same cap. The country that hosts the machines collects first, and the US collects the rest. That gives partners a reason to adopt the system rather than fight it. Differences in treatment still need review under US trade commitments (Section 10).
+
+The nearest modern comparison is the global minimum tax. It sets a 15 percent floor under the taxes large multinationals pay in each country, and the country where the profit is earned has the first right to collect the difference ([CRS, 2023](https://www.everycrsreport.com/reports/R47174.html)). It also shows how a floor can fray. In January 2026 an international arrangement exempted US multinationals from most of its rules ([EY, 2026](https://taxnews.ey.com/news/2026-0115-breaking-tax-news-oecd-releases-side-by-side-arrangement-exempting-us-multinationals-from-most-pillar-two-global-minimum-tax-rules)). A token tax credit shared among allies would face the same pressure for exemptions.
+
+Building at home should be the better deal, not only an equal one. In the full federal layer, **zone credits** provide the push. The country is divided into economic zones, each with a fixed allotment of extra federal credits for new capacity, larger in the early years and tapering later. When a zone's allotment is used up, the next project has a reason to look elsewhere, which spreads capacity across regions. Federal housing tax credits already work through annual state allotments ([CRS, 2025](https://www.everycrsreport.com/reports/RS22389.html)).
+
+## 5. The people next door
+
+Few people will ever want a data center next door. The realistic goal is that the closest neighbors come out ahead, and that places where they would not are ruled out. This section spends part of the local share on doing that.
+
+### What a neighbor stands to lose
+
+The best early evidence is mixed but not comforting. A September 2026 working paper, not yet peer reviewed, estimates that homes within one mile of a newly announced large data center lose about 7.2 percent of their value on average. Within three miles the average loss is about 3 percent. Losses are larger in urban areas and around bigger sites, and smaller and less certain in rural ones ([Schlauch and Greenhill, 2026](https://escholarship.org/uc/item/2z83c21b)). A study of Loudoun County found homes within half a mile sold for about 2.8 percent less ([Newsweek, October 2026](https://www.newsweek.com/ai-politics/ai-data-center-property-value-communities-at-risk-12580464)).
+
+Other studies did not find harm. A Realtor.com analysis of 43 ZIP codes found no meaningful difference in home values in the first two years after a data center opened ([Realtor.com, 2026](https://www.prnewswire.com/news-releases/americans-arent-moving-toward-data-centers-data-centers-are-coming-to-them-realtorcom-report-finds-302847528.html)). A George Mason University study found that homes closer to Northern Virginia's data centers tended to sell for more, and noted that data centers are built where roads, utilities and jobs already attract buyers ([George Mason University, 2025](https://schar.gmu.edu/news/2025-11/study-home-prices-are-higher-when-house-near-data-center)).
+
+County averages cannot show what happens beside the site. Counties with ten or more data centers have seen faster home price growth than counties with none, but the National Association of Realtors' chief economist cautioned that county data cannot say what happens to the house beside the site ([PhillyVoice, 2026](https://www.phillyvoice.com/data-centers-pennsylvania-poconos-payments-northpoint/)).
+
+Cash alone has not been persuasive. In Hazle Township, Pennsylvania, a developer offered \$10,000 to each of about 4,500 households if local leaders approved its campus. Many residents were unmoved, and one told a reporter that the money would not cover the damage to his property's value (same source). For many families the house is most of what they own. An offer that ignores the house misses the point.
+
+### Limits come first
+
+Noise limits, water commitments and setbacks are conditions of operating, enforced with fines, and they apply whoever lives nearby. No payment buys an exemption. **The payments are for being near the site, not for harm beyond the limits.** Without that rule, the design would amount to paying poorer households to live with noise.
+
+### Three parts
+
+1.  **A yearly payment that follows the property, largest for the closest homes.** The owner can take it as a credit on the property tax bill or in cash. Where the credit is larger than the bill, the rest is paid in cash. It belongs to the property, not the person, so when a house is sold the payments go to the new owner. It shrinks with distance instead of stopping at a line. Where the home is rented, the tenant receives a set part of it, because the tenant hears the noise.
+
+    The payment's share of the local tax is locked for the same term as the local rate. A share still rises and falls with the site's work, so the host agreement should also set a minimum in dollars. A buyer can count on that minimum, and it supports the price of the house.
+
+    A home qualifies if it stood, or had a building permit, when the project became public. Anyone who builds later does so knowing about the site, and paying for new homes would shrink the payment to everyone else. If the site expands, homes that stood or had a permit when the expansion became public share in what it adds.
+2.  **A one-time payment to existing owners.** Losses can begin when a project is announced, years before it produces a taxable token. The operator therefore pays this part up front and deducts it from later local tax. The advance counts as local tax paid when the federal credit is figured. Otherwise the deduction would shrink that federal credit, and the operator would owe the same money again to Washington. The payment goes only to people who had owned for some time, such as a year, before the project became public, which shuts out insiders who buy just ahead of the news.
+3.  **A path to a buffer.** The county rezones the closest ring for uses that can live with a hum, such as warehouses, workshops, battery storage, and greenhouses that use waste heat. Owners who would rather leave have a standing buyout offer at what the home was appraised at before the announcement, less any one-time payment already received. Buyouts are paid first from whatever is left of the neighbor share, and the host agreement says who pays the rest. Over time the land nearest the site fills with neighbors that do not mind it.
+
+The buyout also covers a gap in the property value guarantees that some developers offer. Those usually end when the property is sold ([Columbia Law School, 2026](https://blogs.law.columbia.edu/climatechange/2026/05/28/community-benefits-agreements-and-data-center-development/)). A yearly payment attached to the property carries over to the next owner.
+
+### Does the money work?
+
+Section 8's example facility pays its county \$11.5 million a year at a 2 percent local rate. Suppose 10 percent of that, about \$1.15 million, goes to homes within a mile, with a cap of \$5,000 a home. To keep the example simple, every home gets an equal share.
+
+Take a \$300,000 house. A 7.2 percent loss is \$21,600. A payment of about \$2,400 a year for 15 years, discounted at 7 percent, is worth roughly the same amount. That is the break-even point. The number of homes decides whether the money reaches it.
+
+| Homes within a mile | Equal share a year | Paid after the \$5,000 cap | Covers the estimated loss? |
+|---|---|---|---|
+| 15 | \$76,800 | \$5,000 | Yes, about twice over |
+| 100 | \$11,520 | \$5,000 | Yes, about twice over |
+| 360 | \$3,200 | \$3,200 | Yes |
+| 480 | \$2,400 | \$2,400 | Just |
+| 2,000 | \$576 | \$576 | No |
+
+By Realtor.com's count, the median large data center opening in 2026 had about 32 homes per square mile around it, down from 116 in 2017 ([Newsweek, October 2026](https://www.newsweek.com/ai-politics/ai-data-center-property-value-communities-at-risk-12580464)). If those averages held within a mile of the site, they would mean roughly 100 and 360 homes. At these illustrative rates the yearly payment covers the estimated average loss in both cases, and money is left over at the lower density for one-time payments and buyouts.
+
+**The last row matters most.** Beside a dense suburb the yearly payment cannot make neighbors whole, and that is useful information. It steers projects toward places with few neighbors, where the money works, and away from places where it does not. Rural consent still cannot be taken for granted: in the October 2026 poll, opposition to a local data center was highest in rural communities, at 78 percent ([ABC News/Washington Post/Ipsos](https://abc7news.com/story/most-americans-say-ai-is-bad-society-oppose-more-data-centers-abcpostipsos-poll/19964027/)).
+
+**The payment can be larger than the property tax bill.** On a \$300,000 house, \$5,000 is more than the whole property tax bill unless the tax rate is above about 1.67 percent. In 2024 only New Jersey and Illinois averaged that much ([Tax Foundation, 2026](https://taxfoundation.org/data/all/state/property-taxes-by-state-county/)). That is why it cannot be a tax credit alone.
+
+The example has limits. It uses an average loss, one house price and a site at full production. A small site, a slow start or an expensive neighborhood would each change the answer. So would location: the losses in the working paper were larger in urban areas and smaller in rural ones, so the last row probably understates the gap.
+
+It also stops at one mile. The same working paper's average loss of about 3 percent out to three miles takes in far more homes. If homes were spread evenly, covering all of those losses would take about 8 percent of the county's token tax at the lower density and about 28 percent at the higher one.
+
+Finally, it assumes a 15-year term and a site whose work holds its value throughout. Over 10 years, break-even rises to about \$3,075 a year, which the 360-home case only just covers. Over 15 years, a fall of about 26 percent in the value of the site's work would take that case below break-even. The minimum in dollars is there for years like that. Whether the operator or the county covers a shortfall is for the host agreement to settle.
+
+### Precedents
+
+The Minneapolis–St. Paul airport shows that paying the neighbors can be done at scale, and what it costs. By 2006 the airport commission had insulated 7,846 single-family homes, 1,327 multi-family units and 19 schools and bought 437 residential properties, for about \$386 million in all. In 2005 three cities and a housing authority sued over which homes qualified, and a 2007 consent decree extended the program ([Metropolitan Airports Commission, 2026](https://www.lrl.mn.gov/docs/2026/other/261018.pdf)). By 2019 it had treated more than 15,000 homes, 3,300 multi-family units and 19 schools at a total cost of nearly \$500 million ([MAC, 2019](https://metroairports.org/flipbook/2019/inc/html/14.html)). The lesson is to settle who is covered before anything is built.
+
+Airports also draw a line in time. Since October 1998 the Federal Aviation Administration's policy, with limited exceptions, has been not to approve soundproofing and similar fixes for new homes built near airports under its noise compatibility program. Homes caught by a later airport expansion may still qualify ([FAA, 1998](https://www.faa.gov/sites/faa.gov/files/airports/resources/federal_register_notices/environmental_63fr16409.pdf)). The rule for new homes above follows the same pattern.
+
+Yearly payments are planned in other places too. The United Kingdom plans to take up to £250 a year, for up to 10 years, off the electricity bills of households within 500 meters of new or upgraded high-voltage lines and substations. If Parliament approves the rules, the first discounts are due in the first half of 2027. Homes built after construction starts are left out ([UK government, July 2026](https://www.gov.uk/government/publications/bill-discounts-for-transmission-network-infrastructure-scheme-design-update/scheme-design-for-bill-discounts-for-new-transmission-network-infrastructure-update)). The government rejected a single up-front payment, partly because a resident could take it and move, leaving the next one with nothing ([UK government, consultation response](https://www.gov.uk/government/consultations/scheme-design-for-bill-discounts-for-new-transmission-network-infrastructure/outcome/scheme-design-for-bill-discounts-for-transmission-network-infrastructure-government-response-accessible-webpage)). The design here uses both kinds. The one-time payment reaches whoever owns the home when the news breaks, before any tax is collected. The yearly payment reaches whoever has the home afterward.
+
+In De Soto, Kansas, a data center developer agreed in December 2026 to pay \$20 million over 10 years for residents' benefit, including credits on utility and property tax bills. It was part of a deal that gave the project 20 years of public financing. The company says the fund means up to \$1,000 a household each year. The city attorney's estimate, based on roughly 3,000 households, was about \$667. The agreement did not settle who qualifies, and some residents still opposed the project ([Johnson County Post, December 2026](https://johnsoncountypost.com/2026/12/10/digital-realty-data-center-de-soto-303639/)). A rule written into law before any project is proposed would settle who qualifies in advance.
+
+The Bitcoin Policy Institute has proposed data center dividends: counties would return part of the property tax they already collect to nearby households, as checks, property tax credits, bill credits or scholarships ([Nomani, 2026](https://www.foxnews.com/politics/proposal-would-pay-homeowners-data-center-dividends-counter-growing-backlash)). Its strength is speed, since it needs no new tax. Its weakness is the base, which shrinks as equipment depreciates and with every abatement. The two ideas fit together, and a county could fund the neighbor share from either.
+
+Some people will not be won over at any price. They are defending a place, or they do not trust the company. For them the honest answer is distance, or no.
+
+## 6. Paying the places that lose wages
+
+Machines may work in one state while the wages they replace disappear in another. North Dakota could fill with data centers while Minnesota has few. Minnesota would then lose income tax to work it cannot tax. The offset does not help, because it rewards states that host.
+
+### The displacement share
+
+In the full federal layer, a fixed part of Washington's net revenue, one quarter in our illustration, goes to states whose payrolls fall behind. Each state's share depends on how far its wages in industries exposed to AI drop below their earlier trend, averaged over several years. The money supports displaced workers there.
+
+Part of the money should follow how far a state has fallen below its own trend, and part how far it has fallen behind the nation. Congress would set the mix. Each measure covers a weakness in the other. The comparison with the nation screens out some losses that AI did not cause. But if every state lost about a third of those wages, that comparison alone would pay nothing to a state that lost slightly less than the average, just when the loss was widest.
+
+The host keeps everything it was promised. The displacement share comes out of Washington's part, never out of the credit, because taking money back from hosts would undo the consent the earlier phases paid for.
+
+The data already exist. The Bureau of Labor Statistics publishes wages by county, state and detailed industry every quarter, from employers' unemployment insurance reports covering more than 95 percent of US jobs, within about six months ([BLS](https://www.bls.gov/cew/overview.htm)). Those records follow the worksite, so there is no need to track where users are.
+
+The measure is imperfect. The records sort workers by industry, not occupation. A state can lose payroll for reasons unrelated to AI. Remote workers may be counted where their employer is. Averaging over years and paying by state rather than by city softens these problems without removing them.
+
+### The trigger
+
+The full federal layer waits for evidence, and two signals work together:
+
+- **Early warning: the value of AI work.** The returns filed in the earlier phases show it every quarter. A sharp, sustained rise starts a formal review. It does not switch anything on, because heavy AI use can also mean that people are getting more done.
+- **Confirmation: labor's share of national income.** If it stays below a preset level for a preset time, the layer switches on.
+
+We prefer this to unemployment, the trigger in H.R. 10044. Unemployment rises in ordinary recessions, and the bill has to let Treasury discount downturns unrelated to AI. It can also miss the quieter form of displacement, in which jobs are never filled and people stop looking.
+
+The trigger works once. It turns on a fixed rate rather than one that climbs with bad news, so operators can plan for it. It has its own weakness: labor's share of income is reported with a delay, gets revised, and moves for other reasons too. The law needs a rule for acting on early figures.
+
+### A rival use of the money
+
+The federal share could instead build a fund owned by citizens, as Bridgewater and others suggest. That would share ownership rather than only income, and a yearly payment is harder to take away than a budget line. But it starts small. At \$1 trillion of taxable work a year, Washington's net share in Section 11 is \$46.5 billion, about \$140 a person. We keep support for displaced workers as the default and leave a fund as an option for Congress.
 
 ## 7. The tax base: what counts as a token
 
-Providers already meter tokens for billing, which makes them tempting to tax. But a raw count treats very different amounts of work as equal, so we tax **the value of the work**: each token counted at its posted price, so a half-price token carries half the tax.
+Providers already meter tokens for billing, which makes them tempting to tax. But a raw count treats very different amounts of work as equal, so we tax **the value of the work**: each token counted at its posted price.
 
 ### Why a raw count fails
 
-- **Model size.** Generating a token takes roughly two operations per active model parameter ([Kaplan et al., 2020](https://arxiv.org/abs/2001.08361)). A token from a model with 1 trillion active parameters costs about 100 times the compute of one from a 10-billion-parameter model. List prices show the spread: one provider's main models were priced from \$0.50 to \$40 per million output tokens in December 2026 ([Anthropic, 2026](https://platform.claude.com/docs/en/about-claude/pricing)).
-- **Active versus total parameters.** Mixture-of-experts models use only part of their weights per token. DeepSeek-V3 has 671 billion parameters but activates 37 billion for each token ([DeepSeek-AI, 2024](https://arxiv.org/abs/2412.19437)).
-- **Input, output and cache.** Reading a prompt is cheaper than writing an answer, and re-reading a cached prompt is cheaper still. The same price list charged five times more for output than input, and between a tenth and a fortieth of the fresh-input price for cache hits.
-- **Reasoning tokens.** Models now write long hidden chains of thought before answering. These are real work and should be taxed, but they make raw counts swing widely between models doing the same task.
-- **Tokenizers.** Each provider chooses how to cut text into tokens. Under a raw-count tax, a provider could cut its bill by switching tokenizers, and languages that need more tokens per word would pay more for the same content ([Petrov et al., 2023](https://arxiv.org/abs/2305.15425)).
+- **Model size.** Generating a token takes roughly two operations per active model parameter ([Kaplan et al., 2020](https://arxiv.org/abs/2001.08361)), so a token from a model with 1 trillion active parameters costs about 100 times the compute of one from a 10-billion-parameter model. One provider's main models were priced from \$0.50 to \$40 per million output tokens in December 2026 ([Anthropic, 2026](https://platform.claude.com/docs/en/about-claude/pricing)).
+- **Input, output and cache.** Reading a prompt is cheaper than writing an answer, and re-reading a cached prompt is cheaper still. The same price list charged five times more for output than input.
+- **Reasoning tokens.** Models write long hidden chains of thought before answering. These are real work, but they make raw counts swing widely between models doing the same task.
+- **Tokenizers.** Each provider chooses how to cut text into tokens. Under a raw count, a provider could cut its bill by switching tokenizers. One provider says its newer tokenizer produces about 30 percent more tokens from the same text ([Anthropic, 2026](https://platform.claude.com/docs/en/about-claude/pricing)), which under a raw count would have raised its tax by about as much. Languages that need more tokens per word would also pay more for the same content ([Petrov et al., 2023](https://arxiv.org/abs/2305.15425)).
 
 ### Candidate bases
 
-| Base | What it measures | Main strength | Main weakness |
-|---|---|---|---|
-| Raw token count | Tokens billed | Already metered | Unequal work counted equally; tokenizer gaming |
-| Token revenue or gross receipts | Price × tokens | Tracks economic value | Open to accounting choices such as transfer pricing and bundling; internal use has no price unless one is imputed, as Wyden's draft does for the largest companies |
-| Electricity | Kilowatt-hours | Metered by the utility, hard to fake | Measures the input, not the work: the tax falls when a facility does more work on less power |
-| Accelerator-hours | Chip time | Easy to audit | Taxes capacity, not work; idle chips pay |
-| **Metered tokens at posted prices** | Tokens × each token's posted price | Tracks the value of the work; prices are public | Cash per token falls as prices fall, though revenue grows if volumes rise faster |
+| Base | Main strength | Main weakness |
+|---|---|---|
+| Raw token count | Already metered | Counts unequal work equally; invites tokenizer gaming |
+| Revenue or gross receipts | Tracks economic value | Open to transfer pricing and bundling; internal use has no price |
+| Electricity | Metered by the utility, hard to fake | Measures the input: the tax falls when a site does more work on less power |
+| Accelerator-hours | Easy to audit | Taxes capacity, not work; idle chips pay |
+| **Metered tokens at posted prices** | Tracks the value of the work; prices are public | Free and flat-fee plans need their own rule |
 
 ### Valuing the work
 
-Each token is counted at the price its model charges for that kind of token. Providers already publish per-token prices by model, with separate prices for input, output and cached tokens, so the tax needs no weights of its own: a token from a model priced at \$40 per million carries 80 times the tax of one priced at \$0.50. Tokens a company uses internally, or sells to a related company, are valued at the posted price for the same model, the arm's-length rule tax law already applies to transfers between related firms.
+Each token is counted at the price its model charges for that kind of token. Tokens a company uses internally, or sells to a related company, are valued at the posted price for the same model, the arm's-length rule tax law already applies to related firms. For a model with no posted price, the tax authority publishes a yearly reference price from comparable models: the state revenue department at first, and Treasury once there is a federal layer.
 
-For a model with no posted price, such as a lab's internal model, Treasury would publish a reference price each year from comparable models, much as H.R. 10044 directs Treasury to set the fair market value of a token. Until there is a federal layer, the state's revenue department does this job. Market prices, not production costs, set the base. Costs live in a company's own books and invite accounting choices; posted prices are public.
+Providers set their own prices, so three rules close the obvious loophole:
 
-Because the base is value, changing the tokenizer changes nothing. A provider that cuts text into fewer, larger tokens charges more per token, and the value of the work stays the same.
+1.  **A posted price must be a real offer.** It counts only if any buyer can purchase at it, in commercial volumes, for the whole period.
+2.  **Private discounts do not lower the base.** Published volume tiers and batch prices count, because any buyer can take them.
+3.  **Revenue sets a floor, never a ceiling.** Each token is valued at the higher of its posted price and the revenue the operator earns per token, with subscription and bundle revenue spread across the tokens served under them.
 
-### Closing the posted-price loophole
-
-Providers set their own posted prices, so a provider could post a low per-token price and earn its money another way: through subscriptions, bundles or private contracts. Three rules close that gap.
-
-1.  **A posted price must be a real offer.** It counts only if any buyer can purchase at it, in commercial volumes, for the whole period. A price that exists only on paper is replaced by the reference price for comparable models.
-2.  **Private discounts do not lower the base.** Tokens sold under a private contract below the posted price are still valued at the posted price. Published volume tiers and batch prices count, because any buyer can take them.
-3.  **Revenue sets a floor, never a ceiling.** Each token is valued at the higher of its posted price and the revenue the operator actually earns per token, with subscription and bundle revenue spread across the tokens served under them. If a model's posted price is \$1 per million output tokens but subscribers pay the equivalent of \$3, those tokens count at \$3. Bookkeeping can raise the base but never push it below the posted price, so the accounting games that make revenue a poor base on its own gain nothing.
-
-Free tiers and flat-fee plans are the hard case. Their tokens are valued at the posted price, like internal use, so a subscriber on a \$20 monthly plan who uses \$200 of work at posted prices could owe more tax than the plan brings in. Legislatures may want a lower valuation or an allowance for free and consumer tiers; that is left to negotiation (Section 15).
+Free tiers and flat-fee plans are the hard case. A subscriber on a \$20 monthly plan who uses \$300 of work at posted prices could owe more tax than the plan brings in. Legislatures will likely want a lower valuation or an allowance for consumer plans (Section 15).
 
 ### Answering the unit objection
 
-The most common practical objection to any token tax concerns the unit. The Congressional Research Service notes that unit excise taxes work if the units are similar and can be defined, and reports concern that tokens vary in definition, could be easily changed, and differ from one AI system to another ([CRS, 2026](https://www.everycrsreport.com/reports/R49520.html)). One response is to tax revenue instead, as H.R. 10044's "greater of" formula partly does.
-
-Our answer is that "token tax" names the idea, while the base is the value of the work. Tokens need not be alike, because each is counted at its own price: a half-price token carries half the tax. Taxing value rather than units is old practice. Texas taxes natural gas at 7.5 percent of its market value, so gas worth more pays more ([Texas Comptroller](https://comptroller.texas.gov/taxes/natural-gas/)).
-
-- **Tokens differ between systems:** each token is counted at its own price.
-- **Tokens can be redefined:** a new tokenizer changes the price per token, not the value of the work.
-- **Tokens are not a standardized commodity** ([Leahey, 2026](https://news.bloomberglaw.com/tax-insights-and-commentary/taxing-ai-to-help-workers-sounds-good-but-public-deserves-more)): the base is not the token but the price buyers pay for it, and dollars are standardized.
-- **Value is just revenue, with its accounting games:** the base is metered tokens times public prices, not revenue as a company books it. Bundling and transfers between related firms cannot shrink it, because internal and related-party use is valued at posted prices. Revenue enters only as a floor that can raise the base, never lower it.
+The Congressional Research Service notes that unit excise taxes work if the units are similar and can be defined, and reports concern that tokens vary, could be easily changed, and differ between systems ([CRS, 2026](https://www.everycrsreport.com/reports/R49520.html)). Our answer is that "token tax" names the idea, while the base is the value of the work. A new tokenizer changes the price per token, not the value of the work. Taxing value rather than units is old practice: Texas taxes natural gas at 7.5 percent of its market value ([Texas Comptroller](https://comptroller.texas.gov/taxes/natural-gas/)).
 
 ### What is taxable
 
-- **Taxable:** all inference run at a covered facility, whether sold to customers or used internally, including agent loops and reasoning tokens.
-- **Exempt:** model training, treated as capital formation in the way that a worker's schooling is not payroll-taxed.
-- **Below threshold:** facilities under a minimum accelerator load, such as 1 megawatt, so phones, laptops, offices and small labs fall outside the tax.
+- **Taxable:** all inference run at a covered facility, sold or used internally, including agent loops and reasoning tokens.
+- **Exempt:** model training, treated as capital formation, in the way a worker's schooling is not payroll-taxed.
+- **Below threshold:** facilities under a minimum load, such as 1 megawatt, so phones, laptops, offices and small labs fall outside the tax.
 
-Two boundary cases stay open: synthetic data generation and reinforcement-learning rollouts. Both are inference used for training. We tax them by default, because an exemption would invite firms to relabel ordinary inference as training.
+Synthetic data and reinforcement-learning rollouts are inference used for training. We tax them by default, because an exemption would invite firms to relabel ordinary inference as training.
 
 ## 8. The formula and rates
 
-A facility's liability is a fixed share of the value of the work it does in a period. For facility *f* during period *t*, the base is:
+A facility owes a fixed share of the value of the work it does. For facility *f* during period *t*, the base is:
 
 ```math
 V_{f,t} = \sum_{m} \sum_{k} p_{m,k} \, Q_{m,k}
 ```
 
-Here *m* indexes the models served and *k* the token types: output, fresh input and cached input. Q is the number of tokens of each type, and p is the value per token for that model and type: the higher of the posted price and the revenue earned per token, or the reference price where no genuine posted price exists (Section 7).
-
-The liability follows:
+Here *m* indexes the models served and *k* the token types: output, fresh input and cached input. Q is the number of tokens of each type, and p is the value per token from Section 7. The total liability is:
 
 ```math
-L_{f,t} = \left( \tau_{\mathrm{fed}} + \tau_{\mathrm{state}} + \tau_{\mathrm{local}} \right) V_{f,t}
+L_{f,t} = \left( \tau_{\mathrm{fed}} + \tau_{\mathrm{sl}} - \min(\tau_{\mathrm{sl}},\, c) \right) V_{f,t}, \qquad \tau_{\mathrm{sl}} = \tau_{\mathrm{state}} + \tau_{\mathrm{local}}
 ```
 
-Each layer ℓ, federal, state or local, sets its own rate τ_ℓ and collects its share in cash, unless it opts to take part of it in tokens (Section 9). Section 4 adds charges and credits, balanced to zero, for each facility's use of electricity, water and other resources per dollar of work.
-
-Because each token is taxed at its own price, the rates mean what they say: a facility owes the combined rate on the value of its work, and every model's tokens carry the same effective rate.
+The term c is the cap on the federal credit. When the combined state and local rate is at or below c, the total is simply the federal rate times the value of the work. In phases 1 and 2 there is no federal layer, so the facility owes only the state and local rates. In phase 3, c equals the floor rate. Inference imported from a country with a comparable token tax at rate h owes the federal rate less the smaller of h and c. Zone credits (Section 4) and resource adjustments (Section 9) are applied afterward.
 
 ### Reference rates
 
-Each layer takes its rate from a tax that human workers already pay, and legislation sets the exact figure. The federal layer is similar to the employer's share of payroll tax, today 6.2 percent for Social Security and 1.45 percent for Medicare ([IRS Topic 751](https://www.irs.gov/taxtopics/tc751)). The state and local layers are similar to the state and local taxes on wages in the same place. The table describes the full stack, once all three phases are in place.
+Each layer is modeled on a tax on human work, and legislation sets the exact figure. In version 1 the layers simply added up. Now the state and local rates have to fit together under the credit cap, so they may be lower than the taxes they are modeled on.
 
-| Layer | Reference tax (the human-worker analog) | Rate set by | Revenue goes to |
+| Layer | Reference tax | Rate set by | Revenue goes to |
 |---|---|---|---|
-| Federal | Employer payroll tax: 6.2% Social Security plus 1.45% Medicare | Congress | People support: income support and retraining for displaced workers, Social Security and Medicare |
-| State | State income and unemployment-insurance taxes | Each state legislature | People support: unemployment insurance, retraining, health coverage |
-| Local (county or city) | Earnings taxes on people who work there, such as Ohio's municipal income taxes | Each county or city council, under the state cap | Local development: roads, schools, the grid, water |
+| Federal | Employer payroll tax: 6.2% Social Security plus 1.45% Medicare ([IRS](https://www.irs.gov/taxtopics/tc751)) | Congress | Support for displaced workers, including the displacement share; Social Security and Medicare |
+| State | State income and unemployment insurance taxes | Each legislature | Unemployment insurance, retraining, health coverage |
+| Local | Earnings taxes on people who work there | Each county or city, under the state cap | The neighbor share, schools, roads, the grid, water |
 
-The division of revenue mirrors the division of burdens. Displacement is felt nationally and statewide, so the federal and state layers fund people support. The environmental burden falls on the host community, so the local layer funds the place (Section 5).
+We anchor the full federal rate to the employer's payroll share because it is what an employer pays on wages, and so what it avoids by automating. The first-phase local rate answers a different question: what hosting costs.
 
-### Why the payroll anchor
+### Parity buys neutrality, not revenue
 
-The alternatives run from H.R. 10044's 2 percent of token value to Bridgewater's 35 percent. We anchor the federal layer to the employer's share of payroll tax because it is what an employer actually pays on wages, and so what it avoids by automating. The full payroll wedge, which adds the employee share, is a possible upper option. The anchor applies to the federal layer, the last to arrive; a first-phase local rate answers the host community's costs, not payroll.
-
-### Rate parity buys neutrality, not revenue
-
-Matching the tax on machine labor to the tax on human labor removes the tax's thumb from the scale. With all three layers in place, a token worker faces taxes much like those on a human worker in the same county, leaving out the employee's half of payroll tax and federal income tax. An employer's choice between them then turns mostly on cost and quality.
-
-Matching the rate does not replace the lost revenue. If AI does a job for a tenth of the worker's wage, a matched rate collects a tenth of the tax the wage paid.
-
-Automation happens where AI is cheaper than people, so this gap is the normal case. Recovering the full amount would take a rate ten times the payroll rate, which would choke the productivity gains that make automation worth having. Revenue from a token tax at labor rates therefore depends on scale: on AI doing far more work than the people it replaces.
+Matching the tax on machine labor to the tax on human labor takes the tax's thumb off the scale. It does not replace the lost revenue. If AI does a job for a tenth of the worker's wage, a matched rate collects a tenth of the tax. Recovering the full amount would take a rate ten times higher, which would choke the productivity gains that make automation worth having. Revenue at parity therefore depends on AI doing far more work than the people it replaces.
 
 ### Falling token prices
 
-A tax on value collects less per token as prices fall, and RAND warns that cheap AI could cut corporate tax receipts through deflation ([RAND, 2026](https://www.rand.org/pubs/research_reports/RRA4980-1.html)). The base, though, is total spending on AI work, not the price of one token: when volumes rise faster than prices fall, revenue grows. A government that wants a claim that holds its real value can take part of its share in tokens (Section 9).
+The cost of reaching a given level of AI performance has fallen about 47 percent a quarter since 2023, by one estimate, though its authors caution against reading the figure as exact ([Epoch AI, 2026](https://epoch.ai/publications/the-plunging-price-of-thought)). A tax on value collects less per token as prices fall. But the base is total spending on AI work, not the price of one token. Revenue holds up if volume grows as fast as prices fall, or if buyers keep moving to better and more expensive models.
 
-### Fixed rates, not an unemployment escalator
-
-H.R. 10044 raises its rate with unemployment. An escalator ties the tax to the harm it answers, but it makes the rate hard to plan around and it can charge facilities for downturns they did not cause, though the bill lets Treasury discount downturns unrelated to AI. We prefer fixed rates, reviewed every few years against the labor share of income. A standby federal layer is not an escalator: a preset trigger switches it on once, and its rate is then fixed.
+If neither happens, the value has moved out of the token and into the profits of whoever uses it. A token tax cannot follow it there. In that case taxes on profits, or public ownership, would have to take over, and the token tax would remain a local charge and a source of information.
 
 ### Worked example
 
-A facility serves three models in one month at illustrative posted prices, given per million tokens. Volumes are in trillions of tokens.
+A facility serves three models in one month at illustrative posted prices, per million tokens. Volumes are in trillions of tokens.
 
 | Model | Output price | Input price | Cached price | Output | Fresh input | Cached input | Value of work |
 |---|---|---|---|---|---|---|---|
@@ -515,70 +439,89 @@ A facility serves three models in one month at illustrative posted prices, given
 | Frontier | \$4.80 | \$1.20 | \$0.12 | 2 | 8 | 25 | \$22.2 million |
 | **Total** |  |  |  | 32 | 88 | 175 | **\$48.0 million** |
 
-The frontier model produces 12 percent of the facility's 295 trillion raw tokens but 46 percent of the value of its work. A raw-count tax would have charged its work at the same rate per token as the small model's.
+The frontier model produces 12 percent of the raw tokens but 46 percent of the value. In the full stack, with a 2 percent county rate, a 1 percent state rate and a 3-point credit cap, the month's tax divides like this:
 
-Each layer applies its own rate to that \$48 million a month of work; Section 5 compares the local share with an office park's wage tax at the same local rate.
+| Recipient | Share of value | Amount |
+|---|---|---|
+| Neighbors (10 percent of the county's share) | 0.20% | \$96,000 |
+| Rest of the county's share | 1.80% | \$864,000 |
+| State | 1.00% | \$480,000 |
+| Displacement share (a quarter of the federal net) | 1.16% | \$558,000 |
+| Rest of the federal net | 3.49% | \$1,674,000 |
+| **Operator's total** | **7.65%** | **\$3,672,000** |
 
 ### Reporting and audit
 
-The operator files a quarterly return per facility, listing token counts by model and type from its serving logs, with the price applied to each. Auditors check the counts against the facility's electricity use and accelerator inventory, which bound how many tokens it could physically have produced, and check the prices against the provider's published price lists.
+The operator files a quarterly return for each facility, listing token counts by model and type from its serving logs, with the price applied to each. Auditors check the counts against electricity use and accelerator inventory, which bound how many tokens the site could have produced, and check the prices against published price lists. Once there is a federal layer, one return serves every government.
 
-## 9. Paying the tax
+The tax is paid in cash. Version 1 described an option for a government to take part of its share as token credits, which it could use or resell. We leave it as a refinement. The federal Royalty-in-Kind program, which took oil and gas instead of cash until Interior announced its end in 2009, shows the risks: it drew government deeply into commodity markets and might not have ensured a fair return ([US Department of the Interior, 2009](https://www.doi.gov/news/pressreleases/Salazar-Ends-Controversial-Royalty-in-Kind-Program)).
 
-The tax is paid in cash. As an option, a layer may take part of its share in tokens: credits redeemable at the facility, which it can use or sell. The option is a refinement for governments that want it, not part of the core design.
+## 9. Scale, power and water
 
-### The token option
+Two more levers shape how a site grows and how it treats its surroundings.
 
-A layer that uses the option fixes its cash share a year ahead, so it cannot switch to whichever form is worth more after prices move. Its credits are the same percentage of each model's tokens as its tax rate, so there is nothing to value. It can use them in agencies and schools, pass them to other public bodies, or sell them back to the operator or on an open market.
+### Rewarding scale at a site
 
-A government might choose it for three reasons. Credits hold their real value as each token gets cheaper and more capable. Serving public work costs the operator only its marginal cost when a facility has spare capacity. And a standing public claim on capacity is a modest counterweight to the concentration of AI compute that Bridgewater warns about ([ASMN, 2026](https://asset-management-news.com/markets/bridgewater-35-percent-ai-token-tax-citizen-equity/)).
+Data centers get cheaper to run as they grow, because power, cooling, fiber and staff are shared. The local layer can reward that by charging a lower rate on each added block of capacity. The community still gains, since a lower rate on more work is more revenue. Under the offset this matters less than it did in version 1, because a local discount below the credit cap goes to Washington rather than to the operator. Scale schedules therefore belong mainly to the first two phases.
 
-### Lessons from royalty in kind and road labor
+### Pricing power, water and carbon
 
-Interior's royalty-in-kind program shows the risk: it had to price the oil it received and resell it like a trader. A share of the tokens themselves needs no valuation, and the operator is a ready buyer for any credits a government does not use. Oregon's road tax supplies the other lesson: a fixed conversion of two dollars a day kept labor and cash interchangeable without haggling, and the posted price plays that role here.
+A facility that uses more of a resource per dollar of work than the average pays a charge, and one that uses less receives an equal credit. The adjustments sum to zero across the pool, so no government gains from them.
 
-Credits carry the service level of a typical paying customer, a validity window long enough to plan around, and a ban on retaining or training on public workloads. The exact terms are for each government to negotiate with its operators.
+In the illustration below, water is valued at \$2 per cubic meter above its tariff:
+
+| Facility | Work a month (millions of dollars) | Water use (liters per \$1,000 of work) | Difference from average | Adjustment a month |
+|---|---|---|---|---|
+| A | 10 | 100 | −425 | \$8,500 credit |
+| B | 20 | 400 | −125 | \$5,000 credit |
+| C | 10 | 1,200 | +675 | \$13,500 charge |
+| **Pool** | **40** | **525 average** |  | **\$0** |
+
+France's bonus-malus for new cars, begun in 2008, shows two mistakes to avoid. It paid out far more than the government projected, and its steps led carmakers to design vehicles that tested just below each one ([ICCT](https://theicct.org/practical-lessons-in-vehicle-efficiency-policy-the-10-year-evolution-of-frances-co2-based-bonus-malus-feebate-system/)). An average recomputed each period keeps the pool balanced, and a continuous price leaves no step to game.
+
+Water pools cover a watershed or state, peak-power pools cover a grid region, and electricity and carbon pools are national. A practical value for water is the price at which the cheapest water-saving upgrade in the watershed pays for itself. Households see no change, because the charges stay among data centers. Noise is different: it is a nuisance at one site, so it belongs in the limits of Section 5, not in a pool.
+
+### Stranded energy
+
+West Texas shows why resource rules should work as prices rather than prohibitions. Gas at the Permian's Waha hub sold for less than nothing on 42 percent of trading days in 2024 ([EIA, 2025](https://www.eia.gov/todayinenergy/detail.php?id=64445)), and producers flare what they cannot move or sell. A ban on gas-fired data centers would not keep that gas in the ground. Used on site, it does work, pays a county and answers to an efficiency rule. Developers are already moving: in December 2026 Diamondback Energy, Vistra and Helix announced a West Texas AI data center fueled by gas from Diamondback's own wells ([World Oil, 2026](https://worldoil.com/news/2026/12/2/diamondback-vistra-helix-to-power-west-texas-ai-data-center-with-permian-gas/)). Gas certified as otherwise flared could count as carbon-free for a limited period.
+
+Any such break should be published, tied to one base and set to expire. The same goes for the sales tax exemptions and abatements communities negotiate today.
 
 ## 10. Who pays and where
 
-The taxpayer is the inference operator, the firm running the chips, and the state and local layers are owed where the chips physically sit. That makes them origin taxes, like an earnings tax at the workplace or a severance tax at the wellhead. The federal rate is the same everywhere, so location matters to the federal layer only through zone credits and administration.
-
-### Who pays
+The taxpayer is the inference operator, the firm running the chips. State and local layers are owed where the chips physically sit, like an earnings tax at the workplace or a severance tax at the wellhead.
 
 | Candidate | Role | As taxpayer |
 |---|---|---|
-| Facility owner | Owns the building, often leasing space to tenants | Backstop only: jointly liable if the operator defaults |
-| **Inference operator** | Runs the serving software on the accelerators: a cloud provider, or a lab on its own or rented hardware | **Taxpayer.** Holds the token logs. Where bare machines are leased, this is the tenant, not the lessor |
-| Model developer | Trains the model, which may be served on someone else's cloud | Publishes its per-token prices; owes no tax unless it is also the operator |
+| Facility owner | Owns the building, often leasing space | Backstop only: jointly liable if the operator defaults |
+| **Inference operator** | Runs the serving software: a cloud provider, or a lab on its own or rented hardware | **Taxpayer.** Holds the token logs. Where bare machines are leased, this is the tenant, not the lessor |
+| Model developer | Trains the model, which may be served on someone else's cloud | Publishes its prices; owes no tax unless it is also the operator |
 
-H.R. 10044 instead taxes the model developer or seller. That suits a federal excise but gives no local government a base.
-
-### Where the tax is owed
-
-The origin principle sends the state and local layers to the communities that host the facilities and bear their costs in power, water, land and noise (Section 5). It follows the workplace earnings tax, which Ohio employers already withhold for the municipality where the work is done. The operator would withhold and remit the token tax the same way, facility by facility.
-
-A workload needs a legal home. In 1882 a federal court held that railway laborers passing through an Oregon road district were not "residing" there and owed it no road work ([The Chinese Tax Cases](https://law.resource.org/pub/us/case/reporter/F/0014/0014.f.0338.pdf)). The token tax needs a sharper rule than residence: a token is generated where its forward pass is computed, whatever the location of the user, the request or the stored model weights.
+A token is generated where its forward pass is computed, whatever the location of the user, the request or the stored model.
 
 ### The mobility problem
 
-An oil well cannot move; an inference request can be rerouted to another state in milliseconds. Agent workloads that run for hours are indifferent to latency, so operators would route them to the cheapest jurisdiction. Unequal local rates would invite a race to the bottom of the kind the sales-tax exemptions already show.
+An oil well cannot move, but an inference request can be rerouted to another state in milliseconds. Three defenses apply, in order of arrival:
 
-We propose three defenses:
+- **A state cap** limits the gap between counties from the first phase.
+- **Facility stickiness.** Data centers take years to site, power and build, so routing can shift load among existing sites, but only a durable gap moves new capacity.
+- **The offset** ends the problem for rates at or below the cap, because the operator's total is the same everywhere, provided states cannot hand the tax back (Section 4). Until phase 3, competition between states remains the design's main exposure.
 
-- **A uniform federal layer.** Set at one rate everywhere, the largest layer gives operators no reason to move. Routing can chase only the state and local layers, a few points at most, and a federal or compact floor on those layers would narrow the gap further.
-- **Facility stickiness.** Data centers take years to site, power and build. Short-run routing can shift load among existing sites, but only a durable rate gap moves where new capacity is built.
-- **A state cap in the first phase.** Before the federal layer exists, the state law that enables local layers also caps them, so routing can chase no more than the cap.
+Companies can move their headquarters too, along with whatever staff they still have. That does not affect this tax. It follows the machines, and with the offset the machines gain nothing by moving.
 
 ### Why not tax where the user is
 
-A destination tax, owed where the user is, would stop routing games and fits the consumption-tax logic Korinek and Lockwood prefer. It fails our purposes in two ways. Business and agent pipelines often have no meaningful user location, and the host county would get nothing. A hybrid could apportion half the base to the host jurisdiction and half to user states, as corporate income is apportioned among states today.
+A tax owed where the user is would stop routing games and fits the consumption-tax logic that some economists prefer. It fails our purposes in two ways. Business and agent pipelines often have no meaningful user location, and the host county would get nothing. User location matters in one place only, the import charge. There the test should be the customer's billing address or legal entity, and which company benefits from the use, because an internet address is easy to disguise.
 
 ### Legal constraints (for legal review)
 
-- **Commerce Clause.** State taxes on interstate activity must have substantial nexus, be fairly apportioned, not discriminate, and relate to state services (*Complete Auto Transit v. Brady*, 1977). An origin tax on chips inside the state has clear nexus; apportionment matters if origin and destination states both claim the same token. The closest precedent favors a local base: in *Commonwealth Edison v. Montana* (1981), the Supreme Court upheld 6 to 3 a coal severance tax of up to 30 percent of value that out-of-state utilities had challenged ([453 U.S. 609](https://en.wikipedia.org/wiki/Commonwealth_Edison_Co._v._Montana)). The Court left the rate to legislatures, and a concurring opinion noted that Congress has the power to stop such taxes, so federal preemption is the larger risk to a local first phase.
-- **Internet Tax Freedom Act.** Federal law bars state and local taxes that are "multiple or discriminatory" taxes on electronic commerce ([CRS R43772](https://www.everycrsreport.com/reports/R43772.html)). A tax on AI tokens alone could be challenged under it, unless courts treat it as a tax on a production activity, like a severance tax, rather than on e-commerce. The risk is real: in August 2026 the Maryland Tax Court [struck down](https://marylandmatters.org/2026/08/14/digital-ad-sales-tax-struck-down/) that state's tax on digital advertising under this law, and the state has [appealed](https://marylandmatters.org/2026/09/15/state-appeals-tax-court-ruling-that-struck-down-digital-ad-tax/).
-- **Foreign facilities.** Section 4 applies the federal layer to inference imported from abroad, without domestic credits, as a carrot for building in the US. That difference in treatment needs review under US trade commitments.
-- **Other questions.** Federal excises must be uniform across the country, which bears on zone allotments. Tax-return secrecy laws bear on publishing each facility's figures. State uniformity clauses bear on scale schedules and locked rates.
+- **Commerce Clause.** State taxes on interstate activity must have substantial nexus, be fairly apportioned, not discriminate, and relate to state services (*Complete Auto Transit v. Brady*, 1977). The closest precedent favors a local base. In 1981 the Supreme Court upheld Montana's coal severance tax of up to 30 percent, though about 90 percent of the coal went to other states ([*Commonwealth Edison v. Montana*](https://www.law.cornell.edu/supremecourt/text/453/609)). It left the rate to legislatures. Congress could still preempt local token taxes, which is the larger risk to the first phase.
+- **Internet Tax Freedom Act.** Federal law bars "multiple or discriminatory" state and local taxes on electronic commerce ([CRS R43772](https://www.everycrsreport.com/reports/R43772.html)). In August 2026 the Maryland Tax Court [struck down](https://marylandmatters.org/2026/08/14/digital-ad-sales-tax-struck-down/) that state's digital advertising tax under this law, and the state has [appealed](https://marylandmatters.org/2026/09/15/state-appeals-tax-court-ruling-that-struck-down-digital-ad-tax/). A token tax would need to be treated as a tax on production at a site. The act that creates the federal floor could also settle the question by stating that creditable token taxes are allowed.
+- **The offset.** *Florida v. Mellon* and *Steward Machine* support a federal tax that is the same everywhere with a credit for state taxes. Whether they reach this design is a question for counsel.
+- **Zone credits.** Credits that vary by region are a harder case under the Constitution's uniformity rule than an offset that applies everywhere.
+- **Exports.** The Constitution bars federal taxes on "Articles exported from any State" ([Constitution Annotated](https://www.law.cornell.edu/constitution-conan/article-1/section-9/clause-5/export-clause-and-taxes)). The Supreme Court has applied that to goods in export transit and to some closely related services ([*United States v. IBM*](https://www.law.cornell.edu/supremecourt/text/517/843), 1996). Whether AI work sold to customers abroad is covered is a question for counsel.
+- **Foreign facilities.** The import charge, and the credit for allied token taxes, need review under US trade commitments.
+- **Neighbor payments.** State constitutions may limit property tax credits that vary by location. Where they do, the yearly payment could be made only in cash or as a utility bill credit.
 
 ## 11. Economic effects
 
@@ -586,219 +529,206 @@ At labor-parity rates the token tax is small next to AI price declines and next 
 
 ### Who bears the tax
 
-Who bears the tax depends on how quickly supply can adjust. While accelerators are scarce, operators cannot expand output fast and absorb much of the tax. As capacity catches up, competition passes it on to buyers, as with most excise taxes.
-
-Either way, the tax is small beside price trends. Epoch AI finds that the price of reaching a fixed level of performance has fallen between 9 and 900 times per year, depending on the task ([Epoch AI, 2025](https://epoch.ai/data-insights/llm-inference-price-trends)). Even at the slowest of those rates, prices fall about 17 percent a month, so a tax at rates like those on wages is erased by a few weeks of progress.
+While accelerators are scarce, operators cannot expand output fast and absorb much of the tax. As capacity catches up, competition passes it on to buyers, as with most excise taxes. Either way, it is small beside price trends. At the pace Epoch AI reports, the price of a fixed level of performance falls by more than the full 7.65 percent in about two weeks.
 
 ### Cascading and investment
 
-Korinek and Lockwood warn that taxing business use of tokens cascades through supply chains and that taxing compute deters data center building. We offer three replies.
+Korinek and Lockwood warn that taxing business use of tokens cascades through supply chains, and that taxing compute deters data center building ([Brookings, 2026](https://www.brookings.edu/articles/future-tax-policy-a-public-finance-framework-for-the-age-of-ai/)). We offer three replies:
 
-1.  **The comparison is the labor tax, not zero.** Payroll taxes cascade too: a supplier's payroll tax is built into every price its customers pay. A token tax at payroll rates makes human and machine inputs cascade alike.
-2.  **It taxes use, not capacity.** Idle chips and training runs pay nothing, so the tax reaches investment only through the expected volume of inference.
-3.  **It survives the hardest scenario.** Korinek and Lockwood imagine AI-run firms that reinvest most of their surplus and report little profit or wage income. An income-based system collects almost nothing from them; a tax on activity still collects.
+1.  **The comparison is the labor tax, not zero.** A supplier's payroll tax is built into every price its customers pay. A token tax at payroll rates makes human and machine inputs cascade alike.
+2.  **It taxes use, not capacity.** Idle chips and training runs pay nothing.
+3.  **It survives the hardest scenario.** An economy of AI-run firms that reinvest their surplus and report little profit or wage income would leave an income tax with almost nothing. A tax on activity still collects.
 
-If cascading proves costly, a credit for token tax paid on business inputs, like a value-added tax's input credit, would remove it. The price is losing labor parity, since payroll tax carries no such credit.
+If cascading proves costly, a credit for token tax paid on business inputs would remove it, at the price of parity with payroll tax.
 
 ### How much it could raise
 
-Annual revenue by tax rate and size of the taxable market:
+The table uses the illustrative rates of Section 4: 7.65 percent in total, with the full 3-point credit taken everywhere.
 
-| Value of taxable inference a year | At 2% (H.R. 10044's lowest token rate) | At 7.65% (employer payroll share) | At 35% (Bridgewater) |
-|---|---|---|---|
-| \$0.25 trillion | \$5 billion | \$19.1 billion | \$87.5 billion |
-| \$0.5 trillion | \$10 billion | \$38.3 billion | \$175 billion |
-| \$1 trillion | \$20 billion | \$76.5 billion | \$350 billion |
-| \$2 trillion | \$40 billion | \$153 billion | \$700 billion |
-| \$4 trillion | \$80 billion | \$306 billion | \$1.4 trillion |
+| Value of taxable inference a year | Total collected | States and counties keep | Washington's net | Displacement share (a quarter of the net) |
+|---|---|---|---|---|
+| \$0.25 trillion | \$19.1 billion | \$7.5 billion | \$11.6 billion | \$2.9 billion |
+| \$0.5 trillion | \$38.3 billion | \$15 billion | \$23.3 billion | \$5.8 billion |
+| \$1 trillion | \$76.5 billion | \$30 billion | \$46.5 billion | \$11.6 billion |
+| \$2 trillion | \$153 billion | \$60 billion | \$93 billion | \$23.3 billion |
+| \$4 trillion | \$306 billion | \$120 billion | \$186 billion | \$46.5 billion |
 
-For scale, payroll taxes raised \$1.6 trillion in the first 11 months of fiscal 2025 ([CBO via Fox Business, September 2025](https://www.foxbusiness.com/politics/federal-budget-deficit-grows-92b-nearly-2-trillion-even-trump-tariffs-increase-revenue)). Bridgewater's base, below, is inferred from ASMN (October 2026).
+Even the smallest row may be larger than today's market. One estimate put the revenue of the whole generative AI industry at about \$175 billion a year in June 2026 ([Epoch AI, August 2026](https://epoch.ai/gradient-updates/an-update-on-ais-most-important-number)). That is only a rough guide to the base, which would add the work companies do for themselves and leave out training and most work done abroad.
 
-Revenue is the rate times the value of taxable inference, and the base is the unknown. The payroll-rate column applies today's employer payroll share to the federal layer alone; state and local layers add to it. Bridgewater's estimate that a 35 percent tax could raise up to \$600 billion by 2030 implies a base of about \$1.7 trillion, if that figure is annual. Volumes are growing fast: Alphabet's model APIs processed about 22 billion tokens a minute in July 2026, up from 16 billion a quarter earlier ([Alphabet, 2026](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/)). That is roughly 950 trillion tokens a month from one company's APIs alone.
-
-The table restates Section 8's rate-parity lesson at national scale. The rate decides whether the tax is neutral; the volume of machine labor decides whether it matters. A token tax is a bet that machine labor will grow to rival human labor, and it raises little if that bet is wrong.
+For scale, payroll taxes raised \$1.6 trillion in the first 11 months of fiscal 2025 ([CBO via Fox Business, 2025](https://www.foxbusiness.com/politics/federal-budget-deficit-grows-92b-nearly-2-trillion-even-trump-tariffs-increase-revenue)). The base is the great unknown. Volumes are growing fast: Alphabet's model APIs processed about 22 billion tokens a minute in July 2026, up from 16 billion a quarter earlier ([Alphabet, 2026](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/)). A token tax is a bet that machine labor will grow to rival human labor, and it raises little if that bet is wrong.
 
 ## 12. How the roadmap compares
 
-The roadmap is one of several ways to tax AI or its data centers. Against the main alternatives its strength is joining two things: a base that tracks the work, and a share of it for the host community. It can also start without Congress, as state taxes on data centers can. It is weaker on simplicity, auditability, legal risk and speed.
+Against the main alternatives, the roadmap's strength is joining three things: a base that tracks the work, a share for the host and its neighbors, and a rule that stops undercutting on the tax. It can also start without Congress, though its strongest part needs one. It is weaker on simplicity, auditability, legal risk and speed.
 
-| Approach | Tracks the work done | Pays the host community | Resists accounting games | Can start without Congress | Main weakness |
-|---|---|---|---|---|---|
-| Negotiated deals today: property tax with abatements and host agreements | No; property value falls as servers depreciate | Partly, deal by deal | No; each deal is negotiated | Yes, already in place | Communities resist, and revenue is given away to win projects |
-| Electricity excise ([H.R. 10102](https://tax.thomsonreuters.com/news/experts-unpack-proliferating-ai-tax-proposals/)) | No; it taxes one input | No; national earmarks | Yes; utilities meter it | No, as a federal bill; Virginia [taxes data center electricity](https://cdn.vanderbilt.edu/vu-URL/wp-content/uploads/sites/412/2026/10/21184136/34-Ways-to-Tax-AI.pdf) by state law | Taxing one resource distorts the choice among resources |
-| Gross receipts tax and ending bonus depreciation ([Wyden draft](https://www.finance.senate.gov/wp-content/uploads/2026/10/102326_data_center_tax_package_one-pager__technical_summary.pdf)) | Partly; it counts receipts from each US data center's services | No | Partly; an imputed amount covers the largest companies | No, as a federal bill | Misses non-US investment and may push building abroad, as the Tax Foundation notes |
-| Token excise on sellers ([H.R. 10044](https://www.congress.gov/119/bills/hr10044/BILLS-119hr10044ih.pdf)) | Yes, at a Treasury-set value, or revenue if higher | No | Partly | No, as a federal bill; referred to House committees in August 2026 | Rests on forecast job losses; its rate rises with unemployment, though Treasury may discount downturns unrelated to AI |
-| Public equity stakes ([Bridgewater](https://asset-management-news.com/markets/bridgewater-35-percent-ai-token-tax-citizen-equity/); [Leahey](https://news.bloomberglaw.com/tax-insights-and-commentary/taxing-ai-to-help-workers-sounds-good-but-public-deserves-more)) | No; tracks firm value | No | Yes, for a direct stake | No | No local share; large purchases or a 35 percent rate |
-| Broad profit or capital tax reform ([Brookings, ITEP, Tax Foundation](https://tax.thomsonreuters.com/news/experts-unpack-proliferating-ai-tax-proposals/)) | No | No | No; profits can be booked where intellectual property sits | No | Which part of a profit a data center earned is hard to defend |
-| Taxing buyers of AI (Korinek and Lockwood; Tax Policy Center) | Partly; Korinek and Lockwood tax final sales only and exempt business use | No; owed where the buyer is | Partly; the line between business and consumer use invites relabeling | Depends on design | The host county gets nothing; under Korinek and Lockwood, business and agent work also goes untaxed |
-| Data center dividends: sharing existing property tax with residents (Bitcoin Policy Institute) | No; tracks assessed property, including equipment that depreciates | Yes; residents directly | Yes for assessed property, though abatements shrink it | Yes; counties, where state law allows | No new revenue: it splits a tax that shrinks as equipment depreciates and with every abatement |
-| **This roadmap** | Yes; metered tokens at posted prices | Yes, from the first phase | Mostly; prices are public, and power and chips bound the counts | Yes; state law and county opt-in | A complex end state; slow if job losses come fast |
+| Approach | Tracks the work | Pays the host community | Can start without Congress | Main weakness |
+|---|---|---|---|---|
+| Negotiated deals today | No | Partly, deal by deal | Yes, already in place | Communities resist, and revenue is given away to win projects |
+| Token excise on sellers: [H.R. 10044](https://www.congress.gov/119/bills/hr10044/BILLS-119hr10044ih.pdf), 2% of token value or 3% of revenue, rising with unemployment | Yes | No | No | The rate moves with unemployment, which has many causes |
+| Electricity excise: [H.R. 10102](https://www.congress.gov/119/bills/hr10102/BILLS-119hr10102ih.pdf), 1 cent per kWh; [Tax AI Data Centers Act](https://www.warren.senate.gov/newsroom/press-releases/warren-blunt-rochester-schneider-introduce-bill-to-tax-ai-data-centers/), 10 to 20 cents | No; it taxes one input | No | No, as federal bills | The tax falls as chips do more work on less power |
+| Gross receipts of data centers: [Wyden draft](https://www.finance.senate.gov/wp-content/uploads/2026/10/102326_data_center_tax_package_one-pager__technical_summary.pdf) | Partly | No | No | May push building abroad |
+| Public equity stakes: [Bridgewater](https://asset-management-news.com/markets/bridgewater-35-percent-ai-token-tax-citizen-equity/), a 35% tax to buy AI equity; [Leahey](https://news.bloomberglaw.com/tax-insights-and-commentary/taxing-ai-to-help-workers-sounds-good-but-public-deserves-more) | No; tracks firm value | No | No | No local share; large purchases or a high rate |
+| Taxing final consumers of AI: [Korinek and Lockwood](https://www.brookings.edu/articles/future-tax-policy-a-public-finance-framework-for-the-age-of-ai/); [Tax Policy Center](https://taxpolicycenter.org/briefs/taxing-artificial-intelligence) | Partly | No | Depends on design | Host county gets nothing; under Korinek and Lockwood, business and agent work goes untaxed |
+| Data center dividends: [Bitcoin Policy Institute](https://www.foxnews.com/politics/proposal-would-pay-homeowners-data-center-dividends-counter-growing-backlash) | No; tracks assessed property | Yes, residents directly | Yes, where state law allows | No new revenue, and a base that depreciates |
+| **This roadmap** | Yes | Yes, with a set share for the nearest homes | Yes, for the first two phases | A complex end state; exposed to undercutting until the federal floor |
 
-### Value of the work, not one resource
+Two comparisons deserve more than a row.
 
-Tying the tax to one resource distorts how facilities use the others. Cooling can trade water for electricity: evaporative systems use less power and more water, so a tax on electricity alone rewards the thirstier design ([Alston, Love and Haider, 2026](https://arxiv.org/abs/2609.25437)). The roadmap taxes the dollar value of the work, which is neutral among inputs, and prices each resource separately through pools that net to zero (Section 4).
+**One resource or the work.** Cooling can trade water for electricity, so a tax on electricity alone rewards the thirstier design ([Alston, Love and Haider, 2026](https://arxiv.org/abs/2609.25437)). Taxing the value of the work is neutral among inputs, and Section 9 prices each resource separately.
 
-### Work at a site, not profits
+**Profits or the work.** Profits can be moved by bookkeeping, and work done at a site cannot. The European Commission found that Irish tax rulings let Apple's effective rate on European profits fall to 0.005 percent in 2014 ([European Commission, 2016](https://ec.europa.eu/commission/presscorner/detail/en/ip_16_2923)), and the EU's highest court confirmed the decision in 2024 ([Court of Justice, 2024](https://curia.europa.eu/jcms/upload/docs/application/pdf/2024-09/cp240133en.pdf)). The tokens a site served, at posted prices, are a matter of record. The price of that clarity is that a token tax misses profits earned further along, as Section 8 concedes.
 
-Profits can be moved by bookkeeping; work done at a site cannot. A multinational chooses where its profit appears, often wherever its intellectual property is held. The European Commission found that Ireland's tax rulings let Apple allocate profits from intellectual-property licences so that its effective rate on European profits fell from 1 percent in 2003 to 0.005 percent in 2014 ([Wikipedia](https://en.wikipedia.org/wiki/Apple%27s_EU_tax_dispute)).
+## 13. Where it could fail
 
-The Commission ordered recovery of up to €13 billion, and the EU Court of Justice confirmed the decision in 2024. A profit tax on AI would face the same question at every data center: which share of the profit did this site earn? The tokens a site served, at posted prices, are a matter of record.
+The design has real weaknesses. The table lists the ones we think matter most, how serious each is, and what softens it.
 
-### Taxing buyers instead of the site
-
-Korinek and Lockwood favor a tax on tokens sold to final consumers, with business purchases exempt; the Tax Policy Center describes a usage tax paid by consumers, and Bores' AI Dividend names a tax on AI usage as one way to fund a contingent dividend (Section 6). Taxing buyers avoids cascading through business supply chains, the roadmap's main economic weakness, and fits the consumption-tax logic Korinek and Lockwood prefer. It does less for this paper's goals: in Korinek and Lockwood's version business and agent pipelines go untaxed, many have no meaningful user location, and the host county gets nothing, so it does not touch the local backlash.
-
-### Sharing existing taxes with neighbors
-
-The Bitcoin Policy Institute proposes data center dividends: counties would return part of the property tax they already collect from data centers to nearby households, as checks, property-tax credits, utility-bill credits or scholarship funds, without a new tax ([Nomani, 2026](https://www.foxnews.com/politics/proposal-would-pay-homeowners-data-center-dividends-counter-growing-backlash)). Its strength is speed: no new tax, and money straight into neighbors' hands. Its weakness is the base. In Loudoun County, Virginia, the case the proposal builds on, that tax falls on data center computer equipment, which depreciates; abatements shrink it, and it does not grow with the work done.
-
-The two ideas fit together. The roadmap's residents' share is a dividend funded by the work rather than the building, and a county could pay it from either source.
-
-### Where the roadmap is weaker
-
-Other approaches beat the roadmap on several tests. Profit and equity approaches capture large returns if AI earns them, an electricity excise is simpler to audit, and H.R. 10044 reaches the whole country in one law. The table lists each weakness, who does better, how serious it is, and what softens it.
-
-| Weakness | Who does better | How serious | What softens it |
-|---|---|---|---|
-| It may stop at the first phase | H.R. 10044, which enacts the whole tax at once | Low if the federal layer proves unnecessary; high if displacement arrives and Congress does not act | Stopping early still pays hosts and builds the meters; a model state act; review dates in each enabling law |
-| It is slow if job losses come fast | H.R. 10044's rate, which rises automatically with unemployment | High if displacement is fast | A standby federal layer, enacted at zero and switched on by preset triggers |
-| It starts with the legally riskiest layer: the Internet Tax Freedom Act and the Commerce Clause limit states and localities, not Congress | Any federal-first tax | Moderate to high, after Maryland's loss in August 2026 | Frame the local layer as a tax on production at the site, like the severance tax upheld in *Commonwealth Edison* (Section 10) |
-| A patchwork of state laws and county rates in the first phase | Any single federal tax | Moderate | A model state act, with the state collecting local layers as it does local sales taxes |
-| No national balance in the first phase | Uniform federal designs | Moderate | The state cap on local rates; zone allotments arrive with the federal phase |
-| Little revenue early | The [Tax AI Data Centers Act](https://www.warren.senate.gov/newsroom/press-releases/warren-blunt-rochester-schneider-introduce-bill-to-tax-ai-data-centers/), projected at more than \$440 billion over ten years; H.R. 10102, which Salinas projects at \$1.76 billion a year; the Wyden draft; H.R. 10044 | Low, by design | Said plainly: the first phase is a payment to hosts, not a fix for lost payroll revenue |
-| The most complex end state proposed | H.R. 10102's electricity excise; broad profit taxes that use existing systems | High | Phasing spreads the complexity over years, and each layer arrives with its own problem; payment in tokens is an option, not part of the core design |
-| Harder to audit than electricity, since operators report their own token counts | H.R. 10102, metered independently by utilities | Moderate | Power use and chip inventory bound plausible output (Section 13) |
-| A narrow base that can cascade through business use | Broad profit or capital taxes; Korinek and Lockwood's tax on final consumers only | Moderate | Parity with payroll taxes, which cascade too; an optional credit for tax paid on business inputs (Section 11) |
-| It shares the work, not the ownership | Public equity stakes and profit taxes, which capture large returns | Moderate | The optional token share grows with capacity (Section 9) |
-| Exported work pays while foreign rivals' work may not | Destination taxes such as a value-added tax, which exempt exports | Moderate | A deliberate choice for parity with payroll tax; the matching import charge protects the home market |
-| Local revenue, and any tokens taken, invite political steering | Public equity stakes held for citizens, which Bridgewater preferred for this reason | Moderate | Allocation by formula, such as a per-resident allotment, and published redemption logs (Section 13) |
-| Sites that mainly train models, and data centers that run no AI, owe no token tax, so they bring the host nothing new, and they sit outside the resource pools | Electricity and gross receipts taxes, which reach them | High in the first phase, since they bring noise, water use and power demand too | Left for governments to negotiate, for example in the host agreement |
-| The base erodes as inference moves onto devices | No one; every token tax shares it | Growing over time | None in the design |
-
-Section 13 turns to failure modes that any token tax would face.
-
-## 13. Objections and failure modes
-
-The design survives most attacks on paper, but three risks remain serious: routing to low-tax places, erosion as inference moves onto devices, and political steering of the local share. The table sets out each failure mode with its defense and what is left over.
-
-| Failure mode | Defense | Residual risk |
+| Weakness | How serious | What softens it |
 |---|---|---|
-| Operator understates the price of internal or related-party use | Internal and related-party use valued at posted prices for the same model | Low, where posted prices exist |
-| Provider posts a low price and earns through subscriptions, bundles or private contracts | Posted prices must be genuine public offers; private discounts do not lower the base; revenue per token sets a floor (Section 7) | Moderate: the tax authority must police offers that exist only on paper, and free tiers need their own rule |
-| Operator undercounts tokens | Electricity and accelerator inventory bound the plausible output; metering built into the serving software | Moderate where facilities also run non-AI loads |
-| Inference relabeled as training | Synthetic data and rollouts are taxed by default (Section 7) | Pressure to widen the training exemption |
-| Speculative decoding and distillation blur which model did the work | Count only delivered tokens, at the price of the model that delivered them | Rules must track fast-changing serving methods |
-| Workloads routed to low-rate states | Uniform federal layer; only state and local rates differ, and a state cap limits the local gap (Section 10) | **Moderate: the state and local gap remains** |
-| Inference served from abroad | Federal layer applies to imported inference, without domestic credits (Section 4) | Moderate; trade-law risk |
-| Inference moves onto phones and laptops | Below the facility threshold by design | **Growing** as devices improve; the base erodes over time |
-| Double taxation with property tax on equipment | Optional credit of local property tax against token tax | Bargaining over credits recreates incentive deals |
-| Politicians steer the local share, or any tokens taken, to favored uses | Formula allocation, such as a per-resident allotment, and published redemption logs | **Moderate**; Bridgewater preferred equity to cash for this reason |
-| The unit cannot be defined, since tokens differ between systems and can be redefined | Each token counted at its posted price, as Texas taxes gas at market value (Section 7) | Low, where posted prices exist; the tax authority publishes reference prices for the rest |
+| **States undercut one another before the federal floor exists** | High in phases 1 and 2 | A cap in state law, a model act adopted by several states together, and a floor that does not wait for displacement |
+| **Congress never acts, or acts too late** | High if displacement is fast | A standby full layer enacted in advance; the earlier phases stand on their own |
+| **The first phase is the legally riskiest** | Moderate to high, after Maryland's loss | Frame the tax as one on production at a site; let the federal floor confirm it |
+| **The base moves out of reach**, onto phones and laptops or into the profits of AI users | Growing | None in the design for devices; a profits tax or public stake would have to follow the second |
+| **Congress later cuts the credit** | Moderate; it happened to the estate tax | State taxes that stand on their own statutes |
+| **Hosts resist the full federal layer** once they are winning | Moderate | Hosts keep their whole credit, and the displacement share comes only from Washington's part |
+| **Neighbor payments miss the real losers**, or are seen as hush money | Moderate | Published rights set before a project is proposed; no payment depends on supporting it; limits apply to everyone |
+| **Training sites and data centers that run no AI owe nothing**, though they bring the same noise and demand | High in the first phase | A minimum neighbor payment written into the host agreement |
+| **Politicians steer the money** | Moderate | Formulas in law, published figures, and a neighbor share that goes straight to properties |
+| **The displacement formula pays for losses AI did not cause** | Moderate | Multi-year averages and a focus on exposed industries; some error will remain |
+| **It is complex** | High at the end state | Each layer arrives with its own problem, on one return |
+| **Exported AI work pays while foreign rivals' may not** | Moderate | A choice for parity with payroll tax, which also falls on work sold abroad, if the Constitution's export rule allows it (Section 10) |
 
-### The tax is not a claim about personhood
+Several ways to game the tax also have answers:
 
-Calling tokens "machine labor" is an analogy for the tax base, not a legal status. The taxpayer is the firm that runs the chips, and the taxed event is an activity at a site, as with a severance tax on coal. Nothing in the design treats a model as a worker, a taxpayer or a rights-holder.
+| Attempt | Defense | What is left |
+|---|---|---|
+| Post a low price and earn through subscriptions or private contracts | Genuine-offer test; revenue floor (Section 7) | Moderate: offers that exist only on paper need policing |
+| Undercount tokens | Electricity and chip inventory bound plausible output | Moderate where sites also run non-AI loads |
+| Relabel inference as training | Synthetic data and rollouts taxed by default | Pressure to widen the exemption |
+| Buy AI through a foreign subsidiary | Import charge follows the company that benefits | Moderate: hard cases will be argued |
+| Buy homes near a site before it is announced | One-time payment limited to those who held title for some time, such as a year, before the project was public | Low for the one-time payment, if the date is well documented. The yearly payment still goes with the house |
+| Move in for the payment alone | Allowed in existing homes: the yearly payment is meant to attract people who do not mind. Homes without a building permit when the project became public do not qualify, except for a share of what a later expansion adds | Small, though some may build in the hope of an expansion |
+| A state collects the tax, then returns it to the operator as a grant or tax break | No federal credit for tax handed back; incentives published (Section 4) | Moderate: a break with no formal link to the tax is hard to catch |
+
+Calling tokens "machine labor" is an analogy for the tax base, not a legal status. The taxpayer is the firm that runs the chips. Nothing in the design treats a model as a worker, a taxpayer or a rights-holder.
 
 ### The strongest objection
 
-The best case against the tax is that it arrives too early. If AI mostly complements workers for the next decade, a token tax slows useful adoption while the labor base holds up. Our answer is the rate: at rates similar to the taxes on human labor, the tax is neutral rather than punitive, smaller than a few weeks of price decline, and small in effect until volumes grow. A supporter of H.R. 10044 made the same point at its launch: if the predicted displacement never comes, the tax will raise little revenue ([TechTimes, 2026](https://www.techtimes.com/articles/324177/20260812/casars-ai-token-tax-would-end-payroll-subsidy-automation-fund-new-wpa.htm)).
+The best case against the tax is that it arrives too early. If AI mostly complements workers for the next decade, a token tax slows useful adoption while the labor base holds up. The phases are the answer. The first pays for costs that exist today at the site. The federal floor adds nothing in states that already take part. The full layer, the part justified by displacement, waits until displacement shows.
 
-Phasing answers the objection as well. The first phase taxes costs that exist today at the site, and the federal layer, the part justified by displacement, waits until displacement shows up (Section 3).
+A harder version of the objection is that waiting for proof means acting late. We think the resolution is to write the full layer now and switch it on later. A rule is easiest to agree on while it looks as though it may never be needed.
 
-## 14. A scenario: Larkspur County, 2035
+## 14. A scenario: Larkspur County, 2037
 
 *This section is fiction, written to make the mechanism concrete. Larkspur County and every figure in it are invented.*
 
-On the first business day of April, the Larkspur County treasurer opens the quarterly token figures for the three data centers on the county's eastern edge. Together they generated 10,000 trillion tokens in the first quarter, worth \$400 million at posted prices. The federal and state layers take their own shares; the county's, set by ordinance at a rate like a local earnings tax, comes to \$8 million. The newest facility earns water credits; the oldest, cooled by evaporation, pays the water charges that fund them, though its lower power use earns it an electricity credit.
+On the first business day of May, the Larkspur County treasurer opens the quarterly token figures for the three data centers on the county's eastern edge. Together they produced \$400 million of work in the first quarter. The operators owe \$30.6 million on it. The county keeps \$8 million, the state \$4 million, and Washington the remaining \$18.6 million.
 
-The county's layer came first, in 2028, under a state law that let counties opt in; the state and federal layers followed as the tax proved itself. Token prices have fallen steeply since then, but the facilities' volumes have grown faster, so the county's share has risen every year.
+The county's layer came first, in 2028. For three years it was a nervous arrangement. Two neighboring counties, and then a neighboring state, set their rates at zero to lure the next facility. Then Congress passed the floor, and the zero rates stopped being much of a discount. The neighboring state held out for two sessions before its legislature noticed how much it was sending to Washington.
 
-The county's \$8 million a quarter pays for what the facilities strain: a new substation, a water reclamation plant now half built, and repairs to the roads on the eastern edge. A published slice goes to the school district. Residents within two miles receive a utility-bill credit that rises when the facilities meet their noise and water targets.
+A tenth of the county's money never reaches the general fund. It goes to the 180 homes within a mile as a yearly payment, which most owners take as a credit on their property tax bills. What is left once each home reaches its cap pays for buyouts. Ellen Marsh, who can see the cooling towers from her kitchen, has kept her house and complains about them at every meeting. Her former neighbor took the buyout. His lot is now a greenhouse, heated by the building Ellen dislikes, and it sells her tomatoes.
 
-Not everyone is satisfied. Operators are lobbying to reclassify reinforcement-learning rollouts as training. Two neighboring counties have set their rates at zero to lure the next facility, though the region's zone allotment of federal credits now matters more than any county rate. The treasurer's sharpest worry is the residents' credit: the county executive wants to move a fifth of it to a program run by a major campaign donor.
+Four hundred miles away, a city that hosts no data centers has lost a third of its insurance jobs. Its state receives a displacement payment each quarter. The mayor says it covers about half of what the city needs, and that the formula was two years late in noticing.
+
+Not everyone in Larkspur is satisfied either. The county drew its zone with a hard edge, and families just outside the one-mile line want it moved. Operators are lobbying to reclassify reinforcement-learning rollouts as training. And the ten-year rate lock on the oldest facility expires next year, so for the first time in a decade, both sides are checking what the other can do without them.
 
 ## 15. Details left to negotiation
 
-The framework fixes who holds which lever; the numbers are for the people who will live with them to negotiate. Every figure in this paper, from the water values to the flared-gas break, is an illustration, not a proposal. The rates are modeled on existing taxes on wages, and the exact figures are left to legislation. The table names each detail and who would settle it.
+Every figure in this paper is an illustration, not a proposal. The table names the main open details and who would settle them.
 
 | Detail | Settled by |
 |---|---|
-| Rates for the federal, state and local layers | Congress, state legislatures, and county or city councils |
-| Reference prices for models with no posted price | The state revenue department, then Treasury once there is a federal layer, from comparable posted prices |
-| Resource values and pool boundaries | EPA, water authorities and grid operators |
-| Local scale schedule | Each locality, within the shape set by state law |
-| Economic zones and their allotments of federal credits | Federal, state and local governments, by negotiation |
-| Development breaks and their phase-outs | States and localities, published deal by deal |
-| Terms of the optional token payment | Each collecting government with its operators |
-| Treatment of foreign facilities | Congress, within US trade commitments |
-| Inference used for training, such as synthetic data | State rules first, then Treasury rulemaking |
-| Residents' share, its form and the performance it rewards; school-district shares; tribal layers | States, localities and tribal governments |
-| Recognition of allied token taxes, and any strategic compute reserve | Congress |
-| Grid-emergency credits and the review schedule | Grid operators and state regulators; Congress for the federal rate review |
-| The import charge, the small-company allowance and the allotment schedule | Congress, with states for their own layers |
-| When each phase begins, and the state cap on local rates | State legislatures for the cap and the state layer; Congress for the federal layer |
-| The model state act, its review dates, and state collection of local layers | States, through a uniform-law body or an interstate compact |
-| Whether to enact a standby federal layer, and its triggers | Congress |
-| Length of the local rate lock, and the notice period for rate changes | State legislatures, in the enabling law |
-| The genuine-offer test for posted prices, and the valuation of free tiers and flat-fee consumer plans | State rules first, then Treasury rulemaking; Congress or state legislatures for any consumer-tier allowance |
+| Federal rates, the credit cap, and the size of the floor | Congress |
+| What counts as handing the tax back | Congress |
+| How the state and its counties split the room under the cap | State legislatures |
+| The neighbor zone, the share, the cap on each home's yearly payment, the cutoff dates, and the tenant's part | State minimums, then county ordinance |
+| Buyout terms, setbacks, noise limits and the minimum neighbor payment | Host agreements, within state law |
+| The displacement share, its formula, and which industries count as exposed | Congress |
+| The trigger for the full federal layer, and the rule for early figures | Congress |
+| Whether part of the federal share builds a citizen fund | Congress |
+| Reference prices, the genuine-offer test, and the treatment of free and flat-fee plans | State revenue departments first, then Treasury |
+| The import charge, and credit for allied token taxes | Congress, within trade commitments |
+| Zone boundaries and allotments | Federal, state and local governments |
+| Resource values and pool boundaries | Water authorities, grid operators and EPA |
+| Tribal layers and their credit | Tribal governments and Congress |
+| Length of the rate lock, and notice for changes | State legislatures |
+| A small-company allowance, such as an untaxed first block of work each year, and how it reaches startups that run on someone else's cloud | Congress, with states for their own layers |
 
 ### Research that would strengthen the case
 
-- A formal model showing that matched taxes on human and machine labor leave the choice between them to cost and quality.
-- A calibration of the taxable base by state, simulating how capacity would move under the scale and balancing levers.
-- A legal analysis under the Commerce Clause, the Internet Tax Freedom Act and US trade commitments.
+- A model of how state and county rates would settle with and without the offset, at different credit caps.
+- Better evidence on home values near data centers, by distance, size and noise, over more than two years.
+- A test of the displacement formula on past shocks, to see how much of what it pays for would have been the wrong cause.
+- A legal analysis under the Commerce Clause, the Internet Tax Freedom Act, state uniformity clauses and US trade commitments.
+
+### A question for readers
+
+Which part would break first: the federal credit, the neighbor share, the trigger, or the tax base? I have spent a good deal of time on this and would like to know what I am missing.
 
 ## References
 
-- Acemoglu, D., Manera, A. and Restrepo, P. (2020). "Does the US Tax Code Favor Automation?" *Brookings Papers on Economic Activity*, Spring 2020. [NBER Working Paper 27052](https://www.nber.org/papers/w27052).
+- ABC News/Washington Post/Ipsos (2026). [Most Americans say AI is bad for society, oppose more data centers](https://abc7news.com/story/most-americans-say-ai-is-bad-society-oppose-more-data-centers-abcpostipsos-poll/19964027/). Poll conducted October 9-13, 2026.
 - Alphabet (2026). [Q2 2026 earnings call: remarks from our CEO](https://blog.google/company-news/inside-google/message-ceo/alphabet-earnings-q2-2026/). July 22, 2026.
 - Alston, G., Love, N. and Haider, R. (2026). [Data center cooling choices shift water impacts across the grid: an integrated water-energy model for sustainable data center development](https://arxiv.org/abs/2609.25437). arXiv:2609.25437.
 - Anthropic (2026). [Pricing, Claude Platform Docs](https://platform.claude.com/docs/en/about-claude/pricing). Accessed December 2026.
-- Wikipedia. [Apple–EU tax dispute](https://en.wikipedia.org/wiki/Apple%27s_EU_tax_dispute). Accessed December 2026; summarizes European Commission Decision (EU) 2017/1283 and Court of Justice case C-465/20 P (2024).
 - ASMN Research (2026). [Bridgewater proposes 35% AI token tax to fund citizen equity](https://asset-management-news.com/markets/bridgewater-35-percent-ai-token-tax-citizen-equity/). October 6, 2026.
 - Ballotpedia. [Election results, 2026: U.S. Congress](https://ballotpedia.org/Election_results,_2026:_U.S._Congress). Accessed December 2026.
-- Bores, A. (2026). [The AI Dividend: preparing America for the AI economy](https://www.alexbores.nyc/files/Bores-Dividend_Policy.pdf). Policy summary.
-- Breuillé, M.-L. and Duran-Vigneron, P. (2021). [Decentralization when tax bases are interdependently mobile: shared or exclusive tax bases?](https://conference.nber.org/conf_papers/f178380/f178380.pdf) NBER conference paper, June 2021.
+- Belchez, A. (2026). [De Soto OKs incentives for \$7.5B data center](https://johnsoncountypost.com/2026/12/10/digital-realty-data-center-de-soto-303639/). Johnson County Post, December 10, 2026.
 - Brookings (2026). [New evidence on data center employment effects](https://www.brookings.edu/articles/new-evidence-on-data-center-employment-effects/).
-- *Commonwealth Edison Co. v. Montana*, 453 U.S. 609 (1981). [Wikipedia summary](https://en.wikipedia.org/wiki/Commonwealth_Edison_Co._v._Montana), accessed December 2026.
+- Bureau of Labor Statistics. [Quarterly Census of Employment and Wages: overview](https://www.bls.gov/cew/overview.htm). Accessed December 2026.
+- *Commonwealth Edison Co. v. Montana*, [453 U.S. 609](https://www.law.cornell.edu/supremecourt/text/453/609) (1981).
 - Congress.gov (2026). [H.R. 10044, AI Tax and Work Protection Act](https://www.congress.gov/119/bills/hr10044/BILLS-119hr10044ih.pdf). Introduced August 6, 2026.
 - Congress.gov (2026). [H.R. 10102, Data Center Community Reinvestment Act](https://www.congress.gov/119/bills/hr10102/BILLS-119hr10102ih.pdf). August 2026.
 - Congressional Research Service (2026). [Taxing AI: alternative approaches](https://www.everycrsreport.com/reports/R49520.html). Report R49520, November 18, 2026.
 - Congressional Research Service. The Internet Tax Freedom Act: In Brief. Report [R43772](https://www.everycrsreport.com/reports/R43772.html).
-- Data Center Watch. [\$64 billion of data center projects have been blocked or delayed amid local opposition](https://www.datacenterwatch.org/report).
-- DeepSeek-AI (2024). [DeepSeek-V3 technical report](https://arxiv.org/abs/2412.19437). arXiv:2412.19437.
+- Congressional Research Service (2025). [An introduction to the Low-Income Housing Tax Credit](https://www.everycrsreport.com/reports/RS22389.html). Report RS22389, updated July 11, 2025.
+- Congressional Research Service (2023). [The Pillar 2 global minimum tax: implications for US tax policy](https://www.everycrsreport.com/reports/R47174.html). Report R47174, September 22, 2023.
+- Constitution Annotated. [Export Clause and taxes](https://www.law.cornell.edu/constitution-conan/article-1/section-9/clause-5/export-clause-and-taxes). Article I, Section 9, Clause 5.
+- Cooper, J. A. (2006). [Interstate competition and state death taxes: a modern crisis in historical perspective](https://core.ac.uk/download/71932542.pdf). *Pepperdine Law Review*, vol. 33, p. 835.
+- Court of Justice of the European Union (2024). [Press release 133/24, Case C-465/20 P, *Commission v Ireland and Others*](https://curia.europa.eu/jcms/upload/docs/application/pdf/2024-09/cp240133en.pdf). September 10, 2024.
 - Energy Information Administration (2025). [Natural gas spot prices fell across key regional trading hubs in 2024](https://www.eia.gov/todayinenergy/detail.php?id=64445). Today in Energy, February 3, 2025.
-- Environmental Protection Agency (2018). [ENERGY STAR score for data centers: technical reference](https://www.energystar.gov/sites/default/files/tools/Data_Center_August_2018_EN_508.pdf). August 2018.
-- Epoch AI (2025). [LLM inference prices have fallen rapidly but unequally across tasks](https://epoch.ai/data-insights/llm-inference-price-trends). March 12, 2025.
-- Forum of Federations. [Fiscal federalism, chapter 3: revenues](https://www.forumfed.org/wp-content/uploads/2016/02/FiscalFederalismChapter3.pdf).
+- Epoch AI (2026). [An update on AI's most important number](https://epoch.ai/gradient-updates/an-update-on-ais-most-important-number). August 27, 2026. Quotes Exponential View's estimate of industry revenue.
+- Epoch AI (2026). [The plunging price of thought](https://epoch.ai/publications/the-plunging-price-of-thought). September 22, 2026.
+- European Commission (2016). [State aid: Irish tax treatment of Apple is illegal](https://ec.europa.eu/commission/presscorner/detail/en/ip_16_2923). August 30, 2016.
+- EY (2026). [OECD releases 'side-by-side' arrangement exempting US multinationals from most Pillar Two global minimum tax rules](https://taxnews.ey.com/news/2026-0115-breaking-tax-news-oecd-releases-side-by-side-arrangement-exempting-us-multinationals-from-most-pillar-two-global-minimum-tax-rules). January 5, 2026.
+- *Florida v. Mellon*, [273 U.S. 12](https://www.law.cornell.edu/supremecourt/text/273/12) (1927).
+- Federal Aviation Administration (1998). [Final policy on Part 150 approval of noise mitigation measures](https://www.faa.gov/sites/faa.gov/files/airports/resources/federal_register_notices/environmental_63fr16409.pdf). *Federal Register*, vol. 63, p. 16409, April 3, 1998.
 - Fox Business (2025). [Federal budget deficit grows \$92B to nearly \$2T](https://www.foxbusiness.com/politics/federal-budget-deficit-grows-92b-nearly-2-trillion-even-trump-tariffs-increase-revenue). September 12, 2025. Reports CBO's 11-month FY2025 payroll tax total.
+- George Mason University (2025). [Study: home prices are higher when the house is near a data center](https://schar.gmu.edu/news/2025-11/study-home-prices-are-higher-when-house-near-data-center). November 10, 2025.
 - ICCT. [Practical lessons in vehicle efficiency policy: the 10-year evolution of France's CO2-based bonus-malus (feebate) system](https://theicct.org/practical-lessons-in-vehicle-efficiency-policy-the-10-year-evolution-of-frances-co2-based-bonus-malus-feebate-system/).
 - Internal Revenue Service. [Topic no. 751, Social Security and Medicare withholding rates](https://www.irs.gov/taxtopics/tc751).
-- Irwin, L., Wu, T.-Y. and Barez, F. (2026). [Position: token taxes can mitigate AI's economic risks](https://arxiv.org/abs/2603.04555). arXiv:2603.04555.
 - Kaplan, J. et al. (2020). [Scaling laws for neural language models](https://arxiv.org/abs/2001.08361). arXiv:2001.08361.
 - Korinek, A. and Lockwood, L. M. (2026). [The future of tax policy: a public finance framework for the age of AI](https://www.brookings.edu/articles/future-tax-policy-a-public-finance-framework-for-the-age-of-ai/). Brookings, January 8, 2026.
 - Leahey, A. (2026). [Taxing AI to help workers sounds good, but public deserves more](https://news.bloomberglaw.com/tax-insights-and-commentary/taxing-ai-to-help-workers-sounds-good-but-public-deserves-more). Bloomberg Law, August 18, 2026.
-- Leddy, M. (2026). [Multistate Monitor — States diverge on data center tax incentives](https://tax.thomsonreuters.com/news/multistate-monitor-states-diverge-on-data-center-tax-incentives/). Thomson Reuters Checkpoint News, August 3, 2026.
-- Levy, M. and Huamani, K. (2026). [Facing pushback on data centers, tech giants are promising hosts more money and fewer secrets](https://www.clickorlando.com/news/politics/2026/10/21/facing-pushback-on-data-centers-tech-giants-are-promising-hosts-more-money-and-fewer-secrets/). Associated Press, October 21, 2026.
-- Wikipedia. [Low-Income Housing Tax Credit](https://en.wikipedia.org/wiki/Low-Income_Housing_Tax_Credit). Accessed December 2026; summarizes NCSHA and Congressional Research Service material.
+- Loudoun County, Virginia. [Data center dashboard](https://www.loudoun.gov/6439/Data-Center-Dashboard) and [Data centers: the Loudoun story](https://www.loudoun.gov/6408/Data-Centers-The-Loudoun-Story). Accessed December 2026.
 - Maryland Matters (2026). [Digital ad sales tax struck down by court](https://marylandmatters.org/2026/08/14/digital-ad-sales-tax-struck-down/). August 14, 2026. The [appeal](https://marylandmatters.org/2026/09/15/state-appeals-tax-court-ruling-that-struck-down-digital-ad-tax/) was reported on September 15, 2026.
+- Metropolitan Airports Commission (2019). [2019 report, noise mitigation page](https://metroairports.org/flipbook/2019/inc/html/14.html).
+- Metropolitan Airports Commission (2026). [MSP 2025 annual noise contour report](https://www.lrl.mn.gov/docs/2026/other/261018.pdf).
+- Minnesota House Research. Michael, J. (2006). [State estate, inheritance, and gift taxes five years after EGTRRA](https://www.house.mn.gov/hrd/issinfo/stn_estate.pdf). *State Tax Notes*, December 25, 2006.
+- Nolette, V. (2026). [Community benefits agreements and data center development](https://blogs.law.columbia.edu/climatechange/2026/05/28/community-benefits-agreements-and-data-center-development/). Columbia Law School Climate Law Blog, May 28, 2026.
 - Nomani, A. Q. (2026). [Proposal would pay homeowners 'data center dividends' to counter growing backlash](https://www.foxnews.com/politics/proposal-would-pay-homeowners-data-center-dividends-counter-growing-backlash). Fox News, September 9, 2026. Reports a Bitcoin Policy Institute report.
 - Ohio Department of Taxation (2009). [Municipal income tax](https://dam.assets.ohio.gov/image/upload/tax.ohio.gov/communications/publications/brief_summaries/2009_brief_summary/municipal_income_tax.pdf). Brief summary of major state and local taxes.
-- Petrov, A. et al. (2023). [Language model tokenizers introduce unfairness between languages](https://arxiv.org/abs/2305.15425). arXiv:2305.15425.
-- Pipeline & Gas Journal (2026). [Waha gas prices hit 16-week high as Permian pipeline constraints ease](https://pgjonline.com/news/2026/may/waha-gas-prices-hit-16-week-high-as-permian-pipeline-constraints-ease). May 2026.
-- Price, C. C. and Suresh, A. (2026). [Federal revenue when AI replaces labor](https://www.rand.org/pubs/research_reports/RRA4980-1.html). RAND RR-A4980-1, August 25, 2026.
-- Reuters via US News (2026). [Democrats try to ride data center backlash to election victory in rural US Midwest](https://www.usnews.com/news/politics/articles/2026-09-19/democrats-try-to-ride-data-center-backlash-to-election-victory-in-rural-us-midwest). September 19, 2026.
+- OpenAI. [What are tokens and how to count them](https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them). Accessed December 2026.
+- Parry, H. (2026). [Article on home values near AI data centers](https://www.newsweek.com/ai-politics/ai-data-center-property-value-communities-at-risk-12580464). Newsweek, October 19, 2026. Reports the Loudoun County study and housing density near data centers.
 - Patel, E. S. and Mathur, A. (2026). [Taxing artificial intelligence](https://taxpolicycenter.org/briefs/taxing-artificial-intelligence). Tax Policy Center, October 27, 2026.
+- Petrov, A. et al. (2023). [Language model tokenizers introduce unfairness between languages](https://arxiv.org/abs/2305.15425). arXiv:2305.15425.
+- Pew Research Center (2026). [Americans' views of data centers have turned more negative](https://www.pewresearch.org/short-reads/2026/09/22/americans-views-of-data-centers-have-turned-more-negative/). September 22, 2026.
+- Price, C. C. and Suresh, A. (2026). [Federal revenue when AI replaces labor](https://www.rand.org/pubs/research_reports/RRA4980-1.html). RAND RR-A4980-1, August 25, 2026.
+- Realtor.com (2026). [Americans aren't moving toward data centers, data centers are coming to them](https://www.prnewswire.com/news-releases/americans-arent-moving-toward-data-centers-data-centers-are-coming-to-them-realtorcom-report-finds-302847528.html). Press release, August 11, 2026.
+- Schlauch, G. and Greenhill, S. (2026). [Data centers lower nearby housing values](https://escholarship.org/uc/item/2z83c21b). Energy Institute at Haas, Working Paper 366, September 2026. Not peer reviewed.
 - Senate Finance Committee, Ranking Member Wyden (2026). [Data center tax package: one-pager and technical summary](https://www.finance.senate.gov/wp-content/uploads/2026/10/102326_data_center_tax_package_one-pager__technical_summary.pdf). October 2026.
 - Statehouse News Bureau (2026). [How every data center-related ballot measure fared in Ohio](https://www.statenews.org/section/the-ohio-newsroom/2026-11-10/heres-how-every-data-center-related-ballot-measure-fared-in-ohio). November 10, 2026.
-- TechTimes (2026). [Palm Beach rejects 600 MW AI campus, forcing investors to rethink Sunbelt bet](https://www.techtimes.com/articles/320963/20260719/palm-beach-rejects-600-mw-ai-campus-forcing-investors-rethink-sunbelt-bet.htm). July 19, 2026.
+- *Steward Machine Co. v. Davis*, [301 U.S. 548](https://www.law.cornell.edu/supremecourt/text/301/548) (1937).
+- Tanenbaum, M. (2026). [Article on a developer's payment offer to Hazle Township households](https://www.phillyvoice.com/data-centers-pennsylvania-poconos-payments-northpoint/). PhillyVoice, September 29, 2026.
+- Tax Foundation (2026). [Property taxes by state and county, 2026](https://taxfoundation.org/data/all/state/property-taxes-by-state-county/). March 2026.
 - TechTimes (2026). [Casar's AI token tax would end payroll subsidy for automation, fund new WPA](https://www.techtimes.com/articles/324177/20260812/casars-ai-token-tax-would-end-payroll-subsidy-automation-fund-new-wpa.htm). August 12, 2026.
+- TechTimes (2026). [Palm Beach rejects 600 MW AI campus, forcing investors to rethink Sunbelt bet](https://www.techtimes.com/articles/320963/20260719/palm-beach-rejects-600-mw-ai-campus-forcing-investors-rethink-sunbelt-bet.htm). July 19, 2026.
 - Texas Comptroller of Public Accounts. [Natural gas production tax](https://comptroller.texas.gov/taxes/natural-gas/).
-- *The Chinese Tax Cases* (On Yuen Hai Co. v. Ross), [14 F. 338](https://law.resource.org/pub/us/case/reporter/F/0014/0014.f.0338.pdf) (C.C.D. Or. 1882).
-- Thomson Reuters Checkpoint (2026). [Experts unpack proliferating AI tax proposals](https://tax.thomsonreuters.com/news/experts-unpack-proliferating-ai-tax-proposals/). August 19, 2026.
+- UK Department for Energy Security and Net Zero (2026). [Bill discounts for new transmission network infrastructure: scheme design update](https://www.gov.uk/government/publications/bill-discounts-for-transmission-network-infrastructure-scheme-design-update/scheme-design-for-bill-discounts-for-new-transmission-network-infrastructure-update). July 27, 2026.
+- UK Department for Energy Security and Net Zero (2026). [Bill discounts for transmission network infrastructure: government response](https://www.gov.uk/government/consultations/scheme-design-for-bill-discounts-for-new-transmission-network-infrastructure/outcome/scheme-design-for-bill-discounts-for-transmission-network-infrastructure-government-response-accessible-webpage). Updated March 24, 2026.
+- *United States v. International Business Machines Corp.*, [517 U.S. 843](https://www.law.cornell.edu/supremecourt/text/517/843) (1996).
+- US Code. [26 U.S.C. § 901(i)](https://www.law.cornell.edu/uscode/text/26/901), taxes used to provide subsidies, and [26 U.S.C. § 3302(b)](https://www.law.cornell.edu/uscode/text/26/3302), additional credit for unemployment tax.
 - US Department of the Interior (2009). [Salazar ends controversial Royalty in Kind program](https://www.doi.gov/news/pressreleases/Salazar-Ends-Controversial-Royalty-in-Kind-Program). September 16, 2009.
 - Vanderbilt Policy Accelerator (2026). [34 ways to tax AI](https://cdn.vanderbilt.edu/vu-URL/wp-content/uploads/sites/412/2026/10/21184136/34-Ways-to-Tax-AI.pdf). October 2026.
 - Warren, E., Blunt Rochester, L. and Schneider, B. (2026). [Tax AI Data Centers Act: press release](https://www.warren.senate.gov/newsroom/press-releases/warren-blunt-rochester-schneider-introduce-bill-to-tax-ai-data-centers/). December 15, 2026.
-- Wikipedia. [Water usage effectiveness](https://en.wikipedia.org/wiki/Water_usage_effectiveness). Accessed December 2026.
 - West Virginia Legislature. [W. Va. Code § 11-15B-35, Local rate and boundary changes](https://code.wvlegislature.gov/11-15B-35/). Accessed December 2026.
 - World Oil (2026). [Diamondback, Vistra, Helix to power West Texas AI data center with Permian gas](https://worldoil.com/news/2026/12/2/diamondback-vistra-helix-to-power-west-texas-ai-data-center-with-permian-gas/). December 2, 2026.

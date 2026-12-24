@@ -15,7 +15,7 @@ The dates are the original ones. A short description of each is on the [front pa
 
 | Page | Kind | Date |
 |---|---|---|
-| [The Token Tax: Taxing Machine Labor at the Point of Inference](token-tax.md) | Speculation | 2026-12-06 |
+| [The Token Tax: Taxing Machine Labor at the Point of Inference](token-tax.md) | Speculation | 2026-12-06 (version 2: 2026-12-23) |
 | [The Crossover: A History Written in 2046](the-crossover.md) | Fiction | 2026-12-03 |
 | [Why Google Sold TPUs to Meta — and Why It Doesn’t Mean What You Think](why-google-sold-tpus-to-meta.md) | Speculation | 2025-12-12 |
 | [A Hitchhiker's Guide to Non-Mundane Programming](hitchhikers-guide-to-programming.md) | Speculation | 2025-11-29 |
