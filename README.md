@@ -2,6 +2,14 @@
 
 I'm John Whelan, a retired software architect. This is where I put what I'm working on and thinking about. It has two parts: [projects](#projects), which are technical and can be tested, and [John's Journal](#johns-journal), which is essays and stories.
 
+## At a glance
+
+- **Now:** building [Bifrost](projects/bifrost/README.md), a research system that runs on one computer at home and checks its quotes against their sources; exploring AI that thinks in thoughts instead of words ([Ginnungagap](projects/ginnungagap/README.md)); and finding out how well AI can fix bugs in open-source software ([Idunn](projects/idunn/README.md)).
+- **Open source:** I contribute to [Apache Nutch](https://github.com/apache/nutch) (web crawler), [Apache Tika](https://github.com/apache/tika) (text and metadata extraction) and [Apache HugeGraph](https://github.com/apache/hugegraph) (graph database).
+- **Languages and tools:** Java and Python, Claude Code, and open-weight AI models run locally with Ollama and llama.cpp on Linux.
+- **Background:** software architecture, cloud, security and data exchange, from more than 30 years in enterprise software.
+- **Get in touch:** [open an issue](https://github.com/WhelanLabs/WhelanLabs/issues), which anyone can read, or [write to me privately](https://docs.google.com/forms/d/e/1FAIpQLSdjomThww8eBisplPmFuMDELqS3XAa0d3LVrxzDIDQLsBR-Eg/viewform).
+
 ## About me
 
 ![A face I drew: a double circle with gaps in it, two oval eyes and a flat, slanted mouth](images/john.svg)
