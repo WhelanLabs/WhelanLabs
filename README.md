@@ -47,6 +47,7 @@ Words are just shadows of the thoughts behind them, yet today's AI models are bu
 - **[Ginnungagap: Thinking in Thoughts, Not Words](projects/ginnungagap/thinking-in-thoughts.md)**, December 18, 2026 (idea). The full technical proposal.
 - **[One word, many meanings: link them, don't merge them](projects/ginnungagap/one-word-many-meanings.md)** (idea). Why "bank" by a river and "bank" for loans should keep separate places in an AI's map of meanings.
 - **[Keep competing ideas as separate points, not an average](projects/ginnungagap/separate-points.md)** (independently checked). A test in which an AI picked the right answer in nearly every puzzle when the possible places were put in its memory as separate points, and in few when they were averaged into one.
+- **[Reading the thoughts of a model that was never asked about them](projects/ginnungagap/cup-game.md)** (independently checked). A test in which a short word list could read and change the hidden thoughts of one tiny AI model out of five, though the model had only ever been graded on its final answers.
 
 ### [Idunn](projects/idunn/README.md)
 

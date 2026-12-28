@@ -10,11 +10,12 @@ Ginnungagap is my project to look for something richer: instead of a large langu
 - **The claim I can test:** turning every thought into words loses part of it and forces a choice too early. A model that keeps its thoughts as they are, and translates once at the end, should think better.
 - **Where it stands:** I haven't tested the claim yet. One published paper, J-CoT, reports a result in its favor, though I found no one who has repeated it yet (see [related work](#related-work)). The wider idea is a direction, not something one test could settle. I have not yet compared a model that truly thinks without words with one that thinks in words.
 - **Best result so far:** a model could use several possible answers when a script put them in its memory as separate points (99% and 100% right). Averaged into one point, they were nearly useless (21% and 15%). See [Keep competing ideas as separate points](separate-points.md).
+- **Newest result:** for one tiny model of five that had only ever been graded on its final answers, a short word list could read and change its hidden thoughts. See [Reading the thoughts of a model that was never asked about them](cup-game.md).
 - **What failed:** my first attempt to have an untrained model think without words broke down before it got to the thinking.
 - **When I had each idea:** the [timeline](#timeline) gives the dates, from June 2026 on.
 - **How new it is:** most of the parts have been published by others. My searches found no single system that joins the four steps of my design.
 
-This page describes the project as of December 23, 2026. The full technical proposal is [Ginnungagap: Thinking in Thoughts, Not Words](thinking-in-thoughts.md).
+This page describes the project as of December 27, 2026. The full technical proposal is [Ginnungagap: Thinking in Thoughts, Not Words](thinking-in-thoughts.md).
 
 ## The wider idea: a large thought model
 
@@ -74,7 +75,7 @@ Not every spot will mean something, and we can't read all of it yet. Those are r
 
 ## How I test it
 
-- **The model** is Qwen3-8B, an open-weight model small enough to look inside on a home computer. Nothing has been trained for these tests. The two translator tests used something else: one a small public model that already reasons in vectors (CODI on GPT-2), the other made-up codes and no model at all.
+- **The model** is Qwen3-8B, an open-weight model small enough to look inside on a home computer. Nothing has been trained for the tests on it. The translator tests used other things: a small public model that already reasons in vectors (CODI on GPT-2), made-up codes with no model at all, and tiny models that were trained from scratch on a cup game.
 - **The rival is the full written working,** not a short summary. Beating a short message would prove little.
 - **Every test has a case that should work and a case that should not.** If those two come out wrong, the test says nothing.
 - **What each outcome would mean is written down before the test runs.**
@@ -94,7 +95,8 @@ Not every spot will mean something, and we can't read all of it yet. Those are r
 | Does thinking out loud help? | **Yes.** On 80 other puzzles of the same kind, the model got 34 right when it thought out loud first, and 19 when it answered straight away. Lines of thought that see each other got at most 17. |
 | Can an untrained model think without words? | **Not answered.** I tried two methods, and both broke down. |
 | Can a thought be cut out and its translation written in its place? | **Only just.** In a small model that reasons in vectors, a number was cut out, along with the model's memory of it, and its translation was put back. Written as a thought that reads as that number and nothing else, it did half as well as the model's own thought, which is exactly the pass mark set beforehand. Written as a plain word, it failed. |
-| Can a translator work out a private code that nobody explains to it? | **Yes, for the kinds of made-up code I tried.** On the simplest one it read, put back and changed thoughts with no mistake in 9,000 questions. It hasn't met a trained model's thoughts yet. |
+| Can a translator work out a private code that nobody explains to it? | **Yes, for the kinds of made-up code I tried.** On the simplest one it read, put back and changed thoughts with no mistake in 9,000 questions. What it did with trained models is in the next row. |
+| Can the thoughts of a model be read if it was only ever graded on its final answers? | **For one tiny model of five, yes.** A short word list told where the balls were from about 99% of the thoughts it was tested on, and changed them so that it gave the answer predicted beforehand. For the other four my translator failed, which says nothing about those models. The translator in the row above, which only watches from outside, passed its own, easier tests on three of the five. See [Reading the thoughts of a model that was never asked about them](cup-game.md). |
 
 Some detail behind these:
 
@@ -104,7 +106,7 @@ Some detail behind these:
 - **The test of thoughts that see each other had a flaw.** All three lines of thought ended up reading the same page, so it settles little.
 - **Both methods of thinking without words failed for a plain reason.** The first was meant to pass on a blend of likely words. But my prompt spelled out the form of the working, which left the model so sure of its next word that there was more than one word in the blend at only 12 of 10,785 steps. It was thinking in words after all. The second fed the model's inner state back in through a published conversion, and that garbled it from the first step. That says nothing about the published method's own results, because I haven't run its authors' code.
 - **The swap of a thought for its translation could have gone either way.** One problem fewer would have failed it, and a smaller set of problems I tried first fell short of one of the two marks. What the model remembers matters too: with its memory of the number left in place, writing in the plain word changed the answer as predicted in 132 of 144 tries, against 20 of 144 with that memory cut out.
-- **The translator needed one repair.** Its first version could read some of the harder codes but not write them back. It was mended once, tested again on new questions, and now stays as it is. It uses fixed rules and ordinary statistics, not another AI model. It also refused a code built to be unreadable, as it should. It has known limits: it can't fully handle a code that writes the same thought in four or more ways, and it says "I don't know" more often when some of those ways are rare.
+- **The translator that works out made-up codes needed one repair.** Its first version could read some of the harder codes but not write them back. It was mended once, tested again on new questions, and now stays as it is. It uses fixed rules and ordinary statistics, not another AI model. It also refused a code built to be unreadable, as it should. It has known limits: it can't fully handle a code that writes the same thought in four or more ways, and it says "I don't know" more often when some of those ways are rare.
 
 The code and the full results are not public yet.
 
@@ -118,19 +120,14 @@ There is also a cost. Thinking in words can be read by a person. Thinking in vec
 
 ## What comes next
 
-The next test is about trust: **if a model was never taught to think in words, can its thoughts still be read?**
+What to test next is undecided. The last test was about trust: **if a model was never taught to think in words, can its thoughts still be read?** In a tiny game, for one model of five, they can: see [Reading the thoughts of a model that was never asked about them](cup-game.md).
 
-- **The thinker** will be a tiny model that learns to follow a cup shuffle. One version learns only from the right final answers. Another is taught every step in words. Each thought is the only thing passed on to the next step, so the model can't look around it.
-- **The translator** isn't told what the thoughts mean. It has to work out the code by watching, then change a thought and say beforehand what the model will answer.
-- **Where it stands:** the translator is built and passed on made-up codes. Apart from a three-minute timing run, no thinker has been trained yet.
-- **How new it is:** a demonstration, not a first. Others have done weaker forms of both halves, and I found no one who has joined them.
-
-This won't test my main claim. That needs a model trained to think without words on problems where words might lose something, and I haven't settled how to do that. Behind it is a larger question I can't answer yet: what a thought should be made of in such a system, and what could teach it.
+That didn't test my main claim. That needs a model trained to think without words on problems where words might lose something, and I haven't settled how to do that. Behind it is a larger question I can't answer yet: what a thought should be made of in such a system, and what could teach it.
 
 Bifrost's reading on looped models and on word lists, finished on December 21, leaves two questions open:
 
 - **Can a handed-over thought carry something the sender worked out and never wrote down,** when the receiver needs it and can't work it out alone? In some looped models, handing over what a model has read works almost as well as the text (see "Thinking is Talking" under [related work](#related-work)). In that paper, the one test that handed over unwritten working showed nothing either way. I found no test of unwritten working built so that the receiver can't work it out alone.
-- **Can a thought be swapped for its words, with the model carrying on the same way?** Word lists read out of a model's inner state can show steps it works out without saying them. In the Anthropic study mentioned above, swapping the word part changed the answer to a two-step question as intended in 61% of trials. But where a model was holding an item from earlier in the text, swapping the word part changed nothing it did next, though the item could be read there (arXiv 2612.25419). In another study, who does what to whom couldn't be read from the word part, though removing it disturbed this in one model of three (arXiv 2611.19176). So the lists are a window onto a thought, not the whole of it. On a model that reasons in vectors, the nearest test I found is [a study from October 2026](https://www.lesswrong.com/posts/yetmqjCXEav9iaJGw/what-s-in-codi-s-latent-recurrent-thoughts), which edited descriptions of a wordless model's thoughts and put them back. The answer followed in only 7% of cases, but even the model's own thoughts from another problem managed only 12%. In my own small test, above, the plain word failed and another form of the translation passed only on the line. So the question stays open.
+- **Can a thought be swapped for its words, with the model carrying on the same way?** Word lists read out of a model's inner state can show steps it works out without saying them. In the Anthropic study mentioned above, swapping the word part changed the answer to a two-step question as intended in 61% of trials. But where a model was holding an item from earlier in the text, swapping the word part changed nothing it did next, though the item could be read there (arXiv 2612.25419). In another study, who does what to whom couldn't be read from the word part, though removing it disturbed this in one model of three (arXiv 2611.19176). So the lists are a window onto a thought, not the whole of it. On a model that reasons in vectors, the nearest test I found is [a study from October 2026](https://www.lesswrong.com/posts/yetmqjCXEav9iaJGw/what-s-in-codi-s-latent-recurrent-thoughts), which edited descriptions of a wordless model's thoughts and put them back. The answer followed in only 7% of cases, but even the model's own thoughts from another problem managed only 12%. In my own small test, above, the plain word failed and another form of the translation passed only on the line. In [the cup game](cup-game.md) it worked for one tiny model of five, in a game where five words can say all that the model needs. For richer thoughts the question stays open.
 
 One more result from that reading: a tiny looped model, one that goes over a thought several times before it answers, was taught only one- and two-step chains of made-up facts. It then got 99.92% right on chains of 2,048 steps, partly because it was trained to keep the parts of a problem still waiting their turn unchanged (arXiv 2612.15632). That wasn't language, and where those parts sat was marked out by hand.
 
@@ -164,7 +161,12 @@ The proposal has been public since December 18, 2026, and these pages since Dece
 | December 21, 2026 | Result | A number was cut out of a small wordless model's thoughts and its translation written in. As a plain word, it failed. As a thought that reads as that number and nothing else, it passed the mark set beforehand, but exactly on the line. |
 | December 22, 2026 | Result | A follow-up asked why the plain word fails once the model's memory of those thoughts is hidden. For about three quarters of the problems, the model had mostly lost something general, perhaps only its signal to start thinking, and not the facts of that problem. That split was noticed after the run. |
 | December 22, 2026 | Plan | The next test: can a translator read a model that was never taught the steps in words? On December 21 I had asked for a small wordless model and a rule-based translator for it, as a demonstration. Claude proposed this question and designed the test. |
-| December 23, 2026 | Built | The translator for that test. It passed on made-up codes. Apart from a three-minute timing run, no model has been trained for it yet. |
+| December 23, 2026 | Built | The translator for that test. It passed on made-up codes. Apart from a three-minute timing run, no model had been trained for it by then. |
+| December 23, 2026 | Idea | **Read a model from its owner's side.** The translator may use anything that the owner of a model has, instead of only watching from outside. |
+| December 23, 2026 | Result | Graded only on its final answers, a tiny model learned nothing from eight-move cup shuffles in six runs. Two other versions, which also got lessons about the moves before the last, learned the game in all eight runs each. |
+| December 24, 2026 | Result | With shuffles of four moves, final answers alone were enough in seven runs of eight. |
+| December 25, 2026 | Built | A translator for the owner's side. The first one, which only watches from outside, runs beside it. |
+| December 27, 2026 | Result | [Reading the thoughts of a model that was never asked about them](cup-game.md): it worked for one of the five models set aside for the test. |
 
 ## Related work
 
@@ -199,3 +201,4 @@ Ginnungagap is the empty gap in Norse myth that everything came out of.
 | [Ginnungagap: Thinking in Thoughts, Not Words](thinking-in-thoughts.md), the technical proposal | Idea | 2026-12-18 |
 | [One word, many meanings: link them, don't merge them](one-word-many-meanings.md) | Idea | 2026-12-20 |
 | [Keep competing ideas as separate points](separate-points.md) | Independently checked | 2026-12-19 |
+| [Reading the thoughts of a model that was never asked about them](cup-game.md) | Independently checked | 2026-12-27 |
