@@ -18,6 +18,8 @@ I spent more than 30 years in product data and product lifecycle management (PDM
 
 Since retiring early in 2025, I've turned my curiosity to how AI systems reason. The thread running through all of it: systems people can trust because their work can be checked.
 
+Retirement suits me, but the right AI project, with the right people, could tempt me out of it. If you have one in mind, [write to me](https://docs.google.com/forms/d/e/1FAIpQLSdjomThww8eBisplPmFuMDELqS3XAa0d3LVrxzDIDQLsBR-Eg/viewform).
+
 Away from the keyboard, you'll find me on the tennis court or the disc golf course, or fixing whatever in the house stopped working yesterday.
 
 ## What I'm interested in
